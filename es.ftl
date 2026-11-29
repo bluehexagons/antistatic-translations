@@ -1979,3 +1979,45 @@ startup-error-linux = Puede faltar una biblioteca del sistema o estar incompleta
 startup-error-reinstall = Reinstala el juego y vuelve a intentarlo.
 startup-error-support = Si necesitas ayuda, escribe a { $email }.
 startup-error-detail = Detalle técnico: { $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = J{ $number }
+controls-button-up = Arriba
+controls-button-down = Abajo
+controls-button-left = Izq.
+controls-button-right = Der.
+controls-button-square = Cuadrado
+controls-button-triangle = Triángulo
+controls-button-cross = Cruz
+controls-button-circle = Círculo
+controls-input-left-stick = Palanca izquierda
+controls-input-stick = Palanca
+controls-input-c-stick = Palanca C
+controls-key-backspace = Retroceso
+controls-key-delete = Supr
+controls-key-space = Espacio
+controls-key-pause = Pausa
+controls-key-home = Inicio
+controls-key-end = Fin
+controls-key-page-up = Re Pág
+controls-key-page-down = Av Pág
+controls-key-insert = Insert
+controls-key-application = Menú
+controls-key-left-modifier = { $key } izq.
+controls-key-right-modifier = { $key } der.
+training-data-combo = Golpes del combo: { $value }
+training-data-damage = Daño del golpe: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = Daño del combo: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = Retroceso: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = Ángulo de lanzamiento: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = Aturdimiento: { $value } f
+training-data-early = Antes del fin del aturdimiento: { $value } f
+training-data-late = Tras el fin del aturdimiento: { $value ->
+    [-1] —
+   *[other] { $value } f
+    }
+training-data-stale = Desgaste del ataque: { $value }
+training-data-di-angle = Ángulo de DI: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = Intensidad de DI: { $value }
+training-data-sdi = Desplazamiento SDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-asdi = Desplazamiento ASDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })

@@ -1988,3 +1988,45 @@ startup-error-linux = Возможно, отсутствует системна�
 startup-error-reinstall = Переустановите игру и повторите попытку.
 startup-error-support = За помощью обращайтесь по адресу { $email }.
 startup-error-detail = Технические сведения: { $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = И{ $number }
+controls-button-up = Вверх
+controls-button-down = Вниз
+controls-button-left = Влево
+controls-button-right = Вправо
+controls-button-square = Квадрат
+controls-button-triangle = Треуг.
+controls-button-cross = Крест
+controls-button-circle = Круг
+controls-input-left-stick = Левый стик
+controls-input-stick = Стик
+controls-input-c-stick = Стик C
+controls-key-backspace = 백스페이스
+controls-key-delete = Delete
+controls-key-space = Пробел
+controls-key-pause = Pause
+controls-key-home = Home
+controls-key-end = End
+controls-key-page-up = PgUp
+controls-key-page-down = PgDn
+controls-key-insert = Insert
+controls-key-application = Меню
+controls-key-left-modifier = Лев. { $key }
+controls-key-right-modifier = Прав. { $key }
+training-data-combo = Удары в комбо: { $value }
+training-data-damage = Урон за удар: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = Урон за комбо: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = Сила отбрасывания: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = Угол отбрасывания: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = Оглушение: { $value } к.
+training-data-early = До конца оглушения: { $value } к.
+training-data-late = После оглушения: { $value ->
+    [-1] —
+   *[other] { $value } к.
+    }
+training-data-stale = Ослабление приёма: { $value }
+training-data-di-angle = Угол DI: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = Сила ввода DI: { $value }
+training-data-sdi = Смещение SDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-asdi = Смещение ASDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })

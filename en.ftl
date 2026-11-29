@@ -1999,3 +1999,45 @@ startup-error-linux = A required system library may be missing or the installati
 startup-error-reinstall = Reinstall the game and try again.
 startup-error-support = For help, contact { $email }.
 startup-error-detail = Technical detail: { $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = P{ $number }
+controls-button-up = Up
+controls-button-down = Down
+controls-button-left = Left
+controls-button-right = Right
+controls-button-square = Square
+controls-button-triangle = Triangle
+controls-button-cross = Cross
+controls-button-circle = Circle
+controls-input-left-stick = Left Stick
+controls-input-stick = Stick
+controls-input-c-stick = C-Stick
+controls-key-backspace = Backspace
+controls-key-delete = Delete
+controls-key-space = Space
+controls-key-pause = Pause
+controls-key-home = Home
+controls-key-end = End
+controls-key-page-up = PgUp
+controls-key-page-down = PgDn
+controls-key-insert = Insert
+controls-key-application = Menu
+controls-key-left-modifier = L { $key }
+controls-key-right-modifier = R { $key }
+training-data-combo = Combo hits: { $value }
+training-data-damage = Hit damage: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = Combo damage: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = Knockback: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = Launch angle: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = Hitstun: { $value } f
+training-data-early = Before hitstun ended: { $value } f
+training-data-late = After hitstun ended: { $value ->
+    [-1] —
+   *[other] { $value } f
+    }
+training-data-stale = Move staleness: { $value }
+training-data-di-angle = DI angle: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = DI strength: { $value }
+training-data-sdi = SDI offset: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-asdi = ASDI offset: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })

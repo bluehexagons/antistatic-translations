@@ -1974,3 +1974,45 @@ startup-error-linux = 可能缺少所需的系統程式庫，或安裝尚未完�
 startup-error-reinstall = 請重新安裝遊戲後再試。
 startup-error-support = 如需協助，請聯絡 { $email }。
 startup-error-detail = 技術詳情：{ $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = { $number }號
+controls-button-up = 上
+controls-button-down = 下
+controls-button-left = 左
+controls-button-right = 右
+controls-button-square = 方塊
+controls-button-triangle = 三角
+controls-button-cross = 交叉
+controls-button-circle = 圓圈
+controls-input-left-stick = 左搖桿
+controls-input-stick = 搖桿
+controls-input-c-stick = C 搖桿
+controls-key-backspace = 退格
+controls-key-delete = 刪除
+controls-key-space = 空白鍵
+controls-key-pause = 暫停
+controls-key-home = 行首
+controls-key-end = 行尾
+controls-key-page-up = 上一頁
+controls-key-page-down = 下一頁
+controls-key-insert = 插入
+controls-key-application = 選單
+controls-key-left-modifier = 左 { $key }
+controls-key-right-modifier = 右 { $key }
+training-data-combo = 連擊數：{ $value }
+training-data-damage = 單次傷害：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = 連擊傷害：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = 擊退力度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = 擊飛角度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = 受擊硬直：{ $value } 幀
+training-data-early = 硬直結束前：{ $value } 幀
+training-data-late = 硬直結束後：{ $value ->
+    [-1] —
+   *[other] { $value } 幀
+    }
+training-data-stale = 招式衰減：{ $value }
+training-data-di-angle = DI 角度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = DI 輸入幅度：{ $value }
+training-data-sdi = SDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）
+training-data-asdi = ASDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）

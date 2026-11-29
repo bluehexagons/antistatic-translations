@@ -1974,3 +1974,45 @@ startup-error-linux = 필요한 시스템 라이브러리가 없거나 설치가
 startup-error-reinstall = 게임을 다시 설치한 뒤 시도하세요.
 startup-error-support = 도움이 필요하면 { $email }로 문의하세요.
 startup-error-detail = 기술 정보: { $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = { $number }P
+controls-button-up = 위
+controls-button-down = 아래
+controls-button-left = 왼쪽
+controls-button-right = 오른쪽
+controls-button-square = 네모
+controls-button-triangle = 세모
+controls-button-cross = 엑스
+controls-button-circle = 동그라미
+controls-input-left-stick = 왼쪽 스틱
+controls-input-stick = 스틱
+controls-input-c-stick = C 스틱
+controls-key-backspace = Backspace
+controls-key-delete = Delete
+controls-key-space = 스페이스바
+controls-key-pause = Pause
+controls-key-home = Home
+controls-key-end = End
+controls-key-page-up = Page Up
+controls-key-page-down = Page Down
+controls-key-insert = Insert
+controls-key-application = 메뉴
+controls-key-left-modifier = 왼쪽 { $key }
+controls-key-right-modifier = 오른쪽 { $key }
+training-data-combo = 콤보 타수: { $value }
+training-data-damage = 이번 타격 피해: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = 콤보 피해: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = 넉백: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = 넉백 각도: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = 피격 경직: { $value }프레임
+training-data-early = 경직 종료까지: { $value }프레임
+training-data-late = 경직 종료 후: { $value ->
+    [-1] —
+   *[other] { $value }프레임
+    }
+training-data-stale = 기술 반복 페널티: { $value }
+training-data-di-angle = DI 각도: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = DI 입력 강도: { $value }
+training-data-sdi = SDI 이동량: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-asdi = ASDI 이동량: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })

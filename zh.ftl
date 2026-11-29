@@ -1974,3 +1974,45 @@ startup-error-linux = 可能缺少必要的系统库，或安装不完整。请�
 startup-error-reinstall = 请重新安装游戏后重试。
 startup-error-support = 如需帮助，请联系 { $email }。
 startup-error-detail = 技术详情：{ $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = { $number }号
+controls-button-up = 上
+controls-button-down = 下
+controls-button-left = 左
+controls-button-right = 右
+controls-button-square = 方块
+controls-button-triangle = 三角
+controls-button-cross = 叉形
+controls-button-circle = 圆圈
+controls-input-left-stick = 左摇杆
+controls-input-stick = 摇杆
+controls-input-c-stick = C 摇杆
+controls-key-backspace = 退格
+controls-key-delete = 删除
+controls-key-space = 空格
+controls-key-pause = 暂停
+controls-key-home = 行首
+controls-key-end = 行尾
+controls-key-page-up = 上翻页
+controls-key-page-down = 下翻页
+controls-key-insert = 插入
+controls-key-application = 菜单
+controls-key-left-modifier = 左 { $key }
+controls-key-right-modifier = 右 { $key }
+training-data-combo = 连击数：{ $value }
+training-data-damage = 单次伤害：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = 连击伤害：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = 击退力度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = 击飞角度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = 受击硬直：{ $value } 帧
+training-data-early = 硬直结束前：{ $value } 帧
+training-data-late = 硬直结束后：{ $value ->
+    [-1] —
+   *[other] { $value } 帧
+    }
+training-data-stale = 招式衰减：{ $value }
+training-data-di-angle = DI 角度：{ NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = DI 输入幅度：{ $value }
+training-data-sdi = SDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）
+training-data-asdi = ASDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）

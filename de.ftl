@@ -1980,3 +1980,45 @@ startup-error-linux = Möglicherweise fehlt eine Systembibliothek oder die Insta
 startup-error-reinstall = Installiere das Spiel neu und versuche es erneut.
 startup-error-support = Hilfe erhältst du unter { $email }.
 startup-error-detail = Technische Details: { $detail }
+
+# Canvas labels for player badges, controls, and Training data.
+player-number-badge = S{ $number }
+controls-button-up = Oben
+controls-button-down = Unten
+controls-button-left = Links
+controls-button-right = Rechts
+controls-button-square = Viereck
+controls-button-triangle = Dreieck
+controls-button-cross = Kreuz
+controls-button-circle = Kreis
+controls-input-left-stick = Linker Stick
+controls-input-stick = Stick
+controls-input-c-stick = C-Stick
+controls-key-backspace = Rücktaste
+controls-key-delete = Entf
+controls-key-space = Leertaste
+controls-key-pause = Pause
+controls-key-home = Pos1
+controls-key-end = Ende
+controls-key-page-up = Bild ↑
+controls-key-page-down = Bild ↓
+controls-key-insert = Einfg
+controls-key-application = Menü
+controls-key-left-modifier = { $key } links
+controls-key-right-modifier = { $key } rechts
+training-data-combo = Kombo-Treffer: { $value }
+training-data-damage = Trefferschaden: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-total-damage = Kombo-Schaden: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-knockback = Rückstoß: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
+training-data-angle = Abflugwinkel: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-hitstun = Trefferstarre: { $value } F
+training-data-early = Vor Ende der Trefferstarre: { $value } F
+training-data-late = Nach Ende der Trefferstarre: { $value ->
+    [-1] —
+   *[other] { $value } F
+    }
+training-data-stale = Abnutzung des Angriffs: { $value }
+training-data-di-angle = DI-Winkel: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
+training-data-di-strength = DI-Stärke: { $value }
+training-data-sdi = SDI-Versatz: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-asdi = ASDI-Versatz: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
