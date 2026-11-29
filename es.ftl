@@ -1982,6 +1982,7 @@ startup-error-detail = Detalle técnico: { $detail }
 
 # Canvas labels for player badges, controls, and Training data.
 player-number-badge = J{ $number }
+arcade-between-stocks-remaining = Vidas restantes: { $value }
 controls-button-up = Arriba
 controls-button-down = Abajo
 controls-button-left = Izq.

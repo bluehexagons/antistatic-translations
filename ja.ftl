@@ -1977,6 +1977,7 @@ startup-error-detail = 技術情報：{ $detail }
 
 # Canvas labels for player badges, controls, and Training data.
 player-number-badge = { $number }P
+arcade-between-stocks-remaining = 残りストック：{ $value }
 controls-button-up = 上
 controls-button-down = 下
 controls-button-left = 左
