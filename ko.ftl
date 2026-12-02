@@ -137,8 +137,11 @@ Quality = 품질
 Effects = 효과
 Apply-Changes = 변경 사항 적용
 
+graphics-preset-minimum = 그래픽: 최저
 graphics-preset-low = 그래픽: 낮음
+graphics-preset-medium-lite = 그래픽: 중간 (경량)
 graphics-preset-medium = 그래픽: 중간
+graphics-preset-medium-plus = 그래픽: 중간 (향상)
 graphics-preset-high = 그래픽: 높음
 graphics-preset-ultra = 그래픽: 울트라
 graphics-preset-cinematic = 그래픽: 시네마틱

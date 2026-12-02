@@ -137,8 +137,11 @@ Quality = 质量
 Effects = 特效
 Apply-Changes = 应用更改
 
+graphics-preset-minimum = 图形：最低
 graphics-preset-low = 图形：低
+graphics-preset-medium-lite = 图形：中（轻量）
 graphics-preset-medium = 图形：中
+graphics-preset-medium-plus = 图形：中（增强）
 graphics-preset-high = 图形：高
 graphics-preset-ultra = 图形：超高
 graphics-preset-cinematic = 图形：电影级

@@ -137,8 +137,11 @@ Quality = Calidad
 Effects = Efectos
 Apply-Changes = Aplicar cambios
 
+graphics-preset-minimum = Gráficos: Mínimo
 graphics-preset-low = Gráficos: Bajo
+graphics-preset-medium-lite = Gráficos: Medio ligero
 graphics-preset-medium = Gráficos: Medio
+graphics-preset-medium-plus = Gráficos: Medio Plus
 graphics-preset-high = Gráficos: Alto
 graphics-preset-ultra = Gráficos: Ultra
 graphics-preset-cinematic = Gráficos: Cinemático
