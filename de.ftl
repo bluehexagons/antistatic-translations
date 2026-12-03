@@ -163,6 +163,7 @@ ssao-full = SSAO: Voll
 aa-off = Antialiasing: Aus
 aa-fxaa = Antialiasing: FXAA
 aa-fxaa-high = Antialiasing: FXAA Hoch
+aa-temporal = Antialiasing: Temporal (TAA)
 
 bloom-off = Bloom: Aus
 bloom-on = Bloom: An
@@ -1194,7 +1195,7 @@ video-local-shadows-maps = Lokale Schatten: Karten
 video-local-shadows-off = Lokale Schatten: Aus
 video-local-shadows-help = Erfordert gefilterte Sonnenschatten. Karten können Schatten von Objekten außerhalb des Bildes erfassen.
 video-ssao-help = Wähle die Qualität der Umgebungsverdeckung.
-video-antialias-help = Schalte FXAA-Kantenglättung ein oder aus.
+video-antialias-help = Wähle FXAA oder temporale Kantenglättung. Der temporale Modus glättet statische Kulissen über mehrere Bilder hinweg.
 video-bloom-help = Fügt den hellsten Lichtern ein weiches Leuchten hinzu. Am besten auf leistungsstärkeren GPUs.
 video-reflections-help = Niedrig berechnet Reflexionen auf undurchsichtigen Flächen, Hoch auch auf Glas und Schilden. Umgebungsreflexionen bleiben aktiv.
 video-perf-overlay-help = Zeige oder verstecke das Leistungs-Overlay.

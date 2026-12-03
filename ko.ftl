@@ -163,6 +163,7 @@ ssao-full = SSAO: 풀
 aa-off = 안티앨리어싱: 끄기
 aa-fxaa = 안티앨리어싱: FXAA
 aa-fxaa-high = 안티앨리어싱: 고품질 FXAA
+aa-temporal = 안티앨리어싱: 시간적 (TAA)
 
 bloom-off = Bloom: 끄기
 bloom-on = Bloom: 켜기
@@ -1193,7 +1194,7 @@ video-local-shadows-maps = 국소 조명 그림자: 맵
 video-local-shadows-off = 국소 조명 그림자: 끔
 video-local-shadows-help = 태양 그림자 필터가 필요합니다. 맵은 화면 밖 물체의 그림자도 유지할 수 있습니다.
 video-ssao-help = 주변 폐색 품질을 선택합니다.
-video-antialias-help = FXAA 안티앨리어싱을 켜거나 끕니다.
+video-antialias-help = FXAA 또는 시간적 안티앨리어싱을 선택합니다. 시간적 모드는 여러 프레임을 사용하여 정적인 배경을 부드럽게 표시합니다.
 video-bloom-help = 가장 밝은 하이라이트 주변에 부드러운 광채를 추가합니다. 고사양 GPU에서 가장 좋습니다.
 video-reflections-help = 낮음은 불투명 표면의 반사를 계산합니다. 높음은 유리와 실드에도 적용됩니다. 환경 반사는 항상 유지됩니다.
 video-perf-overlay-help = 성능 오버레이를 표시하거나 숨깁니다.

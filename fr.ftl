@@ -173,6 +173,7 @@ ssao-full = SSAO: Complet
 aa-off = Anticrénelage: Désactivé
 aa-fxaa = Anticrénelage: FXAA
 aa-fxaa-high = Anticrénelage: FXAA élevé
+aa-temporal = Anticrénelage : temporel (TAA)
 
 bloom-off = Bloom : Désactivé
 bloom-on = Bloom : Activé
@@ -1193,7 +1194,7 @@ video-local-shadows-maps = Ombres locales : Cartes
 video-local-shadows-off = Ombres locales : Non
 video-local-shadows-help = Nécessite les ombres du soleil filtrées. Les cartes peuvent conserver les ombres des objets hors champ.
 video-ssao-help = Choisissez la qualité de l'occlusion ambiante.
-video-antialias-help = Activez ou désactivez l'anticrénelage FXAA.
+video-antialias-help = Choisissez FXAA ou l’anticrénelage temporel. Le mode temporel lisse les décors statiques sur plusieurs images.
 video-bloom-help = Ajoute une lueur douce autour des reflets les plus lumineux. Idéal sur GPU haut de gamme.
 video-reflections-help = Faible traite les surfaces opaques. Élevé ajoute le verre et les boucliers. Les reflets du décor restent actifs.
 video-perf-overlay-help = Affichez ou masquez la superposition de performances.

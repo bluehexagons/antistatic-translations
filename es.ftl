@@ -163,6 +163,7 @@ ssao-full = SSAO: Completo
 aa-off = Antialias: Desactivado
 aa-fxaa = Antialias: FXAA
 aa-fxaa-high = Antialias: FXAA alto
+aa-temporal = Antialias: temporal (TAA)
 
 bloom-off = Bloom: Desactivado
 bloom-on = Bloom: Activado
@@ -1193,7 +1194,7 @@ video-local-shadows-maps = Sombras locales: Mapas
 video-local-shadows-off = Sombras locales: No
 video-local-shadows-help = Requiere sombras del sol filtradas. Los mapas pueden conservar sombras de objetos fuera de la pantalla.
 video-ssao-help = Elige la calidad de la oclusión ambiental.
-video-antialias-help = Activa o desactiva el antialiasing FXAA.
+video-antialias-help = Elige FXAA o antialiasing temporal. El modo temporal suaviza el escenario estático a lo largo de varios fotogramas.
 video-bloom-help = Añade un brillo suave alrededor de las luces más intensas. Mejor en GPU de gama alta.
 video-reflections-help = Bajo calcula reflejos en superficies opacas. Alto añade vidrio y escudos. Los reflejos del entorno siguen activos.
 video-perf-overlay-help = Muestra u oculta la superposición de rendimiento.

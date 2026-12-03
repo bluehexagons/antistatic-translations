@@ -163,6 +163,7 @@ ssao-full = SSAO：フル
 aa-off = アンチエイリアス：オフ
 aa-fxaa = アンチエイリアス：FXAA
 aa-fxaa-high = アンチエイリアス：高品質 FXAA
+aa-temporal = アンチエイリアス：時間的 (TAA)
 
 bloom-off = Bloom：オフ
 bloom-on = Bloom：オン
@@ -1193,7 +1194,7 @@ video-local-shadows-maps = 局所光の影：マップ
 video-local-shadows-off = 局所光の影：オフ
 video-local-shadows-help = 太陽の影のフィルターが必要です。マップなら画面外の物体の影も残せます。
 video-ssao-help = 環境遮蔽の品質を選びます。
-video-antialias-help = FXAA アンチエイリアスを切り替えます。
+video-antialias-help = FXAA または時間的アンチエイリアスを選択します。時間的モードは複数フレームを使って静止した背景のちらつきを抑えます。
 video-bloom-help = 最も明るい部分の周囲に柔らかな光彩を加えます。高性能な GPU に最適です。
 video-reflections-help = 「低」は不透明な面に、「高」はガラスやシールドにも反射を描画します。環境反射は常に有効です。
 video-perf-overlay-help = パフォーマンスオーバーレイを表示または非表示にします。

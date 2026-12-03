@@ -163,6 +163,7 @@ ssao-full = SSAO：完整
 aa-off = 抗锯齿：关闭
 aa-fxaa = 抗锯齿：FXAA
 aa-fxaa-high = 抗锯齿：高质量 FXAA
+aa-temporal = 抗锯齿：时域 (TAA)
 
 bloom-off = Bloom：关闭
 bloom-on = Bloom：开启
@@ -1193,7 +1194,7 @@ video-local-shadows-maps = 局部光源阴影：贴图
 video-local-shadows-off = 局部光源阴影：关闭
 video-local-shadows-help = 需要启用太阳光阴影滤波。贴图可以保留屏幕外物体投下的阴影。
 video-ssao-help = 选择环境光遮蔽质量。
-video-antialias-help = 切换 FXAA 抗锯齿。
+video-antialias-help = 选择 FXAA 或时域抗锯齿。时域模式使用多个帧来平滑静态场景。
 video-bloom-help = 在最亮的高光周围添加柔和的光晕。在高端 GPU 上效果最佳。
 video-reflections-help = 低档计算不透明表面的反射，高档也计算玻璃和护盾的反射。始终保留环境反射。
 video-perf-overlay-help = 显示或隐藏性能叠加层。
