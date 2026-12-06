@@ -620,6 +620,7 @@ netplay-status-matchmaking-canceling = 正在取消匹配
 netplay-status-error = Netplay错误
 netplay-status-unavailable = Netplay状态不可用
 
+netplay-title-beta = { $title } · 测试版 API
 matchmaking-title = 匹配
 matchmaking-status-select-character = 选择一个角色以加入匹配队列
 matchmaking-status-no-controller = 未连接控制器

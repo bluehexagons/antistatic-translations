@@ -620,6 +620,7 @@ netplay-status-matchmaking-canceling = Отмена подбора
 netplay-status-error = Ошибка netplay
 netplay-status-unavailable = Статус netplay недоступен
 
+netplay-title-beta = { $title } · Бета-версия API
 matchmaking-title = ПОДБОР ИГРЫ
 matchmaking-status-select-character = Выберите персонажа, чтобы встать в очередь
 matchmaking-status-no-controller = Контроллер не подключён

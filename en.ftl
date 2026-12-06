@@ -619,6 +619,7 @@ netplay-status-matchmaking-canceling = Canceling matchmaking
 netplay-status-error = Netplay error
 netplay-status-unavailable = Netplay status unavailable
 
+netplay-title-beta = { $title } · Beta API
 matchmaking-title = MATCHMAKING
 matchmaking-status-select-character = Select a character to queue
 matchmaking-status-no-controller = No controller connected

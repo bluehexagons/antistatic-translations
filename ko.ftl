@@ -620,6 +620,7 @@ netplay-status-matchmaking-canceling = 매치메이킹 취소 중
 netplay-status-error = Netplay 오류
 netplay-status-unavailable = Netplay 상태 사용 불가
 
+netplay-title-beta = { $title } · 베타 API
 matchmaking-title = 매치메이킹
 matchmaking-status-select-character = 대기열에 넣을 캐릭터를 선택하세요
 matchmaking-status-no-controller = 연결된 컨트롤러가 없습니다

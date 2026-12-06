@@ -620,6 +620,7 @@ netplay-status-matchmaking-canceling = マッチメイキングをキャンセ�
 netplay-status-error = Netplayエラー
 netplay-status-unavailable = Netplayステータスは利用できません
 
+netplay-title-beta = { $title } · ベータAPI
 matchmaking-title = マッチメイキング
 matchmaking-status-select-character = キューに入るキャラクターを選んでください
 matchmaking-status-no-controller = コントローラーが接続されていません

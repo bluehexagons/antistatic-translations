@@ -620,6 +620,7 @@ netplay-status-matchmaking-canceling = Spielersuche wird abgebrochen
 netplay-status-error = Netplay-Fehler
 netplay-status-unavailable = Netplay-Status nicht verfügbar
 
+netplay-title-beta = { $title } · Beta-API
 matchmaking-title = SPIELERSUCHE
 matchmaking-status-select-character = Wähle einen Charakter, um dich in die Warteschlange einzureihen
 matchmaking-status-no-controller = Kein Controller verbunden
