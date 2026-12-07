@@ -28,7 +28,7 @@ Collision-Lab = 碰撞实验室
 Flatzone = 平坦区
 Hazard-Lab = 危险实验室
 Mayhem-Reactor = 混乱反应堆
-Reactor-C2 = C2 反应堆
+Reactor = 反应堆
 Particle-Lab = 粒子实验室
 Visual-Test = 画面测试
 

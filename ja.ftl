@@ -28,7 +28,7 @@ Collision-Lab = 衝突ラボ
 Flatzone = フラットゾーン
 Hazard-Lab = ギミックラボ
 Mayhem-Reactor = カオスリアクター
-Reactor-C2 = リアクター C2
+Reactor = リアクター
 Particle-Lab = パーティクルラボ
 Visual-Test = 描画テスト
 

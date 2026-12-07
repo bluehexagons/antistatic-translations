@@ -28,7 +28,7 @@ Collision-Lab = Labo des collisions
 Flatzone = Zone plate
 Hazard-Lab = Labo des dangers
 Mayhem-Reactor = Réacteur du chaos
-Reactor-C2 = Réacteur C2
+Reactor = Réacteur
 Particle-Lab = Labo des particules
 Visual-Test = Test visuel
 

@@ -28,7 +28,7 @@ Collision-Lab = 충돌 실험실
 Flatzone = 평면 지대
 Hazard-Lab = 위험 요소 실험실
 Mayhem-Reactor = 혼돈의 원자로
-Reactor-C2 = 원자로 C2
+Reactor = 원자로
 Particle-Lab = 입자 실험실
 Visual-Test = 그래픽 테스트
 

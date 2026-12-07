@@ -28,7 +28,7 @@ Collision-Lab = Collision Lab
 Flatzone = Flatzone
 Hazard-Lab = Hazard Lab
 Mayhem-Reactor = Mayhem Reactor
-Reactor-C2 = Reactor C2
+Reactor = Reactor
 Particle-Lab = Particle Lab
 Visual-Test = Visual Test
 
