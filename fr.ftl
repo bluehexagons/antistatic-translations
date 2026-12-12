@@ -2141,3 +2141,7 @@ practice-slot-empty = Emplacement vide
 practice-slot-saved = État sauvegardé
 netplay-service-enabled = Réseau activé
 netplay-service-disabled = Réseau désactivé dans Confidentialité
+course-press = Appuie sur {$key}
+course-release = Relâche {$key}
+calibration-guide = 1 Relâcher · 2 Parcourir toute la plage · 3 Vérifier la réponse corrigée
+menu-save-instant = Enregistrement automatique

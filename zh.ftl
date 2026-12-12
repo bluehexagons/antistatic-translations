@@ -2136,3 +2136,7 @@ practice-slot-empty = 空存档位
 practice-slot-saved = 已保存状态
 netplay-service-enabled = 网络已启用
 netplay-service-disabled = 隐私设置中已禁用网络
+course-press = 按下 {$key}
+course-release = 松开 {$key}
+calibration-guide = 1 松开按键和摇杆 · 2 移动至全范围 · 3 检查校正后的输入
+menu-save-instant = 自动保存

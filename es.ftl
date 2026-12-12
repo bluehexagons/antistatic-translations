@@ -2141,3 +2141,7 @@ practice-slot-empty = Ranura vacía
 practice-slot-saved = Estado guardado
 netplay-service-enabled = Red activada
 netplay-service-disabled = Red desactivada en Privacidad
+course-press = Pulsa {$key}
+course-release = Suelta {$key}
+calibration-guide = 1 Suelta los controles · 2 Recorre todo el rango · 3 Verifica la entrada corregida
+menu-save-instant = Guardado automático

@@ -2136,3 +2136,7 @@ practice-slot-empty = 빈 슬롯
 practice-slot-saved = 상태 저장됨
 netplay-service-enabled = 네트워크 사용
 netplay-service-disabled = 개인정보 설정에서 네트워크 꺼짐
+course-press = {$key} 누르기
+course-release = {$key} 놓기
+calibration-guide = 1 손 떼기 · 2 전체 범위로 움직이기 · 3 보정된 입력 확인
+menu-save-instant = 자동 저장

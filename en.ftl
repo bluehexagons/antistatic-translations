@@ -2161,3 +2161,7 @@ practice-slot-empty = Empty slot
 practice-slot-saved = State saved
 netplay-service-enabled = Networking enabled
 netplay-service-disabled = Networking disabled in Privacy
+course-press = Press {$key}
+course-release = Release {$key}
+calibration-guide = 1 Rest the controls · 2 Move through full range · 3 Check corrected input
+menu-save-instant = Saves automatically

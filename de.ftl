@@ -2142,3 +2142,7 @@ practice-slot-empty = Leerer Speicherplatz
 practice-slot-saved = Zustand gespeichert
 netplay-service-enabled = Netzwerk aktiviert
 netplay-service-disabled = Netzwerk im Datenschutz deaktiviert
+course-press = {$key} drücken
+course-release = {$key} loslassen
+calibration-guide = 1 Loslassen · 2 Voll ausschlagen · 3 Korrigierte Eingabe prüfen
+menu-save-instant = Automatisch gespeichert

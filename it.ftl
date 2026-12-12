@@ -2141,3 +2141,7 @@ practice-slot-empty = Slot vuoto
 practice-slot-saved = Stato salvato
 netplay-service-enabled = Rete attiva
 netplay-service-disabled = Rete disattivata in Privacy
+course-press = Premi {$key}
+course-release = Rilascia {$key}
+calibration-guide = 1 Rilascia i comandi · 2 Copri tutta la corsa · 3 Verifica i valori corretti
+menu-save-instant = Salvataggio automatico
