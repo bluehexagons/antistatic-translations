@@ -2140,3 +2140,6 @@ course-press = {$key} 누르기
 course-release = {$key} 놓기
 calibration-guide = 1 손 떼기 · 2 전체 범위로 움직이기 · 3 보정된 입력 확인
 menu-save-instant = 자동 저장
+video-detail-section = 세부 묘사
+video-lighting-section = 조명
+video-effects-section = 효과

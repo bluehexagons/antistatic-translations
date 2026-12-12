@@ -2146,3 +2146,6 @@ course-press = {$key} drücken
 course-release = {$key} loslassen
 calibration-guide = 1 Loslassen · 2 Voll ausschlagen · 3 Korrigierte Eingabe prüfen
 menu-save-instant = Automatisch gespeichert
+video-detail-section = Details
+video-lighting-section = Beleuchtung
+video-effects-section = Effekte

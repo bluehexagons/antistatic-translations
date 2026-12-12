@@ -2145,3 +2145,6 @@ course-press = Pulsa {$key}
 course-release = Suelta {$key}
 calibration-guide = 1 Suelta los controles · 2 Recorre todo el rango · 3 Verifica la entrada corregida
 menu-save-instant = Guardado automático
+video-detail-section = Detalle
+video-lighting-section = Iluminación
+video-effects-section = Efectos

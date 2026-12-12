@@ -2140,3 +2140,6 @@ course-press = 按下 {$key}
 course-release = 松开 {$key}
 calibration-guide = 1 松开按键和摇杆 · 2 移动至全范围 · 3 检查校正后的输入
 menu-save-instant = 自动保存
+video-detail-section = 细节
+video-lighting-section = 光照
+video-effects-section = 效果

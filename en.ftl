@@ -2165,3 +2165,6 @@ course-press = Press {$key}
 course-release = Release {$key}
 calibration-guide = 1 Rest the controls · 2 Move through full range · 3 Check corrected input
 menu-save-instant = Saves automatically
+video-detail-section = Detail
+video-lighting-section = Lighting
+video-effects-section = Effects

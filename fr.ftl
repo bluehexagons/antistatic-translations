@@ -2145,3 +2145,6 @@ course-press = Appuie sur {$key}
 course-release = Relâche {$key}
 calibration-guide = 1 Relâcher · 2 Parcourir toute la plage · 3 Vérifier la réponse corrigée
 menu-save-instant = Enregistrement automatique
+video-detail-section = Détails
+video-lighting-section = Éclairage
+video-effects-section = Effets

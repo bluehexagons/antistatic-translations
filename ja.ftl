@@ -2140,3 +2140,6 @@ course-press = {$key} を押す
 course-release = {$key} を離す
 calibration-guide = 1 手を離す · 2 全範囲を動かす · 3 補正後の入力を確認
 menu-save-instant = 自動保存
+video-detail-section = 詳細
+video-lighting-section = 照明
+video-effects-section = 効果

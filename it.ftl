@@ -2145,3 +2145,6 @@ course-press = Premi {$key}
 course-release = Rilascia {$key}
 calibration-guide = 1 Rilascia i comandi · 2 Copri tutta la corsa · 3 Verifica i valori corretti
 menu-save-instant = Salvataggio automatico
+video-detail-section = Dettaglio
+video-lighting-section = Illuminazione
+video-effects-section = Effetti

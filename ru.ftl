@@ -2154,3 +2154,6 @@ course-press = Нажми {$key}
 course-release = Отпусти {$key}
 calibration-guide = 1 Отпусти кнопки и стики · 2 Пройди весь диапазон · 3 Проверь коррекцию
 menu-save-instant = Автосохранение
+video-detail-section = Детализация
+video-lighting-section = Освещение
+video-effects-section = Эффекты
