@@ -775,7 +775,6 @@ Start-Battle = Commencer le combat
 # Start Menu
 quit-info = Bouclier + Attaque + Start pour quitter
 paused = EN PAUSE
-tag-info = Croix directionnelle haut/bas pour entrer/sortir
 
 # Pause Menu
 pause-resume = Reprendre

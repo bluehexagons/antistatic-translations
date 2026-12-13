@@ -775,7 +775,6 @@ Start-Battle = Начать бой
 # Start Menu
 quit-info = Щит + Атака + Старт, чтобы выйти
 paused = ПАУЗА
-tag-info = D-Pad вверх/вниз для тега вход/выход
 
 # Pause Menu
 pause-resume = Продолжить

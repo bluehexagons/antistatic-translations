@@ -540,7 +540,7 @@ controls-quick-map-mode-ready = 확인으로 빠른 편집
 controls-quick-map-mode-unavailable = 조작 사용 불가
 controls-quick-map-assign = 할당
 controls-quick-map-assign-input = {$input} 할당
-controls-quick-map-unavailable-status = 이 컨트롤러에서는 빠른 매핑을 사용할 수 없습니다. 변경 사항이 저장되지 않았습니다.
+controls-quick-map-unavailable-status = 이 컨트롤러에서는 빠른 레이아웃을 사용할 수 없습니다. 변경 사항이 저장되지 않았습니다.
 controls-remap-autosave-status = 변경 사항은 자동으로 저장됩니다.
 controls-remap-saved-status = 자동 저장되었습니다.
 controls-remap-save-failed-status = 조작 설정을 저장하지 못했습니다. 다시 시도하세요.
@@ -775,7 +775,6 @@ Start-Battle = 전투 시작
 # Start Menu
 quit-info = 방패 + 공격 + 시작으로 종료
 paused = 일시 중지됨
-tag-info = D-패드 위/아래로 태그 인/아웃
 
 # Pause Menu
 pause-resume = 계속

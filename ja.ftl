@@ -540,7 +540,7 @@ controls-quick-map-mode-ready = 決定でクイック編集
 controls-quick-map-mode-unavailable = 操作を利用できません
 controls-quick-map-assign = 割り当て
 controls-quick-map-assign-input = {$input} を割り当て
-controls-quick-map-unavailable-status = このコントローラーではクイックマップを利用できません。変更は保存されませんでした。
+controls-quick-map-unavailable-status = このコントローラーではクイックレイアウトを利用できません。変更は保存されませんでした。
 controls-remap-autosave-status = 変更は自動保存されます。
 controls-remap-saved-status = 自動保存しました。
 controls-remap-save-failed-status = 操作設定を保存できませんでした。もう一度お試しください。
@@ -775,7 +775,6 @@ Start-Battle = バトルを開始
 # Start Menu
 quit-info = シールド+攻撃+スタートで終了
 paused = 一時停止
-tag-info = Dパッド上下でタグイン/アウト
 
 # Pause Menu
 pause-resume = 続ける

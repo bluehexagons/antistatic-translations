@@ -540,7 +540,7 @@ controls-quick-map-mode-ready = Confirmar abre la edición rápida
 controls-quick-map-mode-unavailable = Controles no disponibles
 controls-quick-map-assign = Asignar
 controls-quick-map-assign-input = Asignar {$input}
-controls-quick-map-unavailable-status = El mapeo rápido no está disponible para este control. No se guardaron cambios.
+controls-quick-map-unavailable-status = El diseño rápido no está disponible para este control. No se guardaron cambios.
 controls-remap-autosave-status = Los cambios se guardan automáticamente.
 controls-remap-saved-status = Guardado automáticamente.
 controls-remap-save-failed-status = No se pudieron guardar los controles. Inténtalo de nuevo.
@@ -775,7 +775,6 @@ Start-Battle = Comenzar batalla
 # Start Menu
 quit-info = Escudo + Ataque + Start para salir
 paused = PAUSA
-tag-info = D-pad arriba / abajo para etiquetar
 
 # Pause Menu
 pause-resume = Reanudar

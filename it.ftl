@@ -540,7 +540,7 @@ controls-quick-map-mode-ready = Conferma apre la modifica rapida
 controls-quick-map-mode-unavailable = Comandi non disponibili
 controls-quick-map-assign = Assegna
 controls-quick-map-assign-input = Assegna {$input}
-controls-quick-map-unavailable-status = La mappatura rapida non è disponibile per questo controller. Nessuna modifica salvata.
+controls-quick-map-unavailable-status = Il layout rapido non è disponibile per questo controller. Nessuna modifica salvata.
 controls-remap-autosave-status = Le modifiche vengono salvate automaticamente.
 controls-remap-saved-status = Salvato automaticamente.
 controls-remap-save-failed-status = Impossibile salvare i comandi. Riprova.
@@ -775,7 +775,6 @@ Start-Battle = Inizia la battaglia
 # Start Menu
 quit-info = Scudo + Attacco + Start per uscire
 paused = PAUSA
-tag-info = D-pad su/giù per entrare/uscire
 
 # Pause Menu
 pause-resume = Riprendi

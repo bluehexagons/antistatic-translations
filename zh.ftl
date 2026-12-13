@@ -540,7 +540,7 @@ controls-quick-map-mode-ready = 确认进入快速编辑
 controls-quick-map-mode-unavailable = 控制不可用
 controls-quick-map-assign = 分配
 controls-quick-map-assign-input = 分配 {$input}
-controls-quick-map-unavailable-status = 此控制器不支持快速映射。未保存任何更改。
+controls-quick-map-unavailable-status = 此控制器不支持快速布局。未保存任何更改。
 controls-remap-autosave-status = 更改会自动保存。
 controls-remap-saved-status = 已自动保存。
 controls-remap-save-failed-status = 无法保存操作设置。请重试。
@@ -775,7 +775,6 @@ Start-Battle = 开始战斗
 # Start Menu
 quit-info = 盾牌 + 攻击 + 开始 以退出
 paused = 已暂停
-tag-info = D-pad 上/下切换标签进出
 
 # Pause Menu
 pause-resume = 继续

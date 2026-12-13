@@ -776,7 +776,6 @@ Start-Battle = Starte den Kampf
 # Start Menu
 quit-info = Schild + Angriff + Start zum Beenden
 paused = PAUSIERT
-tag-info = D-Pad hoch / runter zum Markieren
 
 # Pause Menu
 pause-resume = Fortsetzen
