@@ -774,12 +774,12 @@ Start-Battle = Начать бой
 
 # Start Menu
 quit-info = Щит + Атака + Старт, чтобы выйти
-paused = Приостановлено
+paused = ПАУЗА
 tag-info = D-Pad вверх/вниз для тега вход/выход
 
 # Pause Menu
 pause-resume = Продолжить
-pause-restart = Перезагрузка
+pause-restart = Заново
 pause-quit = Выход
 pause-players = Игроки
 pause-tap-jump = Прыжок вверх
@@ -2132,6 +2132,12 @@ menu-practice-start = Начните здесь
 menu-hold = Удерживайте {$key}
 versus-back-guide = Назад снимает выбор · Удерживайте для выхода
 pause-hint = {$key} — продолжить · Назад — отменить подтверждение
+pause-ready = {$key} — продолжить · Выберите бойца
+pause-claim = Подтвердите, чтобы управлять {$fighter}
+pause-release = Подтвердите, чтобы освободить {$fighter}
+pause-take-over = Подтвердите, чтобы забрать {$fighter} у {$owner}
+pause-jump-on = Прыжок вверх вкл. · Нажмите вверх
+pause-jump-off = Прыжок вверх выкл. · Прыгайте кнопкой
 stage-tools = Тестовые
 menu-settings-count = Применить ({$count})
 menu-expert = Эксперт
