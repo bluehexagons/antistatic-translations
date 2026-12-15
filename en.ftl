@@ -2075,6 +2075,7 @@ startup-error-support = For help, contact { $email }.
 startup-error-detail = Technical detail: { $detail }
 
 # Canvas labels for player badges, controls, and Training data.
+# Match this fighter badge in Controls, pause and results. Adapter sockets keep their hardware labels.
 player-number-badge = P{ $number }
 arcade-between-stocks-remaining = Stocks left: { $value }
 controls-button-up = Up
