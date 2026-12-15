@@ -1227,7 +1227,7 @@ arcade-cpu-level-help = CPU difficulty level for opponents (0 easiest, 6 hardest
 arcade-stocks-help = Stocks per battle.
 arcade-retries-help = Retries before a defeat ends the run.
 arcade-battles-help = Total number of battles in the run.
-arcade-start-help = Begin the run once every joined player has readied up.
+arcade-start-help = Start the run with the players who have joined.
 
 controls-remap-page-help = Rebind menu navigation, console, fullscreen, and training-mode keys.
 controls-remap-reset-binding-help = Reset {$action} to its default binding.
@@ -1274,8 +1274,8 @@ Color = Color
 Leave = Leave
 Not-Joined = Not Joined
 arcade-join-help = Join this arcade run.
-arcade-color-help = Randomize this player color.
-arcade-palette-help = Select this player palette.
+arcade-color-help = Randomize this player's color.
+arcade-palette-help = Preview a palette, then confirm to use it.
 arcade-leave-help = Leave this arcade run.
 arcade-setting-cpu-level = CPU Lv
 arcade-setting-stocks = Stocks
@@ -1286,7 +1286,8 @@ arcade-setting-value = {$label}: {$value}
 arcade-palette = Palette {$number}
 arcade-select-title = ARCADE
 arcade-select-infinite-title = INFINITE BATTLES
-arcade-select-instructions = Confirm join · choose character and palette per player · Back leave
+arcade-select-instructions = Confirm to join · Choose your fighter and palette · Back to leave
+arcade-joined-count = Joined  {$joined} / {$total}
 
 # These strings are shared by Arcade interstitials plus the post-battle / arcade results panels.
 # `results-title-*` receive already-localized character names from gameplay data.
