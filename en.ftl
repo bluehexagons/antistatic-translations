@@ -734,7 +734,7 @@ netplay-settings-rollback-help = Toggle rollback simulation for online matches.
 netplay-settings-buffer-help = Choose how many input frames to buffer, or let netplay choose automatically.
 netplay-settings-force-ipv4-help = Prefer IPv4 when generating LAN invite codes on mixed networks.
 netplay-settings-back-help = Return to the netplay menu.
-netplay-advanced-info = Use these as fallback options when Quick Play or normal lobby codes cannot connect. STUN helps punch through routers for internet play. Direct Connect is best for LAN play or a host with a forwarded UDP port.
+netplay-advanced-info = Use these as fallback options when { Quick-Play } or a normal lobby code fails to connect. STUN helps punch through routers for internet play. { Direct-Connect } is best for LAN play or a host with a forwarded UDP port.
 netplay-advanced-direct-help = Manual fallback. Enter a host:port for LAN play or when the host has forwarded a UDP port.
 netplay-advanced-stun-help = Internet fallback. Share this when normal lobby joins fail and you still need router-assisted hole punching.
 netplay-advanced-lan-help = LAN fallback. Share your reachable local address when both players are on the same network.
@@ -1214,7 +1214,7 @@ video-particle-quality-help = Choose particle effect density.
 video-max-fps-help = Set an optional frame-rate cap.
 video-apply-help = Apply changed video settings.
 
-replays-enabled-help = Record eligible Versus and Quick Play battles in memory. Disable this on memory-constrained systems.
+replays-enabled-help = Record eligible { Versus } and { Quick-Play } battles in memory. Disable this on memory-constrained systems.
 replays-auto-save-help = Save replays automatically at the results screen instead of waiting for a manual save press.
 replays-compression-help = Compress replay files when saving. Disable only if compression causes slow saves.
 
@@ -1830,7 +1830,7 @@ privacy-network-settings = Network settings
 privacy-network-settings-help = Choose services, STUN fallback, address sharing, and IP version.
 network-title = Network settings
 network-matchmaking-enabled = Matchmaking and lobby service
-network-matchmaking-enabled-help = Disable Quick Play, Match by Code, and server lobbies. Direct connections remain available.
+network-matchmaking-enabled-help = Disable { Quick-Play }, { netplay-match-by-code }, and server lobbies. Direct connections remain available.
 network-server = Service URL
 network-server-help = Blank uses the official service. Consented reports also go here. HTTPS is recommended.
 network-stun-enabled = STUN discovery
