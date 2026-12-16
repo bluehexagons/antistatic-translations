@@ -693,6 +693,7 @@ netplay-error-address-required = Gib eine IP-Adresse ein.
 netplay-error-ipv6-format = Setze die IPv6-Adresse vor dem Port in eckige Klammern, zum Beispiel [::1]:45860.
 netplay-error-port-range = Der Port muss zwischen 1 und 65535 liegen.
 netplay-error-lobby-code-version = Diese Version von Antistatic unterstützt den Lobbycode nicht. Prüft, ob ihr beide die aktuelle Version verwendet.
+netplay-error-peer-version = Die Spielversionen unterscheiden sich. Verwendet denselben Build, um zusammen zu spielen.
 netplay-error-direct = Die Verbindung zum anderen Spieler ist fehlgeschlagen. Prüfe die Adresse und Firewall-Einstellungen und versuche es erneut.
 netplay-error-canceled = Verbindung abgebrochen.
 matchmaking-error-offline = Der Matchmaking-Server ist offline oder nicht erreichbar. Versuche es später erneut.

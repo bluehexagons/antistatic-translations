@@ -693,6 +693,7 @@ netplay-error-address-required = IP アドレスを入力してください。
 netplay-error-ipv6-format = ポート番号を指定する場合は、IPv6 アドレスを角括弧で囲んでください。例: [::1]:45860
 netplay-error-port-range = ポート番号は 1 から 65535 の範囲で指定してください。
 netplay-error-lobby-code-version = このバージョンの Antistatic ではこのロビーコードを使えません。両方のプレイヤーが最新版を使っているか確認してください。
+netplay-error-peer-version = ゲームのバージョンが異なります。同じビルドを使用してください。
 netplay-error-direct = 相手に接続できませんでした。アドレスとファイアウォールの設定を確認して、もう一度試してください。
 netplay-error-canceled = 接続をキャンセルしました。
 matchmaking-error-offline = マッチングサーバーに接続できません。後でもう一度試してください。

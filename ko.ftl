@@ -693,6 +693,7 @@ netplay-error-address-required = IP 주소를 입력하세요.
 netplay-error-ipv6-format = 포트를 입력할 때 IPv6 주소를 대괄호로 묶으세요. 예: [::1]:45860
 netplay-error-port-range = 포트 번호는 1에서 65535 사이여야 합니다.
 netplay-error-lobby-code-version = 이 버전의 Antistatic은 해당 대기실 코드를 지원하지 않습니다. 두 플레이어 모두 최신 버전을 사용하는지 확인하세요.
+netplay-error-peer-version = 게임 버전이 다릅니다. 함께 플레이하려면 같은 빌드를 사용하세요.
 netplay-error-direct = 상대 플레이어에게 연결할 수 없습니다. 주소와 방화벽 설정을 확인하고 다시 시도하세요.
 netplay-error-canceled = 연결이 취소되었습니다.
 matchmaking-error-offline = 매칭 서버가 오프라인이거나 연결할 수 없습니다. 나중에 다시 시도하세요.

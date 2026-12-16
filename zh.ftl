@@ -693,6 +693,7 @@ netplay-error-address-required = 请输入 IP 地址。
 netplay-error-ipv6-format = 请在端口前用方括号括住 IPv6 地址，例如 [::1]:45860。
 netplay-error-port-range = 端口号必须在 1 到 65535 之间。
 netplay-error-lobby-code-version = 此版本的 Antistatic 不支持该房间代码。请确认双方都已更新游戏。
+netplay-error-peer-version = 游戏版本不一致。请使用相同的构建版本联机。
 netplay-error-direct = 无法连接另一位玩家。请检查地址和防火墙设置后重试。
 netplay-error-canceled = 连接已取消。
 matchmaking-error-offline = 无法连接匹配服务器。请稍后重试。

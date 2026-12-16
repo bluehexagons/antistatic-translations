@@ -693,6 +693,7 @@ netplay-error-address-required = 請輸入 IP 位址。
 netplay-error-ipv6-format = 請在連接埠前用方括號括住 IPv6 位址，例如 [::1]:45860。
 netplay-error-port-range = 連接埠號碼必須介乎 1 至 65535。
 netplay-error-lobby-code-version = 此版本的 Antistatic 不支援該房間代碼。請確認雙方都已更新遊戲。
+netplay-error-peer-version = 遊戲版本不一致。請使用相同的組建版本連線遊玩。
 netplay-error-direct = 無法連線至另一位玩家。請檢查位址和防火牆設定後再試。
 netplay-error-canceled = 已取消連線。
 matchmaking-error-offline = 無法連線至配對伺服器。請稍後再試。
