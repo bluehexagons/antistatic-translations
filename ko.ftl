@@ -1277,6 +1277,16 @@ arcade-setting-starting-stocks = 시작 스톡
 arcade-setting-retries = 재시도
 arcade-setting-battles = 배틀 수
 arcade-setting-value = {$label}: {$value}
+fighter-palette-name =
+    { $number ->
+        [1] 기본
+        [2] 대체
+        [3] 어두움
+        [4] 밝음
+        [5] 선명함
+        [6] 차분함
+       *[other] 팔레트 {$number}
+    }
 arcade-palette = 팔레트 {$number}
 arcade-select-title = 아케이드
 arcade-select-infinite-title = 무한 배틀

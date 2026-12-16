@@ -1282,6 +1282,16 @@ arcade-setting-starting-stocks = Стартовые стоки
 arcade-setting-retries = Попытки
 arcade-setting-battles = Бои
 arcade-setting-value = {$label}: {$value}
+fighter-palette-name =
+    { $number ->
+        [1] Основная
+        [2] Вторая
+        [3] Тёмная
+        [4] Светлая
+        [5] Яркая
+        [6] Мягкая
+       *[other] Палитра {$number}
+    }
 arcade-palette = Палитра {$number}
 arcade-select-title = АРКАДА
 arcade-select-infinite-title = БЕСКОНЕЧНЫЕ БОИ

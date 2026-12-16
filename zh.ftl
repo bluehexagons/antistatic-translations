@@ -1277,6 +1277,16 @@ arcade-setting-starting-stocks = 初始命数
 arcade-setting-retries = 重试次数
 arcade-setting-battles = 战斗数
 arcade-setting-value = {$label}: {$value}
+fighter-palette-name =
+    { $number ->
+        [1] 主要
+        [2] 备选
+        [3] 深色
+        [4] 浅色
+        [5] 鲜艳
+        [6] 柔和
+       *[other] 配色 {$number}
+    }
 arcade-palette = 配色 {$number}
 arcade-select-title = 街机
 arcade-select-infinite-title = 无限战斗

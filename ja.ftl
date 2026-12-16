@@ -1277,6 +1277,16 @@ arcade-setting-starting-stocks = 初期ストック
 arcade-setting-retries = リトライ
 arcade-setting-battles = バトル数
 arcade-setting-value = {$label}: {$value}
+fighter-palette-name =
+    { $number ->
+        [1] 基本
+        [2] 別配色
+        [3] ダーク
+        [4] ライト
+        [5] 鮮やか
+        [6] シック
+       *[other] パレット {$number}
+    }
 arcade-palette = パレット {$number}
 arcade-select-title = アーケード
 arcade-select-infinite-title = 無限バトル

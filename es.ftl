@@ -1277,6 +1277,16 @@ arcade-setting-starting-stocks = Vidas iniciales
 arcade-setting-retries = Reintentos
 arcade-setting-battles = Combates
 arcade-setting-value = {$label}: {$value}
+fighter-palette-name =
+    { $number ->
+        [1] Principal
+        [2] Alterna
+        [3] Oscura
+        [4] Clara
+        [5] Viva
+        [6] Tenue
+       *[other] Paleta {$number}
+    }
 arcade-palette = Paleta {$number}
 arcade-select-title = ARCADE
 arcade-select-infinite-title = COMBATES INFINITOS
