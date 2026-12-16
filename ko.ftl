@@ -187,6 +187,9 @@ point-lights-on = 점광원: 켜기
 particles-low = 파티클: 낮음
 particles-medium = 파티클: 중간
 particles-full = 파티클: 높음
+particles-cinematic = 파티클: 시네마틱
+particles-max = 파티클: 최대
+particles-off = 파티클: 끄기
 
 
 max-fps-off = 최대 FPS: 끄기

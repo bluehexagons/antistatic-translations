@@ -186,7 +186,10 @@ point-lights-on = Точечные источники света: Вкл
 
 particles-low = Частицы: Низко
 particles-medium = Частицы: Средне
-particles-full = Частицы: Максимум
+particles-full = Частицы: Высоко
+particles-cinematic = Частицы: Кино
+particles-max = Частицы: Максимум
+particles-off = Частицы: Выкл
 
 
 max-fps-off = Макс. FPS: Выкл

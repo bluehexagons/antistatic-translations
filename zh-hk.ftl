@@ -187,6 +187,9 @@ point-lights-on = 點光源：開啟
 particles-low = 粒子：低
 particles-medium = 粒子：中
 particles-full = 粒子：高
+particles-cinematic = 粒子：電影級
+particles-max = 粒子：最高
+particles-off = 粒子：關閉
 
 
 max-fps-off = 最大幀率：關閉

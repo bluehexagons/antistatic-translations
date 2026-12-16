@@ -187,6 +187,9 @@ point-lights-on = ポイントライト：オン
 particles-low = パーティクル：低
 particles-medium = パーティクル：中
 particles-full = パーティクル：高
+particles-cinematic = パーティクル：シネマティック
+particles-max = パーティクル：最大
+particles-off = パーティクル：オフ
 
 
 max-fps-off = 最大FPS：オフ

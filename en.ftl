@@ -185,7 +185,10 @@ point-lights-on = Point Lights: On
 
 particles-low = Particles: Low
 particles-medium = Particles: Medium
-particles-full = Particles: Full
+particles-full = Particles: High
+particles-cinematic = Particles: Cinematic
+particles-max = Particles: Max
+particles-off = Particles: Off
 
 max-fps-off = Max FPS: Off
 max-fps-30 = Max FPS: 30

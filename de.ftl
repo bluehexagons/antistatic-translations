@@ -186,7 +186,10 @@ point-lights-on = Punktlichter: An
 
 particles-low = Partikel: Niedrig
 particles-medium = Partikel: Mittel
-particles-full = Partikel: Voll
+particles-full = Partikel: Hoch
+particles-cinematic = Partikel: Kinoqualität
+particles-max = Partikel: Maximum
+particles-off = Partikel: Aus
 
 
 max-fps-off = Max. FPS: Aus

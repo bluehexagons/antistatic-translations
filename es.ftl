@@ -186,7 +186,10 @@ point-lights-on = Luces puntuales: Activadas
 
 particles-low = Partículas: Bajo
 particles-medium = Partículas: Medio
-particles-full = Partículas: Completo
+particles-full = Partículas: Alto
+particles-cinematic = Partículas: Cinemático
+particles-max = Partículas: Máximo
+particles-off = Partículas: Desactivado
 
 
 max-fps-off = FPS máx.: Desactivado
