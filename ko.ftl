@@ -2176,3 +2176,13 @@ menu-save-instant = 자동 저장
 video-detail-section = 세부 묘사
 video-lighting-section = 조명
 video-effects-section = 효과
+
+# Shared controller testing and calibration
+controls-quick-calibration = 빠른 보정
+controls-test = 버튼 테스트
+shared-test-hint = 자유롭게 입력을 테스트하세요. 메뉴 동작은 실행되지 않습니다.
+shared-calibration-start = 확인을 길게 눌러 내 컨트롤러를 보정하세요.
+shared-calibration-rest = 모든 버튼과 양쪽 스틱에서 손을 떼세요.
+shared-calibration-range = 양쪽 스틱을 끝까지 돌리고 양쪽 트리거를 끝까지 누르세요.
+shared-calibration-review = 확인을 눌러 현재 연결에 적용하세요.
+shared-test-exit = 누구나 뒤로를 길게 눌러 나갈 수 있습니다.

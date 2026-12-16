@@ -2202,3 +2202,13 @@ menu-save-instant = Saves automatically
 video-detail-section = Detail
 video-lighting-section = Lighting
 video-effects-section = Effects
+
+# Shared controller testing and calibration
+controls-quick-calibration = Quick Calibration
+controls-test = Button Test
+shared-test-hint = Test any input. Buttons have no menu actions here.
+shared-calibration-start = Hold Confirm to calibrate your controller.
+shared-calibration-rest = Release all buttons and let both sticks rest.
+shared-calibration-range = Rotate both sticks fully and squeeze both triggers.
+shared-calibration-review = Press Confirm to apply for this connection.
+shared-test-exit = Any player can hold Back to leave.

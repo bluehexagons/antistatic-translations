@@ -2190,3 +2190,13 @@ menu-save-instant = Автосохранение
 video-detail-section = Детализация
 video-lighting-section = Освещение
 video-effects-section = Эффекты
+
+# Shared controller testing and calibration
+controls-quick-calibration = Быстрая калибровка
+controls-test = Проверка кнопок
+shared-test-hint = Проверьте ввод. Кнопки не вызывают действия меню.
+shared-calibration-start = Удерживайте подтверждение для калибровки своего контроллера.
+shared-calibration-rest = Отпустите все кнопки и оба стика.
+shared-calibration-range = Проведите обоими стиками по краю и полностью нажмите оба триггера.
+shared-calibration-review = Нажмите подтверждение для применения до отключения.
+shared-test-exit = Любой игрок может удерживать «Назад» для выхода.

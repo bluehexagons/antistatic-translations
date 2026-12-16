@@ -2182,3 +2182,13 @@ menu-save-instant = Automatisch gespeichert
 video-detail-section = Details
 video-lighting-section = Beleuchtung
 video-effects-section = Effekte
+
+# Shared controller testing and calibration
+controls-quick-calibration = Schnellkalibrierung
+controls-test = Tastentest
+shared-test-hint = Teste alle Eingaben. Die Tasten lösen keine Menüaktionen aus.
+shared-calibration-start = Zum Kalibrieren deines Controllers Bestätigen halten.
+shared-calibration-rest = Lass alle Tasten und beide Sticks los.
+shared-calibration-range = Drehe beide Sticks ganz und drücke beide Trigger durch.
+shared-calibration-review = Zum Übernehmen für diese Verbindung Bestätigen drücken.
+shared-test-exit = Alle können zum Verlassen Zurück halten.

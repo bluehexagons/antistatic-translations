@@ -2181,3 +2181,13 @@ menu-save-instant = Salvataggio automatico
 video-detail-section = Dettaglio
 video-lighting-section = Illuminazione
 video-effects-section = Effetti
+
+# Shared controller testing and calibration
+controls-quick-calibration = Calibrazione rapida
+controls-test = Test pulsanti
+shared-test-hint = Prova tutti i comandi. I pulsanti non attivano azioni del menu.
+shared-calibration-start = Tieni premuto Conferma per calibrare il controller.
+shared-calibration-rest = Rilascia tutti i pulsanti e le due levette.
+shared-calibration-range = Ruota entrambe le levette al massimo e premi a fondo i grilletti.
+shared-calibration-review = Premi Conferma per applicare a questa connessione.
+shared-test-exit = Chiunque può tenere premuto Indietro per uscire.

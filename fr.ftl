@@ -2181,3 +2181,13 @@ menu-save-instant = Enregistrement automatique
 video-detail-section = Détails
 video-lighting-section = Éclairage
 video-effects-section = Effets
+
+# Shared controller testing and calibration
+controls-quick-calibration = Calibrage rapide
+controls-test = Test des boutons
+shared-test-hint = Testez les commandes. Les boutons n’activent aucune action du menu.
+shared-calibration-start = Maintenez Confirmer pour calibrer votre manette.
+shared-calibration-rest = Relâchez tous les boutons et les deux sticks.
+shared-calibration-range = Faites tourner les deux sticks à fond et enfoncez les deux gâchettes.
+shared-calibration-review = Appuyez sur Confirmer pour appliquer à cette connexion.
+shared-test-exit = Chaque joueur peut maintenir Retour pour quitter.

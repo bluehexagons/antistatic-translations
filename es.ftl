@@ -2181,3 +2181,13 @@ menu-save-instant = Guardado automático
 video-detail-section = Detalle
 video-lighting-section = Iluminación
 video-effects-section = Efectos
+
+# Shared controller testing and calibration
+controls-quick-calibration = Calibración rápida
+controls-test = Prueba de botones
+shared-test-hint = Prueba cualquier entrada. Los botones no activan acciones del menú.
+shared-calibration-start = Mantén pulsado Confirmar para calibrar tu mando.
+shared-calibration-rest = Suelta todos los botones y deja ambas palancas en reposo.
+shared-calibration-range = Gira ambas palancas al máximo y aprieta ambos gatillos.
+shared-calibration-review = Pulsa Confirmar para aplicar a esta conexión.
+shared-test-exit = Cualquiera puede mantener Atrás para salir.

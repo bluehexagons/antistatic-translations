@@ -2176,3 +2176,13 @@ menu-save-instant = 自动保存
 video-detail-section = 细节
 video-lighting-section = 光照
 video-effects-section = 效果
+
+# Shared controller testing and calibration
+controls-quick-calibration = 快速校准
+controls-test = 按键测试
+shared-test-hint = 可自由测试输入。按键不会触发菜单操作。
+shared-calibration-start = 长按确认键校准自己的手柄。
+shared-calibration-rest = 松开所有按键，让两个摇杆回中。
+shared-calibration-range = 沿外圈转动两个摇杆，并将两个扳机按到底。
+shared-calibration-review = 按确认键应用，仅本次连接有效。
+shared-test-exit = 任意玩家长按返回键即可退出。

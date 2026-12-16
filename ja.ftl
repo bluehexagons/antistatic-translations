@@ -2176,3 +2176,13 @@ menu-save-instant = 自動保存
 video-detail-section = 詳細
 video-lighting-section = 照明
 video-effects-section = 効果
+
+# Shared controller testing and calibration
+controls-quick-calibration = 簡易調整
+controls-test = ボタンテスト
+shared-test-hint = 自由に入力を試せます。ボタンでメニューは操作されません。
+shared-calibration-start = 決定を長押しして自分のコントローラーを調整します。
+shared-calibration-rest = すべてのボタンと両方のスティックから手を離します。
+shared-calibration-range = 両スティックを外周に沿って回し、両トリガーを押し込みます。
+shared-calibration-review = 決定を押すと、接続中のみ適用されます。
+shared-test-exit = どのプレイヤーも戻るの長押しで終了できます。
