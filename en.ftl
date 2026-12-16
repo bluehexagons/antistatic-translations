@@ -80,7 +80,7 @@ battle-results = Battle Results
 Settings = Settings
 Controls = Controls
 Discord = Discord ↗
-Guide = Guide ↗
+Guide = Guide
 
 # Settings Menu
 SETTINGS = SETTINGS
@@ -994,8 +994,9 @@ netplay-settings-help = Adjust netplay behavior.
 netplay-advanced-help = Choose a connection tool.
 settings-help = Choose a settings category.
 help-discord-help = Open the Antistatic Discord community in your browser.
-help-guide-help = Open the online Antistatic guide in your browser.
-help-adapter-guide-help = Open Dolphin setup notes for the official GameCube controller adapter.
+help-guide-help = Read the in-game guide to your first match, movement, attacks and defense.
+guide-recovery = Recovery
+help-adapter-guide-help = Set up and test a GameCube controller adapter.
 Adapter-Guide = Adapter Guide
 Open-Dolphin-Guide = Open Dolphin Guide
 NATIVE-ADAPTER-HELP = ADAPTER HELP
@@ -2013,19 +2014,19 @@ native-adapter-hardware-note = Connect the data USB lead. A second lead, when pr
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows: if access fails, open Zadig, enable List All Devices, select WUP-028 / 057E:0337, and install WinUSB. Check the exact device before changing its driver.
-        [linux] Linux: working adapters need no extra rule. If access is denied, the setup below grants access to the active desktop session. Reconnect after setup, then rescan.
+        [linux] Linux: working adapters need no extra rule. If access is denied, copy Linux Setup below, review it and run it in a terminal as the active desktop user.
        *[other] Packaged adapter support targets Windows and Linux. This platform has not been verified; consult the adapter guide before changing system setup.
     }
 native-adapter-access-existing = The copied Linux setup creates a dedicated rule only if that file does not already exist. Review an existing file instead of replacing it.
 native-adapter-polling-meaning = The game option controls application reads. It does not install drivers or change the USB interval. Measured Hz counts accepted reports, not input latency.
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux: faster USB intervals need separate system setup, such as usb_oc. Close adapter users first; changing the interval can reset devices.
-        [win32] Windows: close the game. For WUP-028 (057E:0337), follow the linked HIDUSBF NoPatch setup, choose 500 Hz and Restart. Then enable Higher adapter polling here; try 1000 Hz after a stable check.
+        [linux] Close adapter apps. Install usb_oc-dkms with matching kernel headers. For 057e:0337, use interval 2 for 500 Hz or 1 for 1000 Hz. Changing intervals resets devices.
+        [win32] Close the game. Run HIDUSBF NoPatch Setup.exe /all as administrator. Verify WUP-028 (057E:0337), install the service, enable Filter On Device, choose 500 Hz and click Restart.
        *[other] Higher polling on this platform has not been verified. Check system support and measure each adapter before keeping a configuration.
     }
-native-adapter-polling-check = Requested Hz can exceed actual delivery or controller scan speed. Keep the fastest stable setting; try 500/250 Hz if unreliable. To undo HIDUSBF, clear Filter On Device and Restart before removing its service.
-native-adapter-polling-setup-link = Open polling setup guide ↗
+native-adapter-polling-check = Enable higher polling and check each measured rate. If unstable, try 250 Hz.
+native-adapter-windows-restore = To undo HIDUSBF, clear Filter On Device and restart the device before removing the service.
 
 native-adapter-topic-controllers = Other controllers
 native-adapter-controllers-meaning = Xbox, PlayStation and other USB/Bluetooth pads use Controls with their normal system driver. Do not replace their driver with the GameCube adapter’s WinUSB driver.
@@ -2036,7 +2037,7 @@ native-adapter-platform-controllers =
        *[other] Check the system’s controller support and the vendor’s connection instructions first. Try a wired connection. Antistatic packages currently target Windows and Linux.
     }
 native-adapter-controllers-check = Some wired pads have vendor polling modes; follow the exact model’s guide. Bluetooth has different limits. Higher adapter polling affects native GameCube adapters only.
-native-adapter-controllers-setup-link = Open controller setup guide ↗
+native-adapter-verify = Reconnect the adapter and rescan in Native Adapter. Plug in a controller and press a button. Check its port, then test input in Controls.
 
 # Independent graphics quality groups
 video-detail-preset-value = Detail: { TRANSLATE($value) }

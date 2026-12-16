@@ -80,7 +80,7 @@ battle-results = Resultados del combate
 Settings = Opciones
 Controls = Controles
 Discord = Discord ↗
-Guide = Guía ↗
+Guide = Guía
 
 # Settings Menu
 SETTINGS = OPCIONES
@@ -994,8 +994,9 @@ netplay-settings-help = Ajusta el comportamiento del juego en línea.
 netplay-advanced-help = Elige una herramienta de conexión.
 settings-help = Elige una categoría de ajustes.
 help-discord-help = Abre la comunidad de Antistatic en Discord en tu navegador.
-help-guide-help = Abre la guía en línea de Antistatic en tu navegador.
-help-adapter-guide-help = Abre las notas de configuración de Dolphin para el adaptador oficial de mando de GameCube.
+help-guide-help = Consulta cómo empezar una partida, moverte, atacar y defenderte sin salir del juego.
+guide-recovery = Recuperación
+help-adapter-guide-help = Configura y prueba un adaptador de mando de GameCube.
 Adapter-Guide = Guía del adaptador
 Open-Dolphin-Guide = Abrir guía de Dolphin
 NATIVE-ADAPTER-HELP = AYUDA DEL ADAPTADOR
@@ -1993,19 +1994,19 @@ native-adapter-hardware-note = Conecta el cable USB de datos. Si hay un segundo 
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows: si falla el acceso, abre Zadig, activa List All Devices, selecciona WUP-028 / 057E:0337 e instala WinUSB. Comprueba que sea el dispositivo correcto antes de cambiar su controlador.
-        [linux] Linux: los adaptadores que funcionan no necesitan reglas adicionales. Si se deniega el acceso, la configuración de abajo concede acceso a la sesión de escritorio activa. Vuelve a conectar el adaptador después de configurarlo y busca otra vez.
+        [linux] Linux: si ya funciona, no necesitas otra regla. Si se deniega el acceso, copia la configuración de Linux, revísala y ejecútala en un terminal con tu usuario de escritorio.
        *[other] La compatibilidad de los adaptadores incluidos está dirigida a Windows y Linux. Esta plataforma no se ha verificado; consulta la guía del adaptador antes de cambiar la configuración del sistema.
     }
 native-adapter-access-existing = La configuración de Linux copiada crea una regla específica solo si ese archivo aún no existe. Revisa cualquier archivo existente en vez de reemplazarlo.
 native-adapter-polling-meaning = La opción del juego controla las lecturas de la aplicación. No instala controladores ni cambia el intervalo USB. Los Hz medidos cuentan las notificaciones aceptadas, no la latencia de entrada.
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux: los intervalos USB más rápidos requieren una configuración del sistema aparte, como usb_oc. Cierra primero los programas que usan el adaptador; cambiar el intervalo puede reiniciar los dispositivos.
-        [win32] Windows: cierra el juego. Para WUP-028 (057E:0337), sigue la guía enlazada de HIDUSBF NoPatch, elige 500 Hz y Restart. Después activa aquí el sondeo rápido del adaptador; prueba 1000 Hz tras comprobar la estabilidad.
+        [linux] Cierra las aplicaciones del adaptador. Instala usb_oc-dkms con las cabeceras de tu kernel. Para 057e:0337 usa el intervalo 2 para 500 Hz o 1 para 1000 Hz. El cambio reinicia los dispositivos.
+        [win32] Cierra el juego. Ejecuta Setup.exe /all de HIDUSBF NoPatch como administrador. Verifica WUP-028 (057E:0337), instala el servicio, activa Filter On Device, elige 500 Hz y pulsa Restart.
        *[other] No se ha verificado el sondeo más rápido en esta plataforma. Comprueba la compatibilidad del sistema y mide cada adaptador antes de conservar una configuración.
     }
-native-adapter-polling-check = Los Hz solicitados pueden superar la entrega real o el muestreo del mando. Conserva el ajuste más rápido y estable; si falla, prueba 500/250 Hz. Para quitar HIDUSBF, desmarca Filter On Device y pulsa Restart antes de eliminar el servicio.
-native-adapter-polling-setup-link = Abrir la guía de configuración del sondeo ↗
+native-adapter-polling-check = Activa el sondeo rápido y comprueba cada tasa medida. Si falla, prueba 250 Hz.
+native-adapter-windows-restore = Antes de quitar el servicio HIDUSBF, desmarca Filter On Device y reinicia el dispositivo.
 
 native-adapter-topic-controllers = Otros mandos
 native-adapter-controllers-meaning = Los mandos Xbox, PlayStation y otros USB/Bluetooth usan Controles con su controlador habitual del sistema. No lo sustituyas por el controlador WinUSB del adaptador de GameCube.
@@ -2016,7 +2017,7 @@ native-adapter-platform-controllers =
        *[other] Consulta primero la compatibilidad del sistema y las instrucciones de conexión del fabricante. Prueba por cable. Los paquetes de Antistatic se orientan actualmente a Windows y Linux.
     }
 native-adapter-controllers-check = Algunos mandos por cable ofrecen modos de sondeo del fabricante; sigue la guía del modelo exacto. Bluetooth tiene otros límites. El sondeo rápido del adaptador solo afecta a adaptadores nativos de GameCube.
-native-adapter-controllers-setup-link = Abrir guía de mandos ↗
+native-adapter-verify = Vuelve a conectar el adaptador y búscalo en Adaptador nativo. Conecta un mando y pulsa un botón. Comprueba el puerto y prueba las entradas en Controles.
 
 # Independent graphics quality groups
 video-detail-preset-value = Detalle: { TRANSLATE($value) }

@@ -90,7 +90,7 @@ battle-results = Résultats du combat
 Settings = Paramètres
 Controls = Contrôles
 Discord = Discord ↗
-Guide = Guide ↗
+Guide = Guide
 
 # Settings Menu
 SETTINGS = PARAMÈTRES
@@ -994,8 +994,9 @@ netplay-settings-help = Ajustez le comportement du jeu en ligne.
 netplay-advanced-help = Choisissez un outil de connexion.
 settings-help = Choisissez une catégorie de paramètres.
 help-discord-help = Ouvrez la communauté Antistatic sur Discord dans votre navigateur.
-help-guide-help = Ouvrez le guide en ligne d'Antistatic dans votre navigateur.
-help-adapter-guide-help = Ouvrez les notes de configuration de Dolphin pour l'adaptateur officiel de manette GameCube.
+help-guide-help = Consultez le guide en jeu pour lancer un match, vous déplacer, attaquer et vous défendre.
+guide-recovery = Retour sur scène
+help-adapter-guide-help = Configurez et testez un adaptateur pour manettes GameCube.
 Adapter-Guide = Guide de l'adaptateur
 Open-Dolphin-Guide = Ouvrir le guide Dolphin
 NATIVE-ADAPTER-HELP = AIDE DE L'ADAPTATEUR
@@ -1993,19 +1994,19 @@ native-adapter-hardware-note = Branchez le câble USB de données. Un second câ
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows : si l’accès échoue, ouvrez Zadig, activez List All Devices, sélectionnez WUP-028 / 057E:0337 et installez WinUSB. Vérifiez qu’il s’agit du bon périphérique avant de modifier son pilote.
-        [linux] Linux : les adaptateurs fonctionnels n’ont pas besoin de règle supplémentaire. En cas de refus d’accès, la configuration ci-dessous autorise la session de bureau active. Reconnectez l’adaptateur après la configuration, puis relancez la recherche.
+        [linux] Linux : si tout fonctionne, aucune règle à ajouter. En cas de refus, copiez la configuration Linux ci-dessous, vérifiez-la et exécutez-la dans un terminal de votre session.
        *[other] La prise en charge des adaptateurs fournis cible Windows et Linux. Cette plateforme n’a pas été vérifiée ; consultez le guide de l’adaptateur avant de modifier la configuration du système.
     }
 native-adapter-access-existing = La configuration Linux copiée crée une règle dédiée uniquement si ce fichier n’existe pas déjà. Examinez un fichier existant au lieu de le remplacer.
 native-adapter-polling-meaning = L’option du jeu contrôle les lectures de l’application. Elle n’installe pas de pilotes et ne modifie pas l’intervalle USB. Les Hz mesurés comptent les rapports acceptés, pas la latence d’entrée.
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux : les intervalles USB plus rapides nécessitent une configuration système distincte, comme usb_oc. Fermez d’abord les programmes qui utilisent l’adaptateur ; modifier l’intervalle peut réinitialiser les appareils.
-        [win32] Windows : fermez le jeu. Pour WUP-028 (057E:0337), suivez le guide HIDUSBF NoPatch lié, choisissez 500 Hz puis Restart. Activez ensuite le polling élevé ici ; essayez 1000 Hz après un test stable.
+        [linux] Fermez les applications de l’adaptateur. Installez usb_oc-dkms et les en-têtes du noyau actif. Pour 057e:0337, choisissez l’intervalle 2 pour 500 Hz ou 1 pour 1000 Hz. Ce changement réinitialise les périphériques.
+        [win32] Fermez le jeu. Lancez Setup.exe /all de HIDUSBF NoPatch en tant qu’administrateur. Vérifiez WUP-028 (057E:0337), installez le service, cochez Filter On Device, choisissez 500 Hz puis Restart.
        *[other] L’interrogation plus rapide n’a pas été vérifiée sur cette plateforme. Vérifiez la prise en charge du système et mesurez chaque adaptateur avant de conserver une configuration.
     }
-native-adapter-polling-check = Les Hz demandés peuvent dépasser la réception réelle ou le balayage de la manette. Gardez le réglage le plus rapide et stable ; sinon essayez 500/250 Hz. Pour retirer HIDUSBF, décochez Filter On Device et cliquez sur Restart avant de supprimer son service.
-native-adapter-polling-setup-link = Ouvrir le guide de configuration de l’interrogation ↗
+native-adapter-polling-check = Activez la fréquence élevée et vérifiez les mesures. Si nécessaire, essayez 250 Hz.
+native-adapter-windows-restore = Avant de supprimer le service HIDUSBF, décochez Filter On Device et redémarrez le périphérique.
 
 native-adapter-topic-controllers = Autres manettes
 native-adapter-controllers-meaning = Les manettes Xbox, PlayStation et autres USB/Bluetooth utilisent Commandes avec leur pilote système habituel. Ne le remplacez pas par le pilote WinUSB de l’adaptateur GameCube.
@@ -2016,7 +2017,7 @@ native-adapter-platform-controllers =
        *[other] Vérifiez d’abord la prise en charge du système et les instructions de connexion du fabricant. Essayez en filaire. Les paquets Antistatic ciblent actuellement Windows et Linux.
     }
 native-adapter-controllers-check = Certaines manettes filaires proposent des modes de polling du fabricant : suivez le guide du modèle exact. Bluetooth a d’autres limites. Le polling élevé concerne seulement les adaptateurs GameCube natifs.
-native-adapter-controllers-setup-link = Ouvrir le guide des manettes ↗
+native-adapter-verify = Rebranchez l’adaptateur et relancez la recherche dans Adaptateur natif. Branchez une manette et appuyez sur un bouton. Vérifiez le port et testez les commandes.
 
 # Independent graphics quality groups
 video-detail-preset-value = Détails: { TRANSLATE($value) }

@@ -80,7 +80,7 @@ battle-results = 对战结果
 Settings = 设置
 Controls = 操作
 Discord = Discord ↗
-Guide = 指南 ↗
+Guide = 指南
 
 # Settings Menu
 SETTINGS = 设置
@@ -994,8 +994,9 @@ netplay-settings-help = 调整联机行为。
 netplay-advanced-help = 选择一种连接方式。
 settings-help = 选择一个设置类别。
 help-discord-help = 在浏览器中打开 Antistatic Discord 社区。
-help-guide-help = 在浏览器中打开 Antistatic 在线指南。
-help-adapter-guide-help = 打开官方 GameCube 控制器适配器的 Dolphin 设置说明。
+help-guide-help = 在游戏内查看如何开始首场比赛、移动、进攻和防守。
+guide-recovery = 回场
+help-adapter-guide-help = 设置并测试 GameCube 手柄转接器。
 Adapter-Guide = 适配器指南
 Open-Dolphin-Guide = 打开 Dolphin 指南
 NATIVE-ADAPTER-HELP = 适配器帮助
@@ -1988,19 +1989,19 @@ native-adapter-hardware-note = 请连接 USB 数据线。若有第二根线，�
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows：如果无法访问，请打开 Zadig，启用 List All Devices，选择 WUP-028 / 057E:0337 并安装 WinUSB。更改驱动程序前，请确认设备无误。
-        [linux] Linux：正常工作的适配器无需额外规则。如果访问被拒绝，下方设置会授予当前桌面会话访问权限。设置完成后重新连接适配器，再次扫描。
+        [linux] Linux：若能正常使用，无需添加规则。若访问被拒绝，请复制下方的 Linux 设置，检查后在当前桌面会话的终端中运行。
        *[other] 随附的适配器支持面向 Windows 和 Linux。此平台未经验证；更改系统设置前，请查阅适配器指南。
     }
 native-adapter-access-existing = 复制的 Linux 设置仅在目标文件不存在时才会创建专用规则。若文件已存在，请先检查，不要直接替换。
 native-adapter-polling-meaning = 游戏选项控制应用程序读取数据的频率。它不会安装驱动程序，也不会更改 USB 间隔。实测 Hz 统计已接受的报告次数，不代表输入延迟。
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux：更快的 USB 间隔需要单独进行系统设置，例如 usb_oc。请先关闭正在使用适配器的程序；更改间隔可能会重置设备。
-        [win32] Windows：先关闭游戏。对于 WUP-028（057E:0337），按链接中的 HIDUSBF NoPatch 指南设置，选择 500 Hz 并点击 Restart。然后在此开启较高轮询率；确认稳定后再尝试 1000 Hz。
+        [linux] 关闭占用转接器的应用，安装 usb_oc-dkms 和匹配的内核头文件。将 057e:0337 的间隔设为 2（500 Hz）或 1（1000 Hz）。更改间隔会重置设备。
+        [win32] 关闭游戏，以管理员身份运行 HIDUSBF NoPatch 的 Setup.exe /all。核对 WUP-028（057E:0337），安装服务，勾选 Filter On Device，选择 500 Hz 并点击 Restart。
        *[other] 此平台上的更快轮询未经验证。保留配置前，请确认系统支持并测量每个适配器。
     }
-native-adapter-polling-check = 请求的 Hz 可能高于实际接收率或手柄扫描速度。保留最快且稳定的设置；不稳定时尝试 500/250 Hz。撤销 HIDUSBF 时，先取消 Filter On Device 并点击 Restart，再移除服务。
-native-adapter-polling-setup-link = 打开轮询设置指南 ↗
+native-adapter-polling-check = 启用高速轮询，检查各转接器的实测速率。若不稳定，请尝试 250 Hz。
+native-adapter-windows-restore = 移除 HIDUSBF 服务前，请取消勾选 Filter On Device 并重启设备。
 
 native-adapter-topic-controllers = 其他手柄
 native-adapter-controllers-meaning = Xbox、PlayStation 及其他 USB/蓝牙手柄使用普通系统驱动，并在“控制”中设置。请勿将其驱动替换为 GameCube 转接器的 WinUSB 驱动。
@@ -2011,7 +2012,7 @@ native-adapter-platform-controllers =
        *[other] 先检查系统支持情况及厂商的连接说明，并尝试有线连接。Antistatic 安装包目前面向 Windows 和 Linux。
     }
 native-adapter-controllers-check = 部分有线手柄提供厂商轮询模式，请遵循对应型号的指南。蓝牙有不同的限制。“较高适配器轮询率”仅影响原生 GameCube 转接器。
-native-adapter-controllers-setup-link = 打开手柄设置指南 ↗
+native-adapter-verify = 重新连接转接器，在原生转接器菜单中重新扫描。插入手柄并按任意键，确认端口后在控制设置中测试输入。
 
 # Independent graphics quality groups
 video-detail-preset-value = 细节: { TRANSLATE($value) }

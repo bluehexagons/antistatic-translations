@@ -80,7 +80,7 @@ battle-results = バトル結果
 Settings = 設定
 Controls = 操作方法
 Discord = Discord ↗
-Guide = ガイド ↗
+Guide = ガイド
 
 # Settings Menu
 SETTINGS = 設定
@@ -994,8 +994,9 @@ netplay-settings-help = ネットプレイの動作を調整します。
 netplay-advanced-help = 接続方法を選んでください。
 settings-help = 設定カテゴリを選んでください。
 help-discord-help = ブラウザーで Antistatic の Discord コミュニティを開きます。
-help-guide-help = ブラウザーで Antistatic のオンラインガイドを開きます。
-help-adapter-guide-help = 公式 GameCube コントローラーアダプター用の Dolphin 設定メモを開きます。
+help-guide-help = 試合の始め方、移動、攻撃、防御をゲーム内で確認します。
+guide-recovery = 復帰
+help-adapter-guide-help = ゲームキューブ コントローラ接続タップを設定して動作を確認します。
 Adapter-Guide = アダプターガイド
 Open-Dolphin-Guide = Dolphin ガイドを開く
 NATIVE-ADAPTER-HELP = アダプターヘルプ
@@ -1988,19 +1989,19 @@ native-adapter-hardware-note = データ用 USB ケーブルを接続してく�
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows: アクセスできない場合は Zadig を開き、List All Devices を有効にして WUP-028 / 057E:0337 を選び、WinUSB をインストールしてください。ドライバーを変更する前に、対象デバイスが正しいことを確認してください。
-        [linux] Linux: 動作するアダプターに追加のルールは不要です。アクセスが拒否された場合は、以下の設定で現在のデスクトップセッションにアクセス権を付与できます。設定後にアダプターを再接続し、再スキャンしてください。
+        [linux] Linux：動作していればルールの追加は不要です。アクセスが拒否されたら下の Linux 設定をコピーし、内容を確認してデスクトップの端末で実行します。
        *[other] 同梱のアダプターサポートは Windows と Linux を対象としています。このプラットフォームは未検証です。システム設定を変更する前にアダプターガイドを確認してください。
     }
 native-adapter-access-existing = コピーされる Linux 設定は、対象ファイルがまだ存在しない場合に限り専用ルールを作成します。既存のファイルは置き換えずに内容を確認してください。
 native-adapter-polling-meaning = ゲームのオプションはアプリケーションの読み取りを制御します。ドライバーをインストールしたり、USB 間隔を変更したりするものではありません。測定 Hz は受理されたレポート数であり、入力遅延ではありません。
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux: USB 間隔を短くするには、usb_oc など別途システム設定が必要です。先にアダプター使用中のプログラムを終了してください。間隔を変更するとデバイスがリセットされることがあります。
-        [win32] Windows：ゲームを終了します。WUP-028（057E:0337）はリンク先の HIDUSBF NoPatch 手順に従い、500 Hz と Restart を選択します。その後ここで高速ポーリングを有効にし、安定動作を確認してから 1000 Hz を試してください。
+        [linux] 接続タップを使うアプリを閉じ、カーネルに合うヘッダーと usb_oc-dkms をインストールします。057e:0337 の間隔は 500 Hz なら 2、1000 Hz なら 1 です。変更時に機器がリセットされます。
+        [win32] ゲームを閉じ、管理者として HIDUSBF NoPatch の Setup.exe /all を実行します。WUP-028（057E:0337）を確認し、サービスをインストールして Filter On Device を有効にし、500 Hz を選んで Restart を押します。
        *[other] このプラットフォームでの高速ポーリングは未検証です。設定を維持する前に、システムの対応状況を確認し、各アダプターを測定してください。
     }
-native-adapter-polling-check = 指定 Hz が実際の受信数やコントローラーの走査速度を超える場合があります。安定する最速設定を選び、不安定なら 500/250 Hz を試してください。HIDUSBF を戻すには Filter On Device を解除して Restart を実行し、その後サービスを削除します。
-native-adapter-polling-setup-link = ポーリング設定ガイドを開く ↗
+native-adapter-polling-check = 高速ポーリングを有効にし、各実測値を確認します。不安定なら 250 Hz を試します。
+native-adapter-windows-restore = HIDUSBF のサービスを削除する前に Filter On Device を外し、機器を再起動します。
 
 native-adapter-topic-controllers = その他のコントローラー
 native-adapter-controllers-meaning = Xbox、PlayStation、その他の USB/Bluetooth パッドは通常のシステムドライバーで「操作設定」を使用します。GameCube アダプター用の WinUSB ドライバーに置き換えないでください。
@@ -2011,7 +2012,7 @@ native-adapter-platform-controllers =
        *[other] まずシステムの対応状況とメーカーの接続手順を確認し、有線接続を試してください。Antistatic の配布パッケージは現在 Windows と Linux 向けです。
     }
 native-adapter-controllers-check = 有線パッドにはメーカー独自のポーリング設定がある場合があります。正確な機種の説明に従ってください。Bluetooth の制限は異なります。高速ポーリング設定はネイティブ GameCube アダプター専用です。
-native-adapter-controllers-setup-link = コントローラー設定ガイドを開く ↗
+native-adapter-verify = 接続タップをつなぎ直し、ネイティブアダプターで再検索します。コントローラーを挿してボタンを押し、ポートを確認してから操作設定で入力をテストします。
 
 # Independent graphics quality groups
 video-detail-preset-value = 詳細: { TRANSLATE($value) }

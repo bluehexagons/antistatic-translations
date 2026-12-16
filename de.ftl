@@ -80,7 +80,7 @@ battle-results = Kampfergebnisse
 Settings = Optionen
 Controls = Tastenbelegung
 Discord = Discord ↗
-Guide = Anleitung ↗
+Guide = Anleitung
 
 # Settings Menu
 SETTINGS = OPTIONEN
@@ -995,8 +995,9 @@ netplay-settings-help = Passe das Netplay-Verhalten an.
 netplay-advanced-help = Wähle ein Verbindungswerkzeug.
 settings-help = Wähle eine Einstellungskategorie.
 help-discord-help = Öffne die Antistatic-Discord-Community in deinem Browser.
-help-guide-help = Öffne den Online-Leitfaden für Antistatic in deinem Browser.
-help-adapter-guide-help = Öffne die Dolphin-Einrichtungsnotizen für den offiziellen GameCube-Controller-Adapter.
+help-guide-help = Lies im Spiel nach, wie du ein Match startest, dich bewegst, angreifst und verteidigst.
+guide-recovery = Rückkehr zur Bühne
+help-adapter-guide-help = Richte einen GameCube-Controller-Adapter ein und teste ihn.
 Adapter-Guide = Adapter-Anleitung
 Open-Dolphin-Guide = Dolphin-Anleitung öffnen
 NATIVE-ADAPTER-HELP = ADAPTER-HILFE
@@ -1994,19 +1995,19 @@ native-adapter-hardware-note = Schließe das USB-Datenkabel an. Ein zweites Kabe
 native-adapter-platform-access =
     { $platform ->
         [win32] Windows: Wenn der Zugriff fehlschlägt, öffne Zadig, aktiviere „List All Devices“, wähle WUP-028 / 057E:0337 und installiere WinUSB. Prüfe das genaue Gerät, bevor du den Treiber änderst.
-        [linux] Linux: Funktionierende Adapter benötigen keine zusätzliche Regel. Wird der Zugriff verweigert, gewährt die Einrichtung unten der aktiven Desktop-Sitzung Zugriff. Verbinde den Adapter nach der Einrichtung erneut und suche dann erneut.
+        [linux] Linux: Funktioniert der Adapter, ist keine Regel nötig. Bei fehlendem Zugriff kopiere die Linux-Einrichtung unten, prüfe sie und führe sie als angemeldeter Benutzer im Terminal aus.
        *[other] Die Adapterunterstützung des Pakets zielt auf Windows und Linux ab. Diese Plattform wurde nicht verifiziert. Lies die Adapteranleitung, bevor du die Systemkonfiguration änderst.
     }
 native-adapter-access-existing = Die kopierte Linux-Einrichtung erstellt nur dann eine eigene Regel, wenn diese Datei noch nicht vorhanden ist. Prüfe eine vorhandene Datei, statt sie zu ersetzen.
 native-adapter-polling-meaning = Die Spieloption steuert die Anwendungsabfragen. Sie installiert keine Treiber und ändert nicht das USB-Intervall. Die gemessenen Hz zählen angenommene Meldungen, nicht die Eingabeverzögerung.
 native-adapter-platform-polling =
     { $platform ->
-        [linux] Linux: Schnellere USB-Intervalle benötigen eine separate Systemkonfiguration, beispielsweise usb_oc. Schließe zuerst Programme, die den Adapter verwenden. Das Ändern des Intervalls kann Geräte zurücksetzen.
-        [win32] Windows: Spiel schließen. Für WUP-028 (057E:0337) die verlinkte HIDUSBF-NoPatch-Anleitung befolgen, 500 Hz wählen und Restart drücken. Danach hier höhere Adapter-Abfragerate aktivieren; 1000 Hz erst nach einem stabilen Test versuchen.
+        [linux] Adapterprogramme schließen. usb_oc-dkms mit passenden Kernel-Headern installieren. Für 057e:0337 Intervall 2 für 500 Hz oder 1 für 1000 Hz wählen. Änderungen setzen Geräte zurück.
+        [win32] Spiel schließen. HIDUSBF NoPatch Setup.exe /all als Administrator starten. WUP-028 (057E:0337) prüfen, Dienst installieren, Filter On Device aktivieren, 500 Hz wählen und auf Restart klicken.
        *[other] Schnelleres Abfragen auf dieser Plattform wurde nicht verifiziert. Prüfe die Systemunterstützung und miss jeden Adapter, bevor du eine Konfiguration beibehältst.
     }
-native-adapter-polling-check = Angeforderte Hz können über der tatsächlichen Übertragung oder Controller-Abtastrate liegen. Die schnellste stabile Einstellung behalten; bei Problemen 500/250 Hz versuchen. Zum Entfernen von HIDUSBF zuerst Filter On Device abwählen und Restart drücken, dann den Dienst entfernen.
-native-adapter-polling-setup-link = Anleitung zur Abfrageeinrichtung öffnen ↗
+native-adapter-polling-check = Höhere Abfragerate aktivieren und Messwerte prüfen. Bei Problemen 250 Hz testen.
+native-adapter-windows-restore = Vor dem Entfernen des HIDUSBF-Dienstes Filter On Device deaktivieren und das Gerät neu starten.
 
 native-adapter-topic-controllers = Andere Controller
 native-adapter-controllers-meaning = Xbox-, PlayStation- und andere USB/Bluetooth-Controller verwenden Steuerung mit ihrem normalen Systemtreiber. Diesen nicht durch den WinUSB-Treiber des GameCube-Adapters ersetzen.
@@ -2017,7 +2018,7 @@ native-adapter-platform-controllers =
        *[other] Zuerst Controller-Unterstützung des Systems und Anschlussanleitung des Herstellers prüfen. Kabelverbindung versuchen. Antistatic-Pakete richten sich derzeit an Windows und Linux.
     }
 native-adapter-controllers-check = Manche kabelgebundenen Controller bieten eigene Abfragemodi; die Anleitung des genauen Modells befolgen. Für Bluetooth gelten andere Grenzen. Höhere Adapter-Abfragerate betrifft nur native GameCube-Adapter.
-native-adapter-controllers-setup-link = Controller-Einrichtung öffnen ↗
+native-adapter-verify = Schließe den Adapter erneut an und suche unter „Nativer Adapter“ danach. Verbinde einen Controller, drücke eine Taste und prüfe Anschluss und Eingaben unter „Steuerung“.
 
 # Independent graphics quality groups
 video-detail-preset-value = Details: { TRANSLATE($value) }
