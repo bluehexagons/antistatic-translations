@@ -178,7 +178,9 @@ video-screen-reflections-low = 화면 공간 반사: 낮음
 video-screen-reflections-high = 화면 공간 반사: 높음
 
 perf-overlay-off = 성능 표시: 끄기
-perf-overlay-on = 성능 표시: 켜기
+perf-overlay-fps = 성능 표시: FPS
+perf-overlay-frame-time = 성능 표시: FPS + ms
+perf-overlay-detailed = 성능 표시: 상세
 
 
 point-lights-off = 점광원: 끄기
@@ -1211,7 +1213,7 @@ video-antialias-help = FXAA 또는 시간적 안티앨리어싱을 선택합니�
 video-ui-antialias-help = MSAA로 HUD와 메뉴의 가장자리를 부드럽게 합니다. 샘플 수가 많을수록 그래픽 메모리 사용량과 처리 시간이 늘어납니다.
 video-bloom-help = 가장 밝은 하이라이트 주변에 부드러운 광채를 추가합니다. 고사양 GPU에서 가장 좋습니다.
 video-reflections-help = 낮음은 불투명 표면의 반사를 계산합니다. 높음은 유리와 실드에도 적용됩니다. 환경 반사는 항상 유지됩니다.
-video-perf-overlay-help = 성능 오버레이를 표시하거나 숨깁니다.
+video-perf-overlay-help = 표시할 성능 정보를 선택합니다. 프레임 시간은 밀리초 단위로 표시됩니다.
 video-point-lights-help = 추가 포인트 라이트 품질을 선택합니다.
 video-particle-quality-help = 파티클 효과 밀도를 선택합니다.
 video-max-fps-help = 선택적 프레임레이트 제한을 설정합니다.
@@ -2032,7 +2034,9 @@ video-lighting-preset-help = 로컬 조명, 그림자, 앰비언트 오클루전
 video-effects-preset-value = 효과: { TRANSLATE($value) }
 video-effects-preset-help = 대기 효과, 반사, 블룸만 변경합니다.
 video-quality-low = 낮음
+video-quality-medium-lite = 중간 (경량)
 video-quality-medium = 중간
+video-quality-medium-plus = 중간 (향상)
 video-quality-high = 높음
 video-quality-ultra = 울트라
 video-quality-cinematic = 시네마

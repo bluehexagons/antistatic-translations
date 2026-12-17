@@ -178,7 +178,9 @@ video-screen-reflections-low = スクリーン空間反射：低
 video-screen-reflections-high = スクリーン空間反射：高
 
 perf-overlay-off = パフォーマンス表示：オフ
-perf-overlay-on = パフォーマンス表示：オン
+perf-overlay-fps = パフォーマンス表示：FPS
+perf-overlay-frame-time = パフォーマンス表示：FPS + ms
+perf-overlay-detailed = パフォーマンス表示：詳細
 
 
 point-lights-off = ポイントライト：オフ
@@ -1211,7 +1213,7 @@ video-antialias-help = FXAA または時間的アンチエイリアスを選択�
 video-ui-antialias-help = MSAAでHUDやメニューの輪郭を滑らかにします。サンプル数が多いほど、ビデオメモリの使用量と処理時間が増えます。
 video-bloom-help = 最も明るい部分の周囲に柔らかな光彩を加えます。高性能な GPU に最適です。
 video-reflections-help = 「低」は不透明な面に、「高」はガラスやシールドにも反射を描画します。環境反射は常に有効です。
-video-perf-overlay-help = パフォーマンスオーバーレイを表示または非表示にします。
+video-perf-overlay-help = 表示するパフォーマンス情報を選びます。フレーム時間の単位はミリ秒です。
 video-point-lights-help = 追加のポイントライト品質を選びます。
 video-particle-quality-help = パーティクル効果の密度を選びます。
 video-max-fps-help = 任意のフレームレート上限を設定します。
@@ -2032,7 +2034,9 @@ video-lighting-preset-help = ローカルライト、影、アンビエントオ
 video-effects-preset-value = 効果: { TRANSLATE($value) }
 video-effects-preset-help = 大気、反射、ブルームのみを変更します。
 video-quality-low = 低
+video-quality-medium-lite = 中（軽量）
 video-quality-medium = 中
+video-quality-medium-plus = 中（高品質）
 video-quality-high = 高
 video-quality-ultra = ウルトラ
 video-quality-cinematic = シネマ

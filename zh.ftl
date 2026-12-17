@@ -177,8 +177,10 @@ video-screen-reflections-off = 屏幕空间反射：关闭
 video-screen-reflections-low = 屏幕空间反射：低
 video-screen-reflections-high = 屏幕空间反射：高
 
-perf-overlay-off = 性能指示器：关闭
-perf-overlay-on = 性能指示器：开启
+perf-overlay-off = 性能显示：关闭
+perf-overlay-fps = 性能显示：FPS
+perf-overlay-frame-time = 性能显示：FPS + ms
+perf-overlay-detailed = 性能显示：详细
 
 
 point-lights-off = 点光源：关闭
@@ -1211,7 +1213,7 @@ video-antialias-help = 选择 FXAA 或时域抗锯齿。时域模式使用多个
 video-ui-antialias-help = 使用 MSAA 平滑 HUD 和菜单的边缘。采样数越多，占用的显存越多，处理时间也越长。
 video-bloom-help = 在最亮的高光周围添加柔和的光晕。在高端 GPU 上效果最佳。
 video-reflections-help = 低档计算不透明表面的反射，高档也计算玻璃和护盾的反射。始终保留环境反射。
-video-perf-overlay-help = 显示或隐藏性能叠加层。
+video-perf-overlay-help = 选择要显示的性能信息。每帧耗时以毫秒为单位。
 video-point-lights-help = 选择额外点光源质量。
 video-particle-quality-help = 选择粒子效果密度。
 video-max-fps-help = 设置可选的帧率上限。
@@ -2032,7 +2034,9 @@ video-lighting-preset-help = 仅调整局部光源、阴影、环境光遮蔽和
 video-effects-preset-value = 效果: { TRANSLATE($value) }
 video-effects-preset-help = 仅调整大气、反射和泛光。
 video-quality-low = 低
+video-quality-medium-lite = 中（轻量）
 video-quality-medium = 中
+video-quality-medium-plus = 中（增强）
 video-quality-high = 高
 video-quality-ultra = 超高
 video-quality-cinematic = 影院

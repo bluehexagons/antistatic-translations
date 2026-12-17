@@ -187,8 +187,10 @@ video-screen-reflections-off = Reflets à l’écran : Non
 video-screen-reflections-low = Reflets à l’écran : Faible
 video-screen-reflections-high = Reflets à l’écran : Élevé
 
-perf-overlay-off = Indicateur de perf : Désactivé
-perf-overlay-on = Indicateur de perf : Activé
+perf-overlay-off = Performances : Désactivé
+perf-overlay-fps = Performances : FPS
+perf-overlay-frame-time = Performances : FPS + ms
+perf-overlay-detailed = Performances : Détails
 
 
 point-lights-off = Lumières ponctuelles : Désactivées
@@ -1211,7 +1213,7 @@ video-antialias-help = Choisissez FXAA ou l’anticrénelage temporel. Le mode t
 video-ui-antialias-help = Le MSAA lisse les contours du HUD et des menus. Plus d’échantillons demandent plus de mémoire vidéo et de temps de calcul.
 video-bloom-help = Ajoute une lueur douce autour des reflets les plus lumineux. Idéal sur GPU haut de gamme.
 video-reflections-help = Faible traite les surfaces opaques. Élevé ajoute le verre et les boucliers. Les reflets du décor restent actifs.
-video-perf-overlay-help = Affichez ou masquez la superposition de performances.
+video-perf-overlay-help = Choisissez les données à afficher. Le temps par image est indiqué en millisecondes.
 video-point-lights-help = Choisissez la qualité des lumières ponctuelles supplémentaires.
 video-particle-quality-help = Choisissez la densité des effets de particules.
 video-max-fps-help = Définissez une limite de fréquence d'images optionnelle.
@@ -2037,7 +2039,9 @@ video-lighting-preset-help = Modifie uniquement les lumières locales, les ombre
 video-effects-preset-value = Effets: { TRANSLATE($value) }
 video-effects-preset-help = Modifie uniquement l’atmosphère, les reflets et le halo lumineux.
 video-quality-low = Faible
+video-quality-medium-lite = Moyen allégé
 video-quality-medium = Moyen
+video-quality-medium-plus = Moyen Plus
 video-quality-high = Élevé
 video-quality-ultra = Ultra
 video-quality-cinematic = Cinéma

@@ -177,8 +177,10 @@ video-screen-reflections-off = Экранные отражения: Выкл
 video-screen-reflections-low = Экранные отражения: Низко
 video-screen-reflections-high = Экранные отражения: Высоко
 
-perf-overlay-off = Индикатор производительности: Выкл
-perf-overlay-on = Индикатор производительности: Вкл
+perf-overlay-off = Производительность: Выкл.
+perf-overlay-fps = Производительность: FPS
+perf-overlay-frame-time = Производительность: FPS + ms
+perf-overlay-detailed = Производительность: Подробно
 
 
 point-lights-off = Точечные источники света: Выкл
@@ -1216,7 +1218,7 @@ video-antialias-help = Выберите FXAA или временное сгла�
 video-ui-antialias-help = MSAA сглаживает края элементов интерфейса и меню. Чем больше выборок, тем больше требуется видеопамяти и времени на обработку.
 video-bloom-help = Добавляет мягкое свечение вокруг самых ярких бликов. Лучше на мощных видеокартах.
 video-reflections-help = Низкое качество учитывает непрозрачные поверхности, высокое — также стекло и щиты. Отражения окружения сохраняются.
-video-perf-overlay-help = Показывайте или скрывайте оверлей производительности.
+video-perf-overlay-help = Выберите показатели производительности. Время кадра указано в миллисекундах.
 video-point-lights-help = Выберите качество дополнительных точечных источников света.
 video-particle-quality-help = Выберите плотность эффектов частиц.
 video-max-fps-help = Установите необязательный лимит FPS.
@@ -2046,7 +2048,9 @@ video-lighting-preset-help = Изменить только локальные и
 video-effects-preset-value = Эффекты: { TRANSLATE($value) }
 video-effects-preset-help = Изменить только атмосферу, отражения и свечение.
 video-quality-low = Низкое
+video-quality-medium-lite = Средне (экономно)
 video-quality-medium = Среднее
+video-quality-medium-plus = Средне (улучшено)
 video-quality-high = Высокое
 video-quality-ultra = Ультра
 video-quality-cinematic = Кино
