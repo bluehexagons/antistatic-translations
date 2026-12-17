@@ -34,7 +34,7 @@
     "lint:fix": "oxlint index.js --fix --deny-warnings"
   },
   "devDependencies": {
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0"
   },
   "devEngines": {
