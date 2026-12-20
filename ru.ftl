@@ -801,7 +801,7 @@ arcade-return-to-arcade-prompt = Нажмите подтверждение дл�
 
 # Replay
 replay-paused = Воспроизведение приостановлено
-replay-controls = Start: продолжить · Подтвердить: вступить · ←: сначала · →: кадр · Назад: меню · {$binding}: метка
+replay-controls = {$pause}: продолжить · {$join}: взять управление · {$left}: сначала · {$right}: следующий кадр · {$back}: меню · {$marker}: метка
 
 # Languages
 en-english = English
@@ -1319,7 +1319,7 @@ arcade-results-abandoned-title = Забег прерван
 arcade-results-abandoned-subtitle = Забег прерван после боя {$current} из {$total}.
 arcade-results-gameover-title = Игра окончена
 arcade-results-gameover-subtitle = Достигнут бой {$current} из {$total}.
-replay-battle-controls = Повтор: Сохранить ставит метку · Start — пауза · крестовина — навигация · Захват — скорость · удерживайте Подтвердить/Атака для ускорения · Назад — выход
+replay-battle-controls = {$pause}: пауза · {$marker}: поставить метку · {$navigate}: навигация · {$speed}: скорость · Удерживать {$fast}: перемотка · {$back}: выход
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Метка {$number}
 replay-marker-added = {$label} добавлена на {$time}

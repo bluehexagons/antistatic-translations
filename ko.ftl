@@ -801,7 +801,7 @@ arcade-return-to-arcade-prompt = 확인을 눌러 아케이드 메뉴로 돌아�
 
 # Replay
 replay-paused = 재생 일시 중지됨
-replay-controls = Start: 재개 · 확인: 참가 · ←: 처음부터 · →: 한 프레임 · 뒤로: 메뉴 · {$binding}: 마커
+replay-controls = {$pause}: 재개 · {$join}: 조작 이어받기 · {$left}: 처음부터 · {$right}: 한 프레임 · {$back}: 메뉴 · {$marker}: 마커
 
 # Languages
 en-english = English
@@ -1311,7 +1311,7 @@ arcade-results-abandoned-title = 런 포기
 arcade-results-abandoned-subtitle = {$total}개 중 {$current}번째 배틀 후 포기했습니다.
 arcade-results-gameover-title = 게임 오버
 arcade-results-gameover-subtitle = {$total}개 중 {$current}번째 배틀까지 도달했습니다.
-replay-battle-controls = 리플레이: 저장으로 마커 추가 · 스타트 일시정지 · 십자키 이동 · 잡기로 속도 변경 · 확인/공격 길게 눌러 빨리감기 · 뒤로 종료
+replay-battle-controls = {$pause}: 일시 정지 · {$marker}: 마커 추가 · {$navigate}: 이동 · {$speed}: 재생 속도 · {$fast} 길게 누르기: 빨리 감기 · {$back}: 나가기
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 마커 {$number}
 replay-marker-added = {$label}을(를) {$time}에 추가

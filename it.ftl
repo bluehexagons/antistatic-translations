@@ -801,7 +801,7 @@ arcade-return-to-arcade-prompt = Premi conferma per tornare al menu Arcade.
 
 # Replay
 replay-paused = Riproduzione in pausa
-replay-controls = Start: riprendi · Conferma: partecipa · ←: ricomincia · →: fotogramma · Indietro: menu · {$binding}: marcatore
+replay-controls = {$pause}: riprendi · {$join}: prendi il controllo · {$left}: ricomincia · {$right}: fotogramma successivo · {$back}: menu · {$marker}: marcatore
 
 # Languages
 en-english = English
@@ -1312,7 +1312,7 @@ arcade-results-abandoned-title = Run abbandonata
 arcade-results-abandoned-subtitle = Abbandonata dopo la battaglia {$current} di {$total}.
 arcade-results-gameover-title = Fine partita
 arcade-results-gameover-subtitle = Raggiunta la battaglia {$current} di {$total}.
-replay-battle-controls = Replay: Salva aggiunge un marcatore · Start pausa · croce direzionale naviga · Presa cambia velocità · tieni Conferma/Attacco per avanzare · Indietro esce
+replay-battle-controls = {$pause}: pausa · {$marker}: aggiungi marcatore · {$navigate}: naviga · {$speed}: velocità · Tieni premuto {$fast}: avanzamento rapido · {$back}: esci
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Marcatore {$number}
 replay-marker-added = {$label} aggiunto a {$time}

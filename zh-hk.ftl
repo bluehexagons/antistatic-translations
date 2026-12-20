@@ -801,7 +801,7 @@ arcade-return-to-arcade-prompt = 按確認返回街機菜單。
 
 # Replay
 replay-paused = 重播已暫停
-replay-controls = Start：繼續 · 確認：加入 · ←：重新開始 · →：逐幀 · 返回：選單 · {$binding}：標記
+replay-controls = {$pause}：繼續 · {$join}：接管操作 · {$left}：重新開始 · {$right}：逐幀 · {$back}：選單 · {$marker}：標記
 
 # Languages
 en-english = English
@@ -1311,7 +1311,7 @@ arcade-results-abandoned-title = 已放棄流程
 arcade-results-abandoned-subtitle = 在第 {$current} / {$total} 場戰鬥後放棄。
 arcade-results-gameover-title = 遊戲結束
 arcade-results-gameover-subtitle = 達到第 {$current} / {$total} 場戰鬥。
-replay-battle-controls = 重播：儲存鍵加入標記 · Start 暫停 · 十字鍵導覽 · 抓取鍵變速 · 按住確認/攻擊快進 · 返回退出
+replay-battle-controls = {$pause}：暫停 · {$marker}：加入標記 · {$navigate}：導覽 · {$speed}：播放速度 · 長按{$fast}：快轉 · {$back}：離開
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 標記 {$number}
 replay-marker-added = 已於 {$time} 加入 {$label}

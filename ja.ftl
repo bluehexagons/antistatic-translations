@@ -801,7 +801,7 @@ arcade-return-to-arcade-prompt = 確認を押してアーケードメニュー�
 
 # Replay
 replay-paused = リプレイ一時停止中
-replay-controls = Start：再開 · 決定：操作を引き継ぐ · ←：最初から · →：コマ送り · 戻る：メニュー · {$binding}：マーカー
+replay-controls = {$pause}：再開 · {$join}：操作を引き継ぐ · {$left}：最初から · {$right}：コマ送り · {$back}：メニュー · {$marker}：マーカー
 
 # Languages
 en-english = English
@@ -1311,7 +1311,7 @@ arcade-results-abandoned-title = ラン中断
 arcade-results-abandoned-subtitle = {$total} 戦中 {$current} 戦目で中断しました。
 arcade-results-gameover-title = ゲームオーバー
 arcade-results-gameover-subtitle = {$total} 戦中 {$current} 戦目まで到達しました。
-replay-battle-controls = リプレイ: 保存でマーカー追加 · スタートで一時停止 · 十字キーで移動 · つかみで速度変更 · 決定/攻撃長押しで早送り · 戻るで終了
+replay-battle-controls = {$pause}：一時停止 · {$marker}：マーカー追加 · {$navigate}：移動 · {$speed}：再生速度 · {$fast}長押し：早送り · {$back}：終了
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = マーカー {$number}
 replay-marker-added = {$label}を{$time}に追加
