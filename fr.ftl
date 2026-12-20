@@ -921,6 +921,7 @@ versus-cpu-color-help = Mélanger de nouveau la couleur et la palette de ce CPU.
 versus-cpu-team-help = Changer l’équipe de ce CPU.
 versus-cpu-remove-help = Retirer ce CPU.
 versus-character-select-help = Sélectionner ce personnage pour le curseur flottant du joueur.
+versus-pick-fighter = Choisir un perso
 versus-add-cpu-help = Ajouter un CPU avec ce personnage.
 versus-random-color-help = Attribuer une nouvelle couleur aléatoire à ce joueur. Désactivé lorsque les équipes sont activées.
 versus-cycle-palette-help = Parcourir la palette de ce joueur.

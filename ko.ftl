@@ -921,6 +921,7 @@ versus-cpu-color-help = 이 CPU의 색상과 팔레트를 다시 섞습니다.
 versus-cpu-team-help = 이 CPU의 팀을 전환합니다.
 versus-cpu-remove-help = 이 CPU를 제거합니다.
 versus-character-select-help = 떠 있는 플레이어 커서에 이 캐릭터를 선택합니다.
+versus-pick-fighter = 파이터 선택
 versus-add-cpu-help = 이 캐릭터로 CPU를 추가합니다.
 versus-random-color-help = 이 플레이어에게 새 무작위 색상을 지정합니다. 팀이 활성화되면 비활성화됩니다.
 versus-cycle-palette-help = 이 플레이어의 팔레트를 순환합니다.

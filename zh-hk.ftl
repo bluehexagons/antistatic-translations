@@ -921,6 +921,7 @@ versus-cpu-color-help = 重新隨機這個 CPU 的顏色和配色。
 versus-cpu-team-help = 循環切換這個 CPU 的隊伍。
 versus-cpu-remove-help = 移除此 CPU。
 versus-character-select-help = 為懸停中的玩家游標選擇這個角色。
+versus-pick-fighter = 選擇角色
 versus-add-cpu-help = 加入一個使用此角色的 CPU。
 versus-random-color-help = 為此玩家指派新的隨機顏色。啟用隊伍時會停用。
 versus-cycle-palette-help = 循環切換此玩家的配色。

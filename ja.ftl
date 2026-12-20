@@ -921,6 +921,7 @@ versus-cpu-color-help = この CPU の色とパレットをシャッフルしま
 versus-cpu-team-help = この CPU のチームを切り替えます。
 versus-cpu-remove-help = この CPU を削除します。
 versus-character-select-help = 浮いているプレイヤーカーソル用にこのキャラクターを選びます。
+versus-pick-fighter = ファイター選択
 versus-add-cpu-help = このキャラクターで CPU を追加します。
 versus-random-color-help = このプレイヤーに新しいランダム色を割り当てます。チーム有効時は無効です。
 versus-cycle-palette-help = このプレイヤーのパレットを切り替えます。
