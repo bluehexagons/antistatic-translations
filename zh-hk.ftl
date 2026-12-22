@@ -45,7 +45,7 @@ color-preset-blue = 藍色
 color-preset-purple = 紫色
 color-preset-pink = 粉紅色
 color-preset-white = 白色
-versus-color-preset-help = 選擇一個顏色系列；每次選擇都會獲得輕微的隨機變化。隊伍模式下不可用。
+versus-color-preset-help = 選擇一個顏色系列；每次選擇都會獲得輕微的隨機變化。隊伍模式下會用作點綴色。
 
 # Navigation
 Back = 返回

@@ -45,7 +45,7 @@ color-preset-blue = 파랑
 color-preset-purple = 보라
 color-preset-pink = 분홍
 color-preset-white = 흰색
-versus-color-preset-help = 색상 계열을 선택합니다. 선택할 때마다 작은 무작위 변화가 적용됩니다. 팀 모드에서는 비활성화됩니다.
+versus-color-preset-help = 색상 계열을 선택합니다. 선택할 때마다 작은 무작위 변화가 적용됩니다. 팀 모드에서는 포인트 색상으로 쓰입니다.
 
 # Navigation
 Back = 뒤로

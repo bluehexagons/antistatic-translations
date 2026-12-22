@@ -45,7 +45,7 @@ color-preset-blue = 青
 color-preset-purple = 紫
 color-preset-pink = ピンク
 color-preset-white = 白
-versus-color-preset-help = 色の系統を選びます。選ぶたびに小さなランダム変化が加わります。チームモードでは無効です。
+versus-color-preset-help = 色の系統を選びます。選ぶたびに小さなランダム変化が加わります。チームモードではアクセントカラーになります。
 
 # Navigation
 Back = 戻る

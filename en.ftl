@@ -45,7 +45,7 @@ color-preset-blue = Blue
 color-preset-purple = Purple
 color-preset-pink = Pink
 color-preset-white = White
-versus-color-preset-help = Choose a color family; each choice gets a small random variation. Disabled while teams are enabled.
+versus-color-preset-help = Choose a color family; each choice gets a small random variation. In team battles, it colors your accents.
 
 # Navigation
 Back = Back

@@ -45,7 +45,7 @@ color-preset-blue = Blau
 color-preset-purple = Violett
 color-preset-pink = Pink
 color-preset-white = Weiß
-versus-color-preset-help = Wähle eine Farbfamilie; jede Auswahl erhält eine kleine zufällige Variation. Im Teammodus deaktiviert.
+versus-color-preset-help = Wähle eine Farbfamilie; jede Auswahl erhält eine kleine zufällige Variation. Im Teammodus färbt sie deine Akzente.
 
 # Navigation
 Back = Zurück

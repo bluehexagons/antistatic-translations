@@ -45,7 +45,7 @@ color-preset-blue = Bleu
 color-preset-purple = Violet
 color-preset-pink = Rose
 color-preset-white = Blanc
-versus-color-preset-help = Choisissez une famille de couleurs ; chaque choix reçoit une légère variation aléatoire. Désactivé en mode équipes.
+versus-color-preset-help = Choisissez une famille de couleurs ; chaque choix reçoit une légère variation aléatoire. En mode équipes, elle colore vos détails.
 
 # Navigation
 Back = Retour
