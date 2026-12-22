@@ -917,6 +917,7 @@ item-capacitor = Condensatore
 item-rock = Roccia
 item-rom-small = ROM (piccola)
 item-blaster = Blaster
+item-ram-stick = Banco di RAM
 training-save-state-help = Salva posizione, danni, vite, CPU generate, stage e timing attuali dell'allenamento. Croce direzionale destra usa la stessa scorciatoia.
 training-load-state-help = Ripristina lo stato di allenamento salvato. Croce direzionale sinistra usa la stessa scorciatoia.
 training-savestate-shortcuts-help = Croce direzionale a destra salva lo stato di allenamento attuale; a sinistra lo ripristina.

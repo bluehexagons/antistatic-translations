@@ -917,6 +917,7 @@ item-capacitor = コンデンサ
 item-rock = 岩
 item-rom-small = ROM（小）
 item-blaster = ブラスター
+item-ram-stick = RAMスティック
 training-save-state-help = 現在のトレーニングの位置、ダメージ、ストック、生成CPU、ステージ、タイミング状態を保存します。十字キー右でも同じ操作ができます。
 training-load-state-help = 保存したトレーニング状態を復元します。十字キー左でも同じ操作ができます。
 training-savestate-shortcuts-help = 十字キー右で現在のトレーニング状態を保存し、十字キー左で復元します。

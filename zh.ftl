@@ -917,6 +917,7 @@ item-capacitor = 电容器
 item-rock = 石头
 item-rom-small = ROM（小）
 item-blaster = 爆能枪
+item-ram-stick = 内存条
 training-save-state-help = 保存当前训练的位置、伤害、命数、生成的 CPU、场地和时序状态。方向键右也可执行同一快捷操作。
 training-load-state-help = 恢复已保存的训练状态。方向键左也可执行同一快捷操作。
 training-savestate-shortcuts-help = 方向键右保存当前训练状态；方向键左恢复它。

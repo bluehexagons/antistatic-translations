@@ -918,6 +918,7 @@ item-capacitor = Kondensator
 item-rock = Stein
 item-rom-small = ROM (klein)
 item-blaster = Blaster
+item-ram-stick = RAM-Riegel
 training-save-state-help = Speichert Position, Schaden, Stocks, erzeugte CPUs, Stage und Timing des aktuellen Trainingszustands. Steuerkreuz rechts nutzt dieselbe Abkürzung.
 training-load-state-help = Stellt den gespeicherten Trainingszustand wieder her. Steuerkreuz links nutzt dieselbe Abkürzung.
 training-savestate-shortcuts-help = Steuerkreuz rechts speichert den aktuellen Trainingszustand; Steuerkreuz links stellt ihn wieder her.

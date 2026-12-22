@@ -917,6 +917,7 @@ item-capacitor = 커패시터
 item-rock = 바위
 item-rom-small = ROM (소형)
 item-blaster = 블래스터
+item-ram-stick = RAM 스틱
 training-save-state-help = 현재 훈련 위치, 피해, 스톡, 생성된 CPU, 스테이지, 타이밍 상태를 저장합니다. 방향 패드 오른쪽도 같은 단축키입니다.
 training-load-state-help = 저장된 훈련 상태를 복원합니다. 방향 패드 왼쪽도 같은 단축키입니다.
 training-savestate-shortcuts-help = 방향 패드 오른쪽은 현재 훈련 상태를 저장하고, 방향 패드 왼쪽은 복원합니다.

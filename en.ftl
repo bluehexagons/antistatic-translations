@@ -917,6 +917,7 @@ item-capacitor = Capacitor
 item-rock = Rock
 item-rom-small = ROM (Small)
 item-blaster = Blaster
+item-ram-stick = RAM Stick
 training-save-state-help = Save the current Training position, damage, stocks, spawned CPUs, stage, and timing state. D-pad Right does the same shortcut.
 training-load-state-help = Restore the saved Training state. D-pad Left does the same shortcut.
 training-savestate-shortcuts-help = D-pad Right saves the current Training state; D-pad Left restores it.

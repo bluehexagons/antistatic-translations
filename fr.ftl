@@ -917,6 +917,7 @@ item-capacitor = Condensateur
 item-rock = Pierre
 item-rom-small = ROM (petite)
 item-blaster = Blaster
+item-ram-stick = Barrette de RAM
 training-save-state-help = Sauvegarde la position, les dégâts, les stocks, les CPU apparus, l'arène et le timing actuels de l'entraînement. Croix droite utilise le même raccourci.
 training-load-state-help = Restaure l'état d'entraînement sauvegardé. Croix gauche utilise le même raccourci.
 training-savestate-shortcuts-help = Croix droite sauvegarde l'état d'entraînement actuel ; croix gauche le restaure.

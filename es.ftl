@@ -917,6 +917,7 @@ item-capacitor = Condensador
 item-rock = Roca
 item-rom-small = ROM (pequeña)
 item-blaster = Bláster
+item-ram-stick = Módulo RAM
 training-save-state-help = Guarda la posición, el daño, las vidas, los CPU generados, el escenario y el estado temporal del entrenamiento. Pulsa la cruceta a la derecha para usar el mismo atajo.
 training-load-state-help = Restaura el estado de entrenamiento guardado. Cruceta izquierda usa el mismo atajo.
 training-savestate-shortcuts-help = Cruceta derecha guarda el estado actual de entrenamiento; cruceta izquierda lo restaura.
