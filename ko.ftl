@@ -1442,6 +1442,7 @@ netplay-detail-matchmaking-queueing = 매치메이킹 대기열에 참가하고 
 netplay-detail-matchmaking-wait = {$wait}초 동안 대기열에 있습니다. 대기 중인 플레이어: {$players}.
 replay-stage-fallback = 스테이지 {$number}
 replay-error-format = 이 파일은 리플레이 형식 { $recorded }을 사용합니다. 이 빌드는 형식 { $supported }을 지원합니다. 녹화에 사용한 Antistatic 빌드에서 열어 보세요.
+replay-error-item-rules = 이 대전을 녹화한 Antistatic { $version } 이후로 아이템과 적이 변경되었습니다. 녹화에 사용한 빌드에서 열어 보세요.
 replay-error-unreadable = 파일이 완전하고 읽을 수 있는지 확인하거나 다시 복사하세요.
 replay-error-library = Antistatic이 리플레이 폴더를 읽을 수 있는지 확인한 뒤 목록을 새로 고치세요.
 replay-error-export = 내보내기에 실패했습니다. 디스크 여유 공간과 쓰기 권한을 확인한 뒤 다시 시도하세요.

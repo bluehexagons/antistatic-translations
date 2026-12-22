@@ -1443,6 +1443,7 @@ netplay-detail-matchmaking-queueing = Entrée dans la file de matchmaking...
 netplay-detail-matchmaking-wait = {$wait} s dans la file. Joueurs en attente : {$players}.
 replay-stage-fallback = Stage {$number}
 replay-error-format = Ce fichier utilise le format de rediffusion { $recorded }. Cette version prend en charge le format { $supported }. Essayez de l’ouvrir avec la version d’Antistatic qui l’a enregistré.
+replay-error-item-rules = Les objets et les ennemis ont changé depuis l’enregistrement de ce combat avec Antistatic { $version }. Essayez de l’ouvrir avec cette version.
 replay-error-unreadable = Vérifiez que le fichier est complet et lisible, ou copiez-le à nouveau.
 replay-error-library = Vérifiez qu’Antistatic peut lire le dossier des rediffusions, puis actualisez la liste.
 replay-error-export = L’exportation a échoué. Vérifiez l’espace disque disponible et les droits d’écriture, puis réessayez.

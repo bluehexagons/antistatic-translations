@@ -1450,6 +1450,7 @@ netplay-detail-matchmaking-queueing = Входим в очередь матчм�
 netplay-detail-matchmaking-wait = В очереди {$wait} с. Ожидающих игроков: {$players}.
 replay-stage-fallback = Сцена {$number}
 replay-error-format = В файле используется формат повтора { $recorded }. Эта сборка поддерживает формат { $supported }. Попробуйте открыть файл в той сборке Antistatic, где он был записан.
+replay-error-item-rules = Предметы и враги изменились с тех пор, как этот матч был записан в Antistatic { $version }. Попробуйте открыть его в той сборке.
 replay-error-unreadable = Убедитесь, что файл полный и доступен для чтения, или скопируйте его заново.
 replay-error-library = Проверьте, что Antistatic может прочитать папку с повторами, затем обновите список.
 replay-error-export = Экспорт не удался. Проверьте свободное место и права на запись, затем повторите попытку.

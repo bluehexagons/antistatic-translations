@@ -1443,6 +1443,7 @@ netplay-detail-matchmaking-queueing = Entrando en la cola de emparejamiento...
 netplay-detail-matchmaking-wait = {$wait} s en cola. Jugadores en espera: {$players}.
 replay-stage-fallback = Escenario {$number}
 replay-error-format = Este archivo usa el formato de repetición { $recorded }. Esta versión admite el formato { $supported }. Intenta abrirlo con la versión de Antistatic que lo grabó.
+replay-error-item-rules = Los objetos y enemigos han cambiado desde que Antistatic { $version } grabó esta partida. Intenta abrirla con esa versión.
 replay-error-unreadable = Comprueba que el archivo esté completo y se pueda leer, o vuelve a copiarlo.
 replay-error-library = Comprueba que Antistatic pueda leer la carpeta de repeticiones y actualiza la lista.
 replay-error-export = La exportación falló. Comprueba el espacio disponible y los permisos de escritura y vuelve a intentarlo.

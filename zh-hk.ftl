@@ -1442,6 +1442,7 @@ netplay-detail-matchmaking-queueing = 正在加入配對佇列...
 netplay-detail-matchmaking-wait = 已排隊 {$wait} 秒。等待中的玩家：{$players}。
 replay-stage-fallback = 場地 {$number}
 replay-error-format = 此檔案使用重播格式 { $recorded }。此版本支援格式 { $supported }。請嘗試使用錄製它的 Antistatic 版本開啟。
+replay-error-item-rules = 自 Antistatic { $version } 錄製此對局以來，道具和敵人已有改動。請嘗試使用該版本開啟。
 replay-error-unreadable = 請確認檔案完整且可讀取，或重新複製檔案。
 replay-error-library = 請確認 Antistatic 能讀取重播資料夾，然後重新整理清單。
 replay-error-export = 匯出失敗。請檢查可用磁碟空間及寫入權限後再試。

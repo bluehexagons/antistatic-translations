@@ -1442,6 +1442,7 @@ netplay-detail-matchmaking-queueing = マッチメイキングのキューに参
 netplay-detail-matchmaking-wait = {$wait}秒キュー待機中。待機プレイヤー: {$players}。
 replay-stage-fallback = ステージ {$number}
 replay-error-format = このファイルのリプレイ形式は { $recorded } です。このビルドは形式 { $supported } に対応しています。録画に使った Antistatic のビルドで開いてください。
+replay-error-item-rules = この対戦を録画した Antistatic { $version } からアイテムと敵の仕様が変わっています。録画に使ったビルドで開いてください。
 replay-error-unreadable = ファイルが完全で読み取れることを確認するか、もう一度コピーしてください。
 replay-error-library = Antistatic がリプレイフォルダーを読み取れることを確認し、一覧を更新してください。
 replay-error-export = 書き出しに失敗しました。空き容量と書き込み権限を確認し、もう一度試してください。

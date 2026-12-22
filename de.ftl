@@ -1444,6 +1444,7 @@ netplay-detail-matchmaking-queueing = Matchmaking-Warteschlange wird betreten...
 netplay-detail-matchmaking-wait = {$wait} s in der Warteschlange. Wartende Spieler: {$players}.
 replay-stage-fallback = Stage {$number}
 replay-error-format = Diese Datei nutzt Wiedergabeformat { $recorded }. Diese Version unterstützt Format { $supported }. Öffne sie mit der Antistatic-Version, mit der sie aufgezeichnet wurde.
+replay-error-item-rules = Items und Gegner haben sich seit der Aufzeichnung mit Antistatic { $version } geändert. Öffne die Datei mit dieser Version.
 replay-error-unreadable = Prüfe, ob die Datei vollständig und lesbar ist, oder kopiere sie erneut.
 replay-error-library = Prüfe, ob Antistatic den Wiedergabeordner lesen kann, und aktualisiere dann die Liste.
 replay-error-export = Der Export ist fehlgeschlagen. Prüfe freien Speicherplatz und Schreibrechte und versuche es erneut.

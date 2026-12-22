@@ -1463,6 +1463,7 @@ netplay-detail-matchmaking-queueing = Joining the matchmaking queue...
 netplay-detail-matchmaking-wait = In queue for {$wait}s. Players waiting: {$players}.
 replay-stage-fallback = Stage {$number}
 replay-error-format = This file uses replay format { $recorded }. This build supports format { $supported }. Try opening it with the Antistatic build that recorded it.
+replay-error-item-rules = Items and enemies have changed since Antistatic { $version } recorded this match. Try opening it with that build.
 replay-error-unreadable = Check that the file is complete and readable, or copy it again.
 replay-error-library = Check that Antistatic can read the replay folder, then refresh the list.
 replay-error-export = Export failed. Check available disk space and write permissions, then try again.
