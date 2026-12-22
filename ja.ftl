@@ -989,7 +989,7 @@ battle-infinite-score-message = スコア {$score}
 team-name-red = レッド
 team-name-green = グリーン
 team-name-blue = ブルー
-team-name-grey = グレー
+team-name-pink = ピンク
 versus-start-sync-failed = バトル開始の同期に失敗しました
 
 main-menu-help = 項目にカーソルを合わせると内容を確認できます。

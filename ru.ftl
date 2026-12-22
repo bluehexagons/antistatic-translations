@@ -994,7 +994,7 @@ battle-infinite-score-message = Счёт {$score}
 team-name-red = Красная
 team-name-green = Зелёная
 team-name-blue = Синяя
-team-name-grey = Серая
+team-name-pink = Розовая
 versus-start-sync-failed = Не удалось синхронизировать начало боя
 
 main-menu-help = Наведите курсор на пункт, чтобы узнать, что он делает.

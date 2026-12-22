@@ -989,7 +989,7 @@ battle-infinite-score-message = 점수 {$score}
 team-name-red = 레드
 team-name-green = 그린
 team-name-blue = 블루
-team-name-grey = 그레이
+team-name-pink = 핑크
 versus-start-sync-failed = 전투 시작 동기화에 실패했습니다
 
 main-menu-help = 옵션 위로 커서를 옮기면 어떤 기능인지 볼 수 있습니다.

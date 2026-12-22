@@ -989,7 +989,7 @@ battle-infinite-score-message = 分数 {$score}
 team-name-red = 红
 team-name-green = 绿
 team-name-blue = 蓝
-team-name-grey = 灰
+team-name-pink = 粉红
 versus-start-sync-failed = 无法同步战斗开始
 
 main-menu-help = 将光标移到选项上即可查看其作用。
