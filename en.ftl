@@ -1061,7 +1061,7 @@ credits-license = Third-party projects remain under their respective licenses.
 
 # Old UI hover/help text
 main-versus-help = Choose characters, CPUs, teams, rules, and a stage before starting a local match.
-main-arcade-help = Play a series of battles or see how long you can last in { arcade-results-infinite-title }.
+main-arcade-help = Play a series of battles, see how long you can last in { arcade-results-infinite-title }, or take on challenges.
 main-netplay-help = Find a match or use { Virtual-Couch } to host or join a lobby.
 main-training-help = Open training mode with stage, CPU, color, palette, and debug controls.
 main-replays-help = Browse, preview, and play saved replay files.
@@ -1369,6 +1369,9 @@ challenge-menu-cleared = Cleared: {$list}
 challenge-menu-unsaved = Saved results could not be read. New results are kept until you quit.
 challenge-menu-back-help = Return to the Arcade menu.
 challenge-back-help = Return to the list of challenges.
+challenge-join-help = Join this challenge.
+challenge-leave-help = Leave this challenge.
+challenge-start-help = Start the challenge with the players who have joined.
 challenge-difficulty = Difficulty
 challenge-difficulty-easy = Easy
 challenge-difficulty-normal = Normal

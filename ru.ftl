@@ -1066,7 +1066,7 @@ credits-license = Сторонние проекты остаются под св
 
 # Old UI hover/help text
 main-versus-help = Выберите персонажей, ботов, команды, правила и арену перед началом локального матча.
-main-arcade-help = Пройдите серию боёв или продержитесь как можно дольше в режиме «{ arcade-results-infinite-title }».
+main-arcade-help = Пройдите серию боёв, продержитесь как можно дольше в режиме «{ arcade-results-infinite-title }» или пройдите испытания.
 main-netplay-help = Найдите соперника или откройте «{ Virtual-Couch }», чтобы создать лобби или вступить в него.
 main-training-help = Откройте тренировку с настройками арены, ботов, цвета и палитры, а также с отладочными функциями.
 main-replays-help = Выбирайте, просматривайте и запускайте сохранённые повторы.
@@ -1360,6 +1360,9 @@ challenge-menu-cleared = Пройдено: {$list}
 challenge-menu-unsaved = Не удалось прочитать сохранённые результаты. Новые хранятся до выхода из игры.
 challenge-menu-back-help = Вернуться в меню аркады.
 challenge-back-help = Вернуться к списку испытаний.
+challenge-join-help = Присоединиться к этому испытанию.
+challenge-leave-help = Покинуть это испытание.
+challenge-start-help = Начать испытание с присоединившимися игроками.
 challenge-difficulty = Сложность
 challenge-difficulty-easy = Лёгкая
 challenge-difficulty-normal = Обычная

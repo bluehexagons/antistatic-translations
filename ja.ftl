@@ -1061,7 +1061,7 @@ credits-license = サードパーティのプロジェクトはそれぞれの�
 
 # Old UI hover/help text
 main-versus-help = ローカル対戦を始める前に、キャラクター、CPU、チーム、ルール、ステージを選びます。
-main-arcade-help = 連戦に挑むか、{ arcade-results-infinite-title }でどこまで生き残れるか腕試しができます。
+main-arcade-help = 連戦に挑んだり、{ arcade-results-infinite-title }でどこまで生き残れるか試したり、チャレンジに挑戦したりできます。
 main-netplay-help = 対戦相手を探すか、{ Virtual-Couch }でロビーの作成や参加ができます。
 main-training-help = ステージ、CPU、カラー、パレット、デバッグ操作付きのトレーニングモードを開きます。
 main-replays-help = 保存済みのリプレイを閲覧、プレビュー、再生します。
@@ -1352,6 +1352,9 @@ challenge-menu-cleared = クリア済み: {$list}
 challenge-menu-unsaved = 保存した記録を読み込めませんでした。新しい記録はゲームを終了するまで保持されます。
 challenge-menu-back-help = アーケードメニューに戻ります。
 challenge-back-help = チャレンジ一覧に戻ります。
+challenge-join-help = このチャレンジに参加します。
+challenge-leave-help = このチャレンジから退出します。
+challenge-start-help = 参加中のプレイヤーでチャレンジを開始します。
 challenge-difficulty = 難易度
 challenge-difficulty-easy = かんたん
 challenge-difficulty-normal = ふつう

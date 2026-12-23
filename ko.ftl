@@ -1061,7 +1061,7 @@ credits-license = 서드파티 프로젝트는 각자의 라이선스를 따릅�
 
 # Old UI hover/help text
 main-versus-help = 로컬 매치를 시작하기 전에 캐릭터, CPU, 팀, 규칙, 스테이지를 선택합니다.
-main-arcade-help = 연속 배틀에 도전하거나 { arcade-results-infinite-title }에서 최대한 오래 버텨 보세요.
+main-arcade-help = 연속 배틀이나 도전에 참여하거나 { arcade-results-infinite-title }에서 최대한 오래 버텨 보세요.
 main-netplay-help = 상대를 찾거나 { Virtual-Couch }에서 로비를 만들고 참가할 수 있습니다.
 main-training-help = 스테이지, CPU, 색상, 팔레트, 디버그 컨트롤이 있는 연습 모드를 엽니다.
 main-replays-help = 저장된 리플레이를 찾아보고 미리 보거나 재생합니다.
@@ -1352,6 +1352,9 @@ challenge-menu-cleared = 클리어: {$list}
 challenge-menu-unsaved = 저장된 기록을 읽을 수 없습니다. 새 기록은 게임을 종료할 때까지만 유지됩니다.
 challenge-menu-back-help = 아케이드 메뉴로 돌아갑니다.
 challenge-back-help = 도전 목록으로 돌아갑니다.
+challenge-join-help = 이 도전에 참가합니다.
+challenge-leave-help = 이 도전에서 나갑니다.
+challenge-start-help = 참가한 플레이어와 함께 도전을 시작합니다.
 challenge-difficulty = 난이도
 challenge-difficulty-easy = 쉬움
 challenge-difficulty-normal = 보통

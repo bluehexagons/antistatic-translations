@@ -1061,7 +1061,7 @@ credits-license = 第三方项目仍遵循各自的许可证。
 
 # Old UI hover/help text
 main-versus-help = 在开始本地对战前，选择角色、CPU、队伍、规则和场地。
-main-arcade-help = 参加连续对战，或试试在{ arcade-results-infinite-title }中能坚持多久。
+main-arcade-help = 参加连续对战，试试在{ arcade-results-infinite-title }中能坚持多久，或完成各种挑战。
 main-netplay-help = 寻找对手，或在{ Virtual-Couch }中创建或加入大厅。
 main-training-help = 打开训练模式，可调整场地、CPU、颜色、调色板和调试选项。
 main-replays-help = 浏览、预览并播放已保存的回放文件。
@@ -1352,6 +1352,9 @@ challenge-menu-cleared = 已通关：{$list}
 challenge-menu-unsaved = 无法读取已保存的成绩。新成绩仅保留到退出游戏为止。
 challenge-menu-back-help = 返回街机菜单。
 challenge-back-help = 返回挑战列表。
+challenge-join-help = 加入这个挑战。
+challenge-leave-help = 离开这个挑战。
+challenge-start-help = 和已加入的玩家一起开始挑战。
 challenge-difficulty = 难度
 challenge-difficulty-easy = 简单
 challenge-difficulty-normal = 普通

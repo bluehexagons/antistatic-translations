@@ -1061,7 +1061,7 @@ credits-license = I progetti di terze parti restano sotto le rispettive licenze.
 
 # Old UI hover/help text
 main-versus-help = Scegli personaggi, CPU, squadre, regole e un’arena prima di iniziare una partita locale.
-main-arcade-help = Gioca una serie di battaglie o resisti il più a lungo possibile in «{ arcade-results-infinite-title }».
+main-arcade-help = Gioca una serie di battaglie, resisti il più a lungo possibile in «{ arcade-results-infinite-title }» o affronta delle sfide.
 main-netplay-help = Trova una partita o usa «{ Virtual-Couch }» per creare una lobby o parteciparvi.
 main-training-help = Apri la modalità allenamento con impostazioni per arena, CPU, colore e tavolozza e comandi di debug.
 main-replays-help = Sfoglia, visualizza in anteprima e riproduci i replay salvati.
@@ -1353,6 +1353,9 @@ challenge-menu-cleared = Superata: {$list}
 challenge-menu-unsaved = Impossibile leggere i risultati salvati. Quelli nuovi restano fino alla chiusura del gioco.
 challenge-menu-back-help = Torna al menu Arcade.
 challenge-back-help = Torna all’elenco delle sfide.
+challenge-join-help = Partecipa a questa sfida.
+challenge-leave-help = Lascia questa sfida.
+challenge-start-help = Avvia la sfida con i giocatori che si sono uniti.
 challenge-difficulty = Difficoltà
 challenge-difficulty-easy = Facile
 challenge-difficulty-normal = Normale
