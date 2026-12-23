@@ -1380,19 +1380,44 @@ challenge-leader-goal = Sconfiggi il capo. Le guardie non contano.
 challenge-leader-hud = Sconfiggi il capo
 challenge-crawlers-title = Debug
 challenge-crawlers-goal = Sconfiggi tutti i Crawler. Arrivano a ondate.
-challenge-crawlers-hud = Crawler
+challenge-crawlers-hud = Sconfiggi i Crawler
 challenge-traps-title = Miccia corta
 challenge-traps-goal = Pochi PS e una pioggia di trappole di prossimità. Sconfiggi tutti i rivali.
-challenge-traps-hud = Rivali
+challenge-traps-hud = Sconfiggi i rivali
 challenge-daemon-title = Termina processo
 challenge-daemon-goal = Sconfiggi tutti i Daemon. I loro aiutanti non contano.
-challenge-daemon-hud = Daemon
+challenge-daemon-hud = Sconfiggi i Daemon
 challenge-uptime-title = Tempo di attività
 challenge-uptime-goal = Resisti un minuto con una sola vita.
 challenge-uptime-hud = Sopravvivi
 challenge-targets-title = Punti di interruzione
 challenge-targets-goal = Rompi tutti i bersagli prima che scada il tempo. Alcuni sono sospesi sul vuoto.
-challenge-targets-hud = Bersagli
+challenge-targets-hud = Rompi i bersagli
+objective-battle = Battaglia {$current} / {$total}
+objective-final-battle = Battaglia finale
+objective-wave = Ondata {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] Sconfiggi il tuo rivale
+       *[other] Sconfiggi tutti i rivali
+    }
+objective-arcade-next =
+    { $count ->
+        [1] Sconfiggi il tuo rivale per passare alla prossima battaglia.
+       *[other] Sconfiggi tutti i rivali per passare alla prossima battaglia.
+    }
+objective-arcade-final =
+    { $count ->
+        [1] Sconfiggi il tuo rivale per completare l’Arcade.
+       *[other] Sconfiggi tutti i rivali per completare l’Arcade.
+    }
+objective-infinite = Continua a sconfiggere rivali
+objective-infinite-detail = Sconfiggi più rivali che puoi. Più sale il punteggio, più ne arrivano.
+objective-rivals-at-once = Rivali insieme: {$count}
+objective-practice-detail = Allenati liberamente. Il menu allenamento offre avversari, oggetti e stati salvati.
+objective-practice-spawned = Generati: {$count}
+objective-courses = Scegli un’area
+objective-courses-detail = Raggiungi un’area per iniziare la sua lezione. Le aree vanno da sinistra a destra.
 replay-battle-controls = {$pause}: pausa · {$marker}: aggiungi marcatore · {$navigate}: naviga · {$speed}: velocità · Tieni premuto {$fast}: avanzamento rapido · {$back}: esci
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Marcatore {$number}

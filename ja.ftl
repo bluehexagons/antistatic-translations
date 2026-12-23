@@ -1379,19 +1379,44 @@ challenge-leader-goal = リーダーを倒しましょう。護衛は倒さな�
 challenge-leader-hud = リーダーを倒せ
 challenge-crawlers-title = デバッグ
 challenge-crawlers-goal = クローラーをすべて倒しましょう。何度かに分かれて現れます。
-challenge-crawlers-hud = クローラー
+challenge-crawlers-hud = クローラーを倒せ
 challenge-traps-title = 短い導火線
 challenge-traps-goal = HP は少なめ。近接トラップが次々に落ちてきます。ライバルを全員倒しましょう。
-challenge-traps-hud = ライバル
+challenge-traps-hud = ライバルを倒せ
 challenge-daemon-title = プロセス終了
 challenge-daemon-goal = デーモンをすべて倒しましょう。手下は倒さなくてもかまいません。
-challenge-daemon-hud = デーモン
+challenge-daemon-hud = デーモンを倒せ
 challenge-uptime-title = 連続稼働
 challenge-uptime-goal = ストック1つで1分間生き残りましょう。
 challenge-uptime-hud = 生き残れ
 challenge-targets-title = ブレークポイント
 challenge-targets-goal = 時間切れになる前に、すべてのターゲットを壊しましょう。穴の上に浮かぶものもあります。
-challenge-targets-hud = ターゲット
+challenge-targets-hud = ターゲットを壊せ
+objective-battle = バトル {$current} / {$total}
+objective-final-battle = 最終バトル
+objective-wave = ウェーブ {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] ライバルを倒せ
+       *[other] ライバルを全員倒せ
+    }
+objective-arcade-next =
+    { $count ->
+        [1] ライバルを倒して次のバトルへ進みましょう。
+       *[other] ライバルを全員倒して次のバトルへ進みましょう。
+    }
+objective-arcade-final =
+    { $count ->
+        [1] ライバルを倒せばアーケードクリアです。
+       *[other] ライバルを全員倒せばアーケードクリアです。
+    }
+objective-infinite = ライバルを倒し続けろ
+objective-infinite-detail = できるだけ多くのライバルを倒しましょう。スコアが上がるほど、同時に現れる数が増えます。
+objective-rivals-at-once = 同時に出る数: {$count}
+objective-practice-detail = 自由に練習しましょう。相手、アイテム、状態保存はトレーニングメニューから使えます。
+objective-practice-spawned = 出現中: {$count}
+objective-courses = 練習エリアを選ぼう
+objective-courses-detail = 練習エリアまで移動するとレッスンが始まります。エリアは左から右へ並んでいます。
 replay-battle-controls = {$pause}：一時停止 · {$marker}：マーカー追加 · {$navigate}：移動 · {$speed}：再生速度 · {$fast}長押し：早送り · {$back}：終了
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = マーカー {$number}

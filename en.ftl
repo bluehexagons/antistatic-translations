@@ -1396,19 +1396,44 @@ challenge-leader-goal = Defeat the leader. The guards do not count.
 challenge-leader-hud = Defeat the leader
 challenge-crawlers-title = Debugging
 challenge-crawlers-goal = Defeat every Crawler. They arrive in waves.
-challenge-crawlers-hud = Crawlers
+challenge-crawlers-hud = Defeat the Crawlers
 challenge-traps-title = Short Fuse
 challenge-traps-goal = HP is low and Proximity Traps keep falling. Defeat every rival.
-challenge-traps-hud = Rivals
+challenge-traps-hud = Defeat the rivals
 challenge-daemon-title = End Process
 challenge-daemon-goal = Defeat every Daemon. Their helpers do not count.
-challenge-daemon-hud = Daemons
+challenge-daemon-hud = Defeat the Daemons
 challenge-uptime-title = Uptime
 challenge-uptime-goal = Last one minute on a single stock.
 challenge-uptime-hud = Survive
 challenge-targets-title = Breakpoints
 challenge-targets-goal = Break every target before time runs out. Some hang over the pit.
-challenge-targets-hud = Targets
+challenge-targets-hud = Break the targets
+objective-battle = Battle {$current} / {$total}
+objective-final-battle = Final Battle
+objective-wave = Wave {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] Defeat your rival
+       *[other] Defeat every rival
+    }
+objective-arcade-next =
+    { $count ->
+        [1] Defeat your rival to reach the next battle.
+       *[other] Defeat every rival to reach the next battle.
+    }
+objective-arcade-final =
+    { $count ->
+        [1] Defeat your rival to clear Arcade.
+       *[other] Defeat every rival to clear Arcade.
+    }
+objective-infinite = Keep defeating rivals
+objective-infinite-detail = Defeat as many rivals as you can. The crowd grows with your score.
+objective-rivals-at-once = Rivals at once: {$count}
+objective-practice-detail = Practice freely. Open the Training menu for opponents, items and save states.
+objective-practice-spawned = Spawned: {$count}
+objective-courses = Choose a practice area
+objective-courses-detail = Walk to a practice area to start its lesson. Areas run left to right.
 replay-battle-controls = {$pause}: pause · {$marker}: add marker · {$navigate}: navigate · {$speed}: speed · Hold {$fast}: fast-forward · {$back}: exit
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Marker {$number}

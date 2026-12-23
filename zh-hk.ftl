@@ -1379,19 +1379,44 @@ challenge-leader-goal = 擊敗頭目。不必擊敗護衛。
 challenge-leader-hud = 擊敗頭目
 challenge-crawlers-title = 除錯
 challenge-crawlers-goal = 擊敗所有爬蟲。它們會分批出現。
-challenge-crawlers-hud = 爬蟲
+challenge-crawlers-hud = 擊敗爬蟲
 challenge-traps-title = 一觸即發
 challenge-traps-goal = 生命值很少，感應陷阱還會不斷落下。擊敗所有對手。
-challenge-traps-hud = 對手
+challenge-traps-hud = 擊敗對手
 challenge-daemon-title = 結束處理程序
 challenge-daemon-goal = 擊敗所有守護程式。不必擊敗它們的幫手。
-challenge-daemon-hud = 守護程式
+challenge-daemon-hud = 擊敗守護程式
 challenge-uptime-title = 持續運行
 challenge-uptime-goal = 只有一條命，堅持一分鐘。
 challenge-uptime-hud = 堅持下去
 challenge-targets-title = 中斷點
 challenge-targets-goal = 在時間結束前擊碎所有標靶。有些懸在深坑上方。
-challenge-targets-hud = 標靶
+challenge-targets-hud = 擊碎標靶
+objective-battle = 戰鬥 {$current} / {$total}
+objective-final-battle = 最終戰鬥
+objective-wave = 第 {$current} / {$total} 波
+objective-rivals =
+    { $count ->
+        [1] 擊敗對手
+       *[other] 擊敗所有對手
+    }
+objective-arcade-next =
+    { $count ->
+        [1] 擊敗對手，進入下一場戰鬥。
+       *[other] 擊敗所有對手，進入下一場戰鬥。
+    }
+objective-arcade-final =
+    { $count ->
+        [1] 擊敗對手，即可通關街機。
+       *[other] 擊敗所有對手，即可通關街機。
+    }
+objective-infinite = 不斷擊敗對手
+objective-infinite-detail = 盡可能多地擊敗對手。分數越高，同時出現的對手越多。
+objective-rivals-at-once = 同時對手數：{$count}
+objective-practice-detail = 自由練習。可在訓練選單中加入對手和道具，還能儲存狀態。
+objective-practice-spawned = 已生成：{$count}
+objective-courses = 選擇練習區域
+objective-courses-detail = 走到任一練習區域即可開始課程。區域從左到右排列。
 replay-battle-controls = {$pause}：暫停 · {$marker}：加入標記 · {$navigate}：導覽 · {$speed}：播放速度 · 長按{$fast}：快轉 · {$back}：離開
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 標記 {$number}

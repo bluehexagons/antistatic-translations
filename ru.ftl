@@ -1387,19 +1387,44 @@ challenge-leader-goal = Победите лидера. Охрану побежд
 challenge-leader-hud = Победите лидера
 challenge-crawlers-title = Отладка
 challenge-crawlers-goal = Победите всех Краулеров. Они появляются волнами.
-challenge-crawlers-hud = Краулеры
+challenge-crawlers-hud = Победите Краулеров
 challenge-traps-title = Короткий фитиль
 challenge-traps-goal = Здоровья мало, а сверху падают ловушки с датчиком. Победите всех соперников.
-challenge-traps-hud = Соперники
+challenge-traps-hud = Победите соперников
 challenge-daemon-title = Завершить процесс
 challenge-daemon-goal = Победите всех Демонов. Их помощников побеждать необязательно.
-challenge-daemon-hud = Демоны
+challenge-daemon-hud = Победите Демонов
 challenge-uptime-title = Аптайм
 challenge-uptime-goal = Продержитесь минуту с одной жизнью.
 challenge-uptime-hud = Выживите
 challenge-targets-title = Точки останова
 challenge-targets-goal = Разбейте все мишени, пока не вышло время. Некоторые висят над пропастью.
-challenge-targets-hud = Мишени
+challenge-targets-hud = Разбейте мишени
+objective-battle = Бой {$current} / {$total}
+objective-final-battle = Последний бой
+objective-wave = Волна {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] Победите соперника
+       *[other] Победите всех соперников
+    }
+objective-arcade-next =
+    { $count ->
+        [1] Победите соперника, чтобы перейти к следующему бою.
+       *[other] Победите всех соперников, чтобы перейти к следующему бою.
+    }
+objective-arcade-final =
+    { $count ->
+        [1] Победите соперника, чтобы пройти Аркаду.
+       *[other] Победите всех соперников, чтобы пройти Аркаду.
+    }
+objective-infinite = Побеждайте соперников
+objective-infinite-detail = Победите как можно больше соперников. Чем выше счёт, тем больше их выходит сразу.
+objective-rivals-at-once = Соперников сразу: {$count}
+objective-practice-detail = Тренируйтесь свободно. Соперники, предметы и сохранение состояния есть в меню тренировки.
+objective-practice-spawned = Создано: {$count}
+objective-courses = Выберите зону
+objective-courses-detail = Подойдите к любой зоне, чтобы начать её урок. Зоны расположены слева направо.
 replay-battle-controls = {$pause}: пауза · {$marker}: поставить метку · {$navigate}: навигация · {$speed}: скорость · Удерживать {$fast}: перемотка · {$back}: выход
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Метка {$number}

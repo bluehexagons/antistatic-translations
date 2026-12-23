@@ -1380,19 +1380,44 @@ challenge-leader-goal = Éliminez le chef. Les gardes ne comptent pas.
 challenge-leader-hud = Éliminez le chef
 challenge-crawlers-title = Débogage
 challenge-crawlers-goal = Éliminez tous les Crawlers. Ils arrivent par vagues.
-challenge-crawlers-hud = Crawlers
+challenge-crawlers-hud = Éliminez les Crawlers
 challenge-traps-title = Mèche courte
 challenge-traps-goal = Peu de PV et une pluie de pièges de proximité. Éliminez tous les rivaux.
-challenge-traps-hud = Rivaux
+challenge-traps-hud = Éliminez les rivaux
 challenge-daemon-title = Fin de tâche
 challenge-daemon-goal = Éliminez tous les Daemons. Leurs alliés ne comptent pas.
-challenge-daemon-hud = Daemons
+challenge-daemon-hud = Éliminez les Daemons
 challenge-uptime-title = Temps de fonctionnement
 challenge-uptime-goal = Tenez une minute avec une seule vie.
 challenge-uptime-hud = Survivez
 challenge-targets-title = Points d’arrêt
 challenge-targets-goal = Brisez toutes les cibles avant la fin du temps imparti. Certaines flottent au-dessus du gouffre.
-challenge-targets-hud = Cibles
+challenge-targets-hud = Brisez les cibles
+objective-battle = Combat {$current} / {$total}
+objective-final-battle = Combat final
+objective-wave = Vague {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] Éliminez votre rival
+       *[other] Éliminez tous les rivaux
+    }
+objective-arcade-next =
+    { $count ->
+        [1] Éliminez votre rival pour passer au combat suivant.
+       *[other] Éliminez tous les rivaux pour passer au combat suivant.
+    }
+objective-arcade-final =
+    { $count ->
+        [1] Éliminez votre rival pour terminer le mode Arcade.
+       *[other] Éliminez tous les rivaux pour terminer le mode Arcade.
+    }
+objective-infinite = Éliminez encore des rivaux
+objective-infinite-detail = Éliminez le plus de rivaux possible. Plus votre score monte, plus ils sont nombreux.
+objective-rivals-at-once = Rivaux à la fois : {$count}
+objective-practice-detail = Entraînez-vous librement. Le menu d’entraînement propose des adversaires, des objets et des sauvegardes d’état.
+objective-practice-spawned = Apparus : {$count}
+objective-courses = Choisissez une zone
+objective-courses-detail = Rejoignez une zone pour commencer sa leçon. Les zones vont de gauche à droite.
 replay-battle-controls = {$pause} : pause · {$marker} : ajouter un repère · {$navigate} : naviguer · {$speed} : vitesse · Maintenir {$fast} : avance rapide · {$back} : quitter
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Repère {$number}

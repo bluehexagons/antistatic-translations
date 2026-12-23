@@ -1379,19 +1379,44 @@ challenge-leader-goal = 击败头目。不必击败护卫。
 challenge-leader-hud = 击败头目
 challenge-crawlers-title = 调试
 challenge-crawlers-goal = 击败所有爬虫。它们会分批出现。
-challenge-crawlers-hud = 爬虫
+challenge-crawlers-hud = 击败爬虫
 challenge-traps-title = 一触即发
 challenge-traps-goal = 生命值很少，感应陷阱还会不断落下。击败所有对手。
-challenge-traps-hud = 对手
+challenge-traps-hud = 击败对手
 challenge-daemon-title = 结束进程
 challenge-daemon-goal = 击败所有守护进程。不必击败它们的帮手。
-challenge-daemon-hud = 守护进程
+challenge-daemon-hud = 击败守护进程
 challenge-uptime-title = 持续运行
 challenge-uptime-goal = 只有一条命，坚持一分钟。
 challenge-uptime-hud = 坚持下去
 challenge-targets-title = 断点
 challenge-targets-goal = 在时间结束前击碎所有标靶。有些悬在深坑上方。
-challenge-targets-hud = 标靶
+challenge-targets-hud = 击碎标靶
+objective-battle = 战斗 {$current} / {$total}
+objective-final-battle = 最终战斗
+objective-wave = 第 {$current} / {$total} 波
+objective-rivals =
+    { $count ->
+        [1] 击败对手
+       *[other] 击败所有对手
+    }
+objective-arcade-next =
+    { $count ->
+        [1] 击败对手，进入下一场战斗。
+       *[other] 击败所有对手，进入下一场战斗。
+    }
+objective-arcade-final =
+    { $count ->
+        [1] 击败对手，即可通关街机。
+       *[other] 击败所有对手，即可通关街机。
+    }
+objective-infinite = 不断击败对手
+objective-infinite-detail = 尽可能多地击败对手。分数越高，同时出现的对手越多。
+objective-rivals-at-once = 同时对手数：{$count}
+objective-practice-detail = 自由练习。可在训练菜单中添加对手和道具，还能保存状态。
+objective-practice-spawned = 已生成：{$count}
+objective-courses = 选择练习区域
+objective-courses-detail = 走到任一练习区域即可开始课程。区域从左到右排列。
 replay-battle-controls = {$pause}：暂停 · {$marker}：添加标记 · {$navigate}：导航 · {$speed}：播放速度 · 长按{$fast}：快进 · {$back}：退出
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 标记 {$number}

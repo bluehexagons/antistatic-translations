@@ -1379,19 +1379,44 @@ challenge-leader-goal = 리더를 쓰러뜨리세요. 호위는 쓰러뜨리지 
 challenge-leader-hud = 리더를 쓰러뜨리세요
 challenge-crawlers-title = 디버깅
 challenge-crawlers-goal = 크롤러를 모두 쓰러뜨리세요. 여러 번에 걸쳐 나타납니다.
-challenge-crawlers-hud = 크롤러
+challenge-crawlers-hud = 크롤러를 쓰러뜨리세요
 challenge-traps-title = 짧은 도화선
 challenge-traps-goal = 체력은 적고 근접 함정이 계속 떨어집니다. 라이벌을 모두 쓰러뜨리세요.
-challenge-traps-hud = 라이벌
+challenge-traps-hud = 라이벌을 쓰러뜨리세요
 challenge-daemon-title = 프로세스 종료
 challenge-daemon-goal = 데몬을 모두 쓰러뜨리세요. 부하는 쓰러뜨리지 않아도 됩니다.
-challenge-daemon-hud = 데몬
+challenge-daemon-hud = 데몬을 쓰러뜨리세요
 challenge-uptime-title = 가동 시간
 challenge-uptime-goal = 스톡 하나로 1분 동안 버티세요.
 challenge-uptime-hud = 생존하세요
 challenge-targets-title = 중단점
 challenge-targets-goal = 시간이 다 되기 전에 표적을 모두 부수세요. 구덩이 위에 떠 있는 표적도 있습니다.
-challenge-targets-hud = 표적
+challenge-targets-hud = 표적을 부수세요
+objective-battle = 배틀 {$current} / {$total}
+objective-final-battle = 마지막 배틀
+objective-wave = 웨이브 {$current} / {$total}
+objective-rivals =
+    { $count ->
+        [1] 라이벌을 쓰러뜨리세요
+       *[other] 라이벌을 모두 쓰러뜨리세요
+    }
+objective-arcade-next =
+    { $count ->
+        [1] 라이벌을 쓰러뜨리면 다음 배틀로 넘어갑니다.
+       *[other] 라이벌을 모두 쓰러뜨리면 다음 배틀로 넘어갑니다.
+    }
+objective-arcade-final =
+    { $count ->
+        [1] 라이벌을 쓰러뜨리면 아케이드 클리어입니다.
+       *[other] 라이벌을 모두 쓰러뜨리면 아케이드 클리어입니다.
+    }
+objective-infinite = 라이벌을 계속 쓰러뜨리세요
+objective-infinite-detail = 라이벌을 최대한 많이 쓰러뜨리세요. 점수가 오를수록 한꺼번에 더 많이 나타납니다.
+objective-rivals-at-once = 동시 라이벌 수: {$count}
+objective-practice-detail = 자유롭게 연습하세요. 상대, 아이템, 상태 저장은 트레이닝 메뉴에 있습니다.
+objective-practice-spawned = 생성됨: {$count}
+objective-courses = 연습 구역을 고르세요
+objective-courses-detail = 연습 구역으로 가면 강습이 시작됩니다. 구역은 왼쪽에서 오른쪽으로 이어집니다.
 replay-battle-controls = {$pause}: 일시 정지 · {$marker}: 마커 추가 · {$navigate}: 이동 · {$speed}: 재생 속도 · {$fast} 길게 누르기: 빨리 감기 · {$back}: 나가기
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 마커 {$number}
