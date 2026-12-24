@@ -1084,6 +1084,8 @@ gameplay-background-input = Background Input
 gameplay-background-input-help = Allow controller input while Antistatic is unfocused.
 gameplay-pause-when-unfocused = Pause When Unfocused
 gameplay-pause-when-unfocused-help = Pause offline matches and Training when you switch away. Resume manually.
+gameplay-hold-to-pause = Hold to Pause
+gameplay-hold-to-pause-help = Hold Start for half a second to pause a battle. When off, a single press pauses.
 shared-settings-help = Return to Settings.
 
 native-adapter-copy-udev-install-help = Copy the standard udev rule install and reload commands for 057e:0337.
@@ -2294,6 +2296,7 @@ menu-strong-background-help = Show text on plain, solid backgrounds.
 menu-practice-start = Start here
 menu-hold = Hold {$key}
 versus-back-guide = Back clears your fighter · Hold to leave
+pause-hold-prompt = Hold {$key} to pause
 pause-hint = {$key} resumes · Back cancels a pending action
 pause-ready = {$key} resumes · Select a fighter to control
 pause-claim = Confirm to control {$fighter}
