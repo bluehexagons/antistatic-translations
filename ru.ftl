@@ -49,7 +49,7 @@ versus-color-preset-help = Выберите семейство цветов; к�
 
 # Navigation
 Back = Назад
-Exit = Покинуть
+Exit = Выход
 Save = Сохранить
 Cancel = Отмена
 Close-Symbol = ×
@@ -103,21 +103,21 @@ first-run-title = Добро пожаловать в Antistatic
 first-run-intro = Выберите, с чего начать. Управление и доступность всегда доступны в главном меню.
 first-run-versus = Локальный поединок
 first-run-versus-help = Настройте матч для игроков за одним устройством.
-first-run-controls = Управление
+first-run-controls = { Controls }
 first-run-controls-help = Проверьте, переназначьте и откалибруйте управление.
-first-run-training = Тренировка
+first-run-training = { Training }
 first-run-training-help = Тренируйтесь свободно с инструментами и целями.
-first-run-courses = Курсы
+first-run-courses = { Courses }
 first-run-courses-help = На пошаговых уроках вы научитесь двигаться, атаковать, защищаться и возвращаться на арену.
 first-run-skip = В главное меню (Пропустить)
 first-run-skip-help = Завершить это одноразовое знакомство, не открывая режим.
 first-run-help = Выберите, с чего начать. Любой выбор завершит это одноразовое знакомство.
 Windowed = Оконный режим
-Fullscreen = Во весь экран
+Fullscreen = Полноэкранный режим
 
-main = Главное меню
-versus = Поединок
-training = Тренировка
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = Начать: { TRANSLATE($value) }
 
 # Audio Menu
@@ -140,9 +140,9 @@ Apply-Changes = Применить изменения
 
 graphics-preset-minimum = Графика: Минимум
 graphics-preset-low = Графика: Низко
-graphics-preset-medium-lite = Графика: Средне (экономно)
-graphics-preset-medium = Графика: Средне
-graphics-preset-medium-plus = Графика: Средне (улучшено)
+graphics-preset-medium-lite = Графика: Среднее (экономно)
+graphics-preset-medium = Графика: Среднее
+graphics-preset-medium-plus = Графика: Среднее (улучшено)
 graphics-preset-high = Графика: Высоко
 graphics-preset-ultra = Графика: Ультра
 graphics-preset-cinematic = Графика: Кинематографическая
@@ -153,8 +153,8 @@ vsync-off = Vsync: Выкл
 vsync-on = Vsync: Вкл
 vsync-adaptive = Vsync: Адаптивный
 
-shadow-off = Тени от солнца: выкл.
-shadow-low = Тени от солнца: резкие
+shadow-off = Тени от солнца: Выкл
+shadow-low = Тени от солнца: Резкие
 shadow-highest = Тени от солнца: с фильтром
 
 ssao-off = SSAO: Выкл
@@ -165,7 +165,7 @@ aa-off = Антиалиасинг: Выкл
 aa-fxaa = Антиалиасинг: FXAA
 aa-fxaa-high = Антиалиасинг: FXAA высокий
 aa-temporal = Сглаживание: временное (TAA)
-ui-aa-off = Сглаживание интерфейса: Выкл.
+ui-aa-off = Сглаживание интерфейса: Выкл
 ui-aa-2x = Сглаживание интерфейса: 2× MSAA
 ui-aa-4x = Сглаживание интерфейса: 4× MSAA
 ui-aa-8x = Сглаживание интерфейса: 8× MSAA
@@ -177,7 +177,7 @@ video-screen-reflections-off = Экранные отражения: Выкл
 video-screen-reflections-low = Экранные отражения: Низко
 video-screen-reflections-high = Экранные отражения: Высоко
 
-perf-overlay-off = Производительность: Выкл.
+perf-overlay-off = Производительность: Выкл
 perf-overlay-fps = Производительность: FPS
 perf-overlay-frame-time = Производительность: FPS + ms
 perf-overlay-detailed = Производительность: Подробно
@@ -255,7 +255,7 @@ controls-tag-delete-help = После подтверждения удалить 
 controls-tag-delete-title = Удалить тег?
 controls-tag-delete-body = Удалить «{$tag}», управление и калибровку для всех типов контроллеров и снять тег с подключённых контроллеров?
 controls-tag-delete-warning = Это действие нельзя отменить.
-controls-back-help = Вернуться к управлению.
+controls-back-help = Вернуться в меню «{ Controls }».
 controls-tag-select-help = Выберите или создайте тег контроллера.
 controls-edit-controls-help = Изменить привязки кнопок, триггеров и аналоговых стиков этого профиля контроллера.
 controls-tap-jump-set-tag-first-help = Сначала создайте тег контроллера, затем задайте стандартное значение прыжка вверх.
@@ -525,7 +525,7 @@ controls-remap-command-remove = Удалить
 controls-remap-add-help = Добавить ещё один физический ввод для {$action}.
 controls-remap-replace-help = Заменить {$input} для {$action}.
 controls-remap-remove-help = Удалить {$input} из {$action}.
-controls-remap-back-to-controls-help = Вернуться к управлению, не прокручивая список переназначения до конца.
+controls-remap-back-to-controls-help = Вернуться в меню «{ Controls }», не прокручивая список переназначения до конца.
 controls-remap-help = Выберите «Добавить», «Заменить» или «Удалить». Клавиши { controls-key-page-up } и { controls-key-page-down } прокручивают список по страницам.
 controls-remap-help-extended = Выберите «Добавить», «Заменить» или «Удалить». Клавиши { controls-key-page-up } и { controls-key-page-down } прокручивают список по страницам. «Назад» отменяет действие.
 controls-remap-jump-to-section = Перейти к разделу
@@ -580,7 +580,7 @@ FFA = Личный зачёт
 Teams = Команды
 
 Disconnect = Отключить
-Copy-Lobby-Code = Скопируйте код лобби
+Copy-Lobby-Code = Скопировать код лобби
 
 # Netplay Menu
 NETPLAY = СЕТЕВАЯ ИГРА
@@ -609,7 +609,7 @@ netplay-status-hosting = хостинг
 netplay-status-connecting = подключение
 netplay-status-establishing = установка соединения
 netplay-status-connected = подключено
-netplay-status-ready = Готово для netplay
+netplay-status-ready = Готово к сетевой игре
 netplay-status-waiting-player = Ожидание игрока
 netplay-status-waiting-lobby = Ожидание ответа лобби
 netplay-status-hosting-lobby = Хостинг лобби
@@ -622,7 +622,7 @@ netplay-status-canceling = Отмена подключения
 netplay-status-matchmaking = Поиск случайного матча
 netplay-status-match-found = Случайный матч найден
 netplay-status-matchmaking-canceling = Отмена подбора
-netplay-status-error = Ошибка netplay
+netplay-status-error = Ошибка сетевой игры
 netplay-status-unavailable = Статус сетевой игры недоступен
 
 netplay-title-beta = { $title } · Бета-версия API
@@ -712,7 +712,7 @@ netplay-detail-unavailable = Подробности сетевой игры не
 
 netplay-help-host-copy-code = Скопируйте код вашего лобби, чтобы другой игрок мог его вставить.
 netplay-help-host-cancel-join = Остановите текущую попытку присоединения и вернитесь в состояние готовности.
-netplay-help-host-disconnect = Покиньте текущую сессию netplay.
+netplay-help-host-disconnect = Покиньте текущую сетевую сессию.
 netplay-help-host-start-lobby = Начните новое лобби и ждите, когда присоединится другой игрок.
 netplay-help-busy = Сетевая игра сейчас занята. Подождите.
 netplay-help-join-cancel-lobby = Закройте текущее лобби и перестаньте ждать другого игрока.
@@ -872,7 +872,7 @@ training-overlay-timing-help = Показывает, сколько ещё де�
 training-timing-tech = Тек
 training-timing-lag-cancel = Лаг-кансел
 training-overlay-hitbubble-outlines = Контуры зон удара
-training-overlay-off = Выкл.
+training-overlay-off = Выкл
 training-overlay-stage-model = Модель
 training-overlay-stage-collision = Коллизия
 training-overlay-stage-both = Модель и коллизия
@@ -1109,7 +1109,7 @@ gameplay-pause-when-unfocused = Пауза при потере фокуса
 gameplay-pause-when-unfocused-help = При переключении окна ставит на паузу матчи вне сети и тренировку. Продолжение вручную.
 gameplay-hold-to-pause = Пауза по удержанию
 gameplay-hold-to-pause-help = Удерживайте «Старт» полсекунды, чтобы поставить бой на паузу. Если выключено, достаточно одного нажатия.
-shared-settings-help = Вернуться к настройкам.
+shared-settings-help = Вернуться в меню «{ Settings }».
 native-adapter-copy-udev-install-help = Скопируйте стандартные команды установки и перезагрузки правила udev для 057e:0337.
 native-adapter-copy-udev-line-help = Скопируйте только стандартную строку правила udev для 057e:0337.
 native-adapter-help-button-help = Откройте заметки по установке для Windows и Linux для адаптеров, совместимых с Dolphin/Slippi.
@@ -1140,8 +1140,8 @@ audio-music-on-demand = По запросу
 audio-music-loading-help = Загрузка по запросу экономит память при запуске. Первое воспроизведение композиции может начаться позже. Применяется при следующем запуске.
 audio-buffer-size = { $frames } кадров ({ $duration } мс)
 audio-peak-protection = Ограничитель пиков · { $value }
-audio-peak-on = Вкл.
-audio-peak-off = Выкл.
+audio-peak-on = Вкл
+audio-peak-off = Выкл
 audio-peak-help = Снижает искажения при наложении громких звуков и добавляет около 2 мс. В автоматическом режиме отключается в режиме «Малая задержка».
 audio-layout = Динамики · { $value }
 audio-stereo = Стерео
@@ -1237,7 +1237,7 @@ audio-music-playback-help = Выберите, когда играет музык
 audio-music-everywhere = Везде
 audio-music-menus = Только в меню
 audio-music-matches = Только в боях
-audio-music-off = Выкл.
+audio-music-off = Выкл
 audio-quiet-mix = Тихий микс
 audio-quiet-mix-help = Приглушает громкие удары, тяжёлые приземления, нокауты и повторяющиеся звуки атак.
 audio-mono-shortcut-help = Открывает настройку «Монофонический звук» в разделе специальных возможностей.
@@ -1258,12 +1258,12 @@ video-shadow-quality-help = Выберите резкие края теней с
 video-shadows-heading = Тени
 video-shadow-map-size-value = Карта теней: {TRANSLATE($value)}
 video-shadow-map-size-help = Авторежим использует 2048 для резких теней и 4096 для фильтрованных. Карты меньшего размера занимают меньше видеопамяти.
-video-shadow-focus-off = Детализация вблизи: выкл.
-video-shadow-focus-on = Детализация вблизи: вкл.
+video-shadow-focus-off = Детализация вблизи: Выкл
+video-shadow-focus-on = Детализация вблизи: Вкл
 video-shadow-focus-help = При приближении камеры используется более детальная карта теней от солнца рядом с бойцами.
-video-local-shadows-screen = Локальные тени: экранные
+video-local-shadows-screen = Локальные тени: Экранные
 video-local-shadows-maps = Локальные тени: карты
-video-local-shadows-off = Локальные тени: выкл.
+video-local-shadows-off = Локальные тени: Выкл
 video-local-shadows-authored = Локальные тени: по настройкам арены
 video-local-shadows-help = Требуется фильтрация теней от солнца. Карты могут сохранять тени от объектов за пределами экрана. В режиме арены карты применяются к указанным светильникам, а в остальных случаях используются экранные тени.
 video-ssao-help = Выберите качество окружающего затенения.
@@ -1285,7 +1285,7 @@ netplay-couch-experimental = «{ Virtual-Couch }» — эксперимента�
 netplay-settings-menu-help = Настройте rollback, буфер ввода и подключение.
 netplay-back-help = Вернитесь в главное меню, не отключая существующую сессию.
 arcade-cpu-level-help = Уровень сложности CPU для противников (0 самый лёгкий, 6 самый сложный).
-arcade-stocks-help = Запасы за бой.
+arcade-stocks-help = Стоки на каждый бой.
 arcade-retries-help = Количество повторов перед тем, как поражение завершит прохождение.
 arcade-battles-help = Общее количество боёв в прохождении.
 arcade-start-help = Начать прохождение с присоединившимися игроками.
@@ -1469,7 +1469,7 @@ results-replay-capture = Запись повтора
 results-cpu = CPU
 results-title-player = И{$index}: {$name}
 results-title-slot = Слот {$index}: {$name}
-results-row-kos = KOs
+results-row-kos = Нокауты
 results-row-falls = Падения
 results-row-sds = Самоустранения
 results-row-damage-given = Нанесённый урон
@@ -1548,7 +1548,7 @@ netplay-detail-matchmaking-primary-stun = Проверка вашего публ
 netplay-detail-matchmaking-fallback-stun = Основной STUN не ответил. Пробуем {$service}...
 netplay-detail-matchmaking-queueing = Входим в очередь матчмейкинга...
 netplay-detail-matchmaking-wait = В очереди {$wait} с. Ожидающих игроков: {$players}.
-replay-stage-fallback = Сцена {$number}
+replay-stage-fallback = Арена {$number}
 replay-error-format = В файле используется формат повтора { $recorded }. Эта сборка поддерживает формат { $supported }. Попробуйте открыть файл в той сборке Antistatic, где он был записан.
 replay-error-item-rules = Предметы и враги изменились с тех пор, как этот матч был записан в Antistatic { $version }. Попробуйте открыть его в той сборке.
 replay-error-unreadable = Убедитесь, что файл полный и доступен для чтения, или скопируйте его заново.
@@ -1593,7 +1593,7 @@ replay-action-participants = Участники: {$players}
 replay-action-duration = Длительность: {$duration}
 replay-action-duration-truncated = Длительность: {$duration} (обрезано)
 replay-action-result = Результат: {$result}
-replay-action-stage = Сцена: {$stage}
+replay-action-stage = Арена: {$stage}
 replay-action-mode = Режим: {$mode}
 replay-action-version = Версия: {$version}
 replay-action-file = Файл: {$compression}; Обрезано: {$truncated}
@@ -1609,7 +1609,7 @@ social-steam = Steam
 social-steam-help = Показывать вашу комнату в Steam, чтобы друзья могли присоединиться через список друзей.
 social-discord = Discord
 social-discord-help = Показывать вашу комнату в Discord, чтобы друзья могли запросить подключение.
-social-info = По умолчанию выключено. После включения интеграция загружает SDK платформы и делится кодом комнаты, чтобы друзья могли присоединиться. Для подключений по-прежнему используется собственный нетплей Antistatic.
+social-info = По умолчанию выключено. После включения интеграция загружает SDK платформы и делится кодом комнаты, чтобы друзья могли присоединиться. Для подключений по-прежнему используется собственная сетевая игра Antistatic.
 social-summary = Статус в Steam и Discord, а также приглашения.
 social-settings-help = Статус в Steam и Discord, а также приглашения. По умолчанию выключено.
 versus-add-cpu = Добавить CPU
@@ -1711,7 +1711,7 @@ controller-calibration-switch-save-available = сохранить
 controller-calibration-switch-save-unavailable = сохранение недоступно
 controller-calibration-switch-decision-help = Не сохранено: влево — применить, вправо — сохранить, подтвердить — отбросить и сменить.
 controller-calibration-back = Назад
-controller-calibration-back-help = Вернуться к управлению. Активный захват сначала отменяется.
+controller-calibration-back-help = Вернуться в меню «{ Controls }». Активный захват сначала отменяется.
 controller-calibration-back-discard-confirm = Подтвердить: отбросить черновик и выйти
 controller-calibration-disconnected-draft-discarded = Контроллер отключён; черновик калибровки отброшен.
 
@@ -1837,7 +1837,7 @@ controller-calibration-hard-source-none = нет
 controller-calibration-hard-source-digital-button = цифровой щелчок
 controller-calibration-hard-source-analog-threshold = аналоговый порог
 controller-calibration-help = Вверх/вниз — перемещение · Влево/вправо или края строки — настройка · Подтверждение или центр строки — смена точности · Назад — вернуться.
-controller-calibration-tag-required-prerequisite = Перед калибровкой добавьте тег игрока в меню управления, чтобы включить сохранение. Применение к этому подключению останется доступно.
+controller-calibration-tag-required-prerequisite = Перед калибровкой добавьте тег игрока в меню «{ Controls }», чтобы включить сохранение. Применение к этому подключению останется доступно.
 controller-calibration-status-draft-or-active-differs = Черновик или активная настройка отличается от сохранённой
 controller-calibration-capture-mode-neutral = Нейтраль
 controller-calibration-capture-mode-range = Полный диапазон
@@ -1924,8 +1924,8 @@ privacy-feedback-required = Введите тему и сообщение.
 privacy-feedback-sent = Отзыв отправлен. ID отчёта: {$id}
 
 ## Motion interpolation
-motion-interpolation-off = Интерполяция движения: Выкл.
-motion-interpolation-on = Интерполяция движения: Вкл.
+motion-interpolation-off = Интерполяция движения: Выкл
+motion-interpolation-on = Интерполяция движения: Вкл
 video-motion-interpolation-help = Сглаживает движение при частоте выше 60 FPS. Добавляет один кадр (16,7 мс) задержки изображения. Vsync и ограничение FPS продолжают действовать.
 
 # Controller text entry
@@ -1950,7 +1950,7 @@ replay-jump-in-connect = Подключите локальный контрол�
 replay-jump-in-unavailable = В повторе нет доступных для управления игроков.
 replay-jump-in-controller = {$controller} вступает в бой.
 replay-jump-in-controllers = Контроллеров, вступивших в бой: {$count}.
-results-returning-versus = Возврат в режим Versus...
+results-returning-versus = Возврат в режим «{ Versus }»...
 replay-save-prompt = Сохранить повтор: нажмите {$binding}
 replay-save-saving = Сохранение повтора...
 replay-save-saved = Повтор сохранён: {$detail}
@@ -1958,7 +1958,7 @@ replay-save-failed = Не удалось сохранить повтор
 pause-controller-label = И{$port}
 
 main-replays-label = Повторы
-main-help-about-label = Помощь и об игре
+main-help-about-label = Справка и информация
 help-homepage-label = Сайт
 
 # Network privacy controls
@@ -1992,8 +1992,8 @@ network-override = Действуют переменные окружения: �
 models-low = Модели: Низкое качество
 models-high = Модели: Высокое качество
 video-model-quality-help = Выберите исходные низкополигональные модели или более детализированные модели. Меняется только внешний вид.
-mesh-deformation-off = Деформация: Выкл.
-mesh-deformation-on = Деформация: Вкл.
+mesh-deformation-off = Деформация: Выкл
+mesh-deformation-on = Деформация: Вкл
 video-mesh-deformation-help = Добавляет лёгкое сжатие и сдвиг моделей бойцов при движении. Меняется только внешний вид.
 
 # Options labels and native adapter guidance
@@ -2014,7 +2014,7 @@ native-adapter-status-connected = Статус: подключено {$count} и
 native-adapter-port-controller = P{$port} контроллер
 native-adapter-port-empty = P{$port} пусто
 native-adapter-device-summary = Адаптер {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = Обнаружен режим PC: {$names}. Используйте настройки управления или переключитесь в режим Wii U/NS для нативного адаптера.
+native-adapter-pc-mode-notice = Обнаружен режим PC: {$names}. Используйте меню «{ Controls }» или переключитесь в режим Wii U/NS для раздела «{ Native-Adapter }».
 native-adapter-copy-linux-setup = Копировать настройку Linux
 native-adapter-copy-udev-rule = Копировать правило udev
 point-lights-limited = Точечные источники света: Ограничены
@@ -2105,16 +2105,16 @@ native-adapter-controls-help = Проверьте ввод, измените н�
 native-adapter-copy-diagnostics = Скопировать диагностику
 native-adapter-next-step =
     { $state ->
-        [disabled] В этом сеансе встроенный USB отключён. Контроллеры в режиме PC по-прежнему доступны в разделе «Управление».
+        [disabled] В этом сеансе встроенный USB отключён. Контроллеры в режиме PC по-прежнему доступны в меню «{ Controls }».
         [unavailable] Не удалось запустить встроенный USB. Откройте справку адаптера и настройте платформу, затем повторите попытку.
         [stopped] Опрос остановлен. Выберите «Перезапустить опрос» или повторите поиск после исправления настроек.
         [access] Доступ запрещён. Откройте справку адаптера, переподключите его и повторите поиск.
         [busy] Закройте Dolphin/Slippi и другие программы, использующие адаптер, затем повторите поиск.
         [error] Один из адаптеров требует внимания. Проверьте сведения ниже, повторите попытку или скопируйте диагностику для службы поддержки.
-        [pc] Режим PC работает в разделе «Управление». Для прямого ввода через четыре порта выберите режим Wii U/NS и повторите поиск.
+        [pc] Режим PC работает в меню «{ Controls }». Для прямого ввода через четыре порта выберите режим Wii U/NS и повторите поиск.
         [empty] Подключите USB-кабель передачи данных, выберите режим Wii U/NS и повторно найдите адаптеры.
         [ports] Адаптер готов. Подключите контроллер к порту и нажмите кнопку, чтобы присоединить его.
-       *[ready] Нажмите кнопку на контроллере, чтобы присоединить его. Откройте «Управление и калибровка», чтобы проверить ввод.
+       *[ready] Нажмите кнопку на контроллере, чтобы присоединить его. Откройте «{ native-adapter-controls }», чтобы проверить ввод.
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2158,7 +2158,7 @@ native-adapter-polling-check = Включите ускоренный опрос 
 native-adapter-windows-restore = Перед удалением службы HIDUSBF снимите флажок Filter On Device и перезапустите устройство.
 
 native-adapter-topic-controllers = Другие контроллеры
-native-adapter-controllers-meaning = Геймпады Xbox, PlayStation и другие USB/Bluetooth используют раздел управления и обычный системный драйвер. Не заменяйте его драйвером WinUSB для адаптера GameCube.
+native-adapter-controllers-meaning = Геймпады Xbox, PlayStation и другие USB/Bluetooth настраиваются в меню «{ Controls }» и используют обычный системный драйвер. Не заменяйте его драйвером WinUSB для адаптера GameCube.
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows: сначала проверьте геймпад в joy.cpl или утилите производителя. Если его нет, проверьте USB-кабель передачи данных и поддерживаемые прошивку/драйвер. Подключите заново и откройте игру.
@@ -2166,7 +2166,7 @@ native-adapter-platform-controllers =
        *[other] Сначала проверьте поддержку системой и инструкции производителя по подключению. Попробуйте кабель. Пакеты Antistatic сейчас предназначены для Windows и Linux.
     }
 native-adapter-controllers-check = Некоторые проводные геймпады имеют режимы опроса от производителя; следуйте инструкции точной модели. У Bluetooth другие ограничения. Повышенный опрос адаптера действует только для нативных адаптеров GameCube.
-native-adapter-verify = Переподключите адаптер и повторите поиск в меню адаптера. Подключите контроллер и нажмите кнопку. Проверьте порт и ввод в меню управления.
+native-adapter-verify = Переподключите адаптер и повторите поиск в разделе «{ Native-Adapter }». Подключите контроллер и нажмите кнопку. Проверьте порт, а затем ввод в меню «{ Controls }».
 
 # Independent graphics quality groups
 video-detail-preset-value = Детализация: { TRANSLATE($value) }
@@ -2176,9 +2176,9 @@ video-lighting-preset-help = Изменить только локальные и
 video-effects-preset-value = Эффекты: { TRANSLATE($value) }
 video-effects-preset-help = Изменить только атмосферу, отражения и свечение.
 video-quality-low = Низкое
-video-quality-medium-lite = Средне (экономно)
+video-quality-medium-lite = Среднее (экономно)
 video-quality-medium = Среднее
-video-quality-medium-plus = Средне (улучшено)
+video-quality-medium-plus = Среднее (улучшено)
 video-quality-high = Высокое
 video-quality-ultra = Ультра
 video-quality-cinematic = Кино

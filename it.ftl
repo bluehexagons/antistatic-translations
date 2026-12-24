@@ -51,15 +51,15 @@ versus-color-preset-help = Scegli una famiglia di colori; ogni scelta riceve una
 Back = Indietro
 Exit = Esci
 Save = Salva
-Cancel = Cancella
+Cancel = Annulla
 Close-Symbol = ×
 
 Reset = Ripristina
 
 # Main Menu
-Versus = Sfida
+Versus = Versus
 Arcade = Arcade
-Training = Addestramento
+Training = Allenamento
 Courses = Corsi
 Drills = Esercizi
 training-open-menu = ☰ Menu allenamento
@@ -74,16 +74,16 @@ training-soundtrack-auto = Automatica
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = ADDESTRAMENTO
+TRAINING = ALLENAMENTO
 COURSES = CORSI
 battle-results = Risultati del combattimento
-Settings = Opzioni
+Settings = Impostazioni
 Controls = Comandi
 Discord = Discord ↗
 Guide = Guida
 
 # Settings Menu
-SETTINGS = OPZIONI
+SETTINGS = IMPOSTAZIONI
 Audio = Audio
 Video = Video
 accessibility-title = Accessibilità
@@ -103,27 +103,27 @@ first-run-title = Benvenuto in Antistatic
 first-run-intro = Scegli da dove iniziare. Controlli e accessibilità restano disponibili nel menu principale.
 first-run-versus = Versus locale
 first-run-versus-help = Configura un incontro per i giocatori che condividono questo dispositivo.
-first-run-controls = Controlli
+first-run-controls = { Controls }
 first-run-controls-help = Controlla, rimappa e calibra i tuoi comandi.
-first-run-training = Allenamento
+first-run-training = { Training }
 first-run-training-help = Esercitati liberamente con strumenti e bersagli di allenamento.
-first-run-courses = Corsi
+first-run-courses = { Courses }
 first-run-courses-help = Impara movimento, attacchi, difesa e recupero con lezioni guidate.
 first-run-skip = Vai al menu principale (Salta)
 first-run-skip-help = Completa questa introduzione unica senza aprire una modalità.
 first-run-help = Scegli da dove iniziare. Ogni scelta completa questa introduzione unica.
-Windowed = A Finestra
-Fullscreen = Schermo Intero
+Windowed = Finestra
+Fullscreen = Schermo intero
 
-main = Menu Principale
-versus = Sfida
-training = Addestramento
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = Inizio: { TRANSLATE($value) }
 
 # Audio Menu
 AUDIO = AUDIO
 
-Play-Audio = Riprodurre Audio
+Play-Audio = Riproduci audio
 
 Audio-volume = Volume: {$value}
 SFX-volume = SFX: {$value}
@@ -219,7 +219,7 @@ controls-tag-create-new = Crea nuovo tag
 controls-tag-use-existing = Usa tag esistente "{$tag}"
 controls-tag-create = Crea "{$tag}"
 controls-tag-reserved = "{$tag}" è riservato
-controls-tag-netplay-blocked = I tag non possono essere cambiati durante il netplay
+controls-tag-netplay-blocked = I tag non possono essere cambiati durante il gioco in rete
 controls-tag-no-controller = Nessun controller locale selezionato
 controls-tag-no-layout = Il controller selezionato non ha layout
 controls-tag-no-matches = Nessun tag corrispondente
@@ -232,7 +232,7 @@ controls-edit-controls = Modifica pulsanti e stick
 controls-tap-jump-default = Tap Jump predefinito: {$state}
 controls-state-on = SÌ
 controls-state-off = NO
-controls-netplay-blocked = I comandi non possono essere modificati durante il netplay
+controls-netplay-blocked = I comandi non possono essere modificati durante il gioco in rete
 controls-no-local-controllers = Nessun controller attivo. Premi un tasto di gioco o un pulsante del controller per collegarne uno.
 controls-no-layout = Il controller non ha layout
 controls-set-tag-before-editing = Imposta un tag prima di modificare i comandi
@@ -255,7 +255,7 @@ controls-tag-delete-help = Elimina {$tag} e i comandi e la calibrazione salvati 
 controls-tag-delete-title = Eliminare tag?
 controls-tag-delete-body = Eliminare "{$tag}", i suoi comandi e la calibrazione per ogni tipo di controller e rimuoverlo dai controller collegati?
 controls-tag-delete-warning = Questa azione non può essere annullata.
-controls-back-help = Torna a Controlli.
+controls-back-help = Torna a { Controls }.
 controls-tag-select-help = Scegli o crea un tag controller.
 controls-edit-controls-help = Modifica pulsanti, grilletti e stick analogici di questo profilo controller.
 controls-tap-jump-set-tag-first-help = Crea prima un tag controller, poi imposta la preferenza predefinita del tap jump.
@@ -276,11 +276,11 @@ arcade-menu-back-help = Torna al menu principale.
 arcade-menu-help = Scegli una modalità arcade.
 training-menu-courses-help = Scegli un breve corso sulle meccaniche di gioco.
 training-menu-drills-help = Ripeti esercizi mirati con obiettivi senza completare un intero corso.
-training-menu-help = Scegli un'attività di addestramento.
-courses-menu-back-help = Torna ad Addestramento.
+training-menu-help = Scegli un'attività di allenamento.
+courses-menu-back-help = Torna a { Training }.
 courses-menu-help = Le aree dei corsi vanno da sinistra a destra. Puoi muoverti liberamente in qualsiasi momento.
 drills-menu-help = Scegli un esercizio mirato.
-drills-menu-back-help = Torna all'addestramento.
+drills-menu-back-help = Torna a { Training }.
 course-instruction-movement-walk = Inclina lo stick di movimento a sinistra o a destra per camminare.
 course-instruction-movement-dash = Muovi rapidamente lo stick di movimento a sinistra o a destra per scattare.
 course-instruction-movement-dash-dance = Durante uno scatto, muovi rapidamente lo stick nella direzione opposta per invertire con un altro scatto.
@@ -525,9 +525,9 @@ controls-remap-command-remove = Rimuovi
 controls-remap-add-help = Aggiungi un altro input fisico per {$action}.
 controls-remap-replace-help = Sostituisci {$input} per {$action}.
 controls-remap-remove-help = Rimuovi {$input} da {$action}.
-controls-remap-back-to-controls-help = Torna a Controlli senza scorrere fino in fondo alla lista di rimappatura.
-controls-remap-help = Scegli Aggiungi, Sostituisci o Rimuovi. I tasti Pagina saltano nella lista.
-controls-remap-help-extended = Scegli Aggiungi, Sostituisci o Rimuovi. I tasti Pagina saltano nella lista; Indietro annulla.
+controls-remap-back-to-controls-help = Torna a { Controls } senza scorrere fino in fondo alla lista di rimappatura.
+controls-remap-help = Scegli Aggiungi, Sostituisci o Rimuovi. Scorri la lista a pagine con { controls-key-page-up } e { controls-key-page-down }.
+controls-remap-help-extended = Scegli Aggiungi, Sostituisci o Rimuovi. Scorri la lista a pagine con { controls-key-page-up } e { controls-key-page-down }; Indietro annulla.
 controls-remap-jump-to-section = Vai alla sezione
 controls-remap-jump-to-binding = Vai a {$section}
 controls-remap-focus-section-help = Sposta il focus al primo assegnamento {$section}.
@@ -570,10 +570,10 @@ press-start = Premi Start
 
 drawHitbubbleInfo = Dati delle zone d’impatto
 drawECB = Collisione ECB
-drawHeatmap = Mappa di Calore
+drawHeatmap = Mappa di calore
 drawRawPosition = Posizione grezza
 animations = Animazioni
-controllers = Controllori
+controllers = Controller
 
 # Versus Menu
 FFA = Individuale
@@ -609,7 +609,7 @@ netplay-status-hosting = hostando
 netplay-status-connecting = connessione in corso
 netplay-status-establishing = stabilimento in corso
 netplay-status-connected = connesso
-netplay-status-ready = Pronto per netplay
+netplay-status-ready = Pronto per il gioco in rete
 netplay-status-waiting-player = In attesa di un giocatore
 netplay-status-waiting-lobby = In attesa di risposta dal lobby
 netplay-status-hosting-lobby = Lobby aperta
@@ -622,7 +622,7 @@ netplay-status-canceling = Annullamento connessione
 netplay-status-matchmaking = Ricerca partita casuale
 netplay-status-match-found = Partita casuale trovata
 netplay-status-matchmaking-canceling = Annullamento matchmaking
-netplay-status-error = Errore netplay
+netplay-status-error = Errore del gioco in rete
 netplay-status-unavailable = Stato del gioco in rete non disponibile
 
 netplay-title-beta = { $title } · API beta
@@ -735,7 +735,7 @@ netplay-settings-rollback-help = Prevede i comandi per nascondere il ritardo. An
 netplay-settings-buffer = Buffer di input: { $value }
 netplay-settings-rollback = Rollback
 netplay-settings-buffer-help = Quanto i comandi attendono l’altro giocatore. Aumentalo se le partite vanno a scatti.
-netplay-settings-back-help = Torna al menu netplay.
+netplay-settings-back-help = Torna a { Netplay }.
 netplay-advanced-info = Usa queste opzioni se la connessione tramite «{ Quick-Play }» o un normale codice lobby non riesce. STUN aiuta ad attraversare i router per giocare su Internet. «{ Direct-Connect }» è ideale per giocare in LAN o con un host che ha inoltrato una porta UDP.
 netplay-advanced-direct-help = Ripiego manuale. Inserisci host:porta per il gioco LAN o quando l'host ha inoltrato una porta UDP.
 netplay-advanced-stun-help = Alternativa via Internet. Condividi questo invito se l’accesso normale alla lobby fallisce e serve l’aiuto del router per stabilire una connessione diretta.
@@ -1038,8 +1038,8 @@ team-name-pink = Rosa
 versus-start-sync-failed = Impossibile sincronizzare l’inizio del match
 
 main-menu-help = Passa su un'opzione per vedere cosa fa.
-netplay-main-help = Scegli un'azione netplay.
-netplay-settings-help = Regola il comportamento del netplay.
+netplay-main-help = Scegli un'azione di gioco in rete.
+netplay-settings-help = Regola il comportamento del gioco in rete.
 netplay-advanced-help = Scegli uno strumento di connessione.
 settings-help = Scegli una categoria di impostazioni.
 help-discord-help = Apri la community Discord di Antistatic nel browser.
@@ -1099,7 +1099,7 @@ gameplay-pause-when-unfocused = Pausa quando la finestra non è attiva
 gameplay-pause-when-unfocused-help = Mette in pausa gli incontri offline e l’allenamento quando cambi finestra. Riprendi manualmente.
 gameplay-hold-to-pause = Tieni premuto per la pausa
 gameplay-hold-to-pause-help = Tieni premuto Start per mezzo secondo per mettere in pausa un incontro. Se disattivato, basta premerlo.
-shared-settings-help = Torna a Impostazioni.
+shared-settings-help = Torna a { Settings }.
 native-adapter-copy-udev-install-help = Copia i comandi standard di installazione e ricarica della regola udev per 057e:0337.
 native-adapter-copy-udev-line-help = Copia solo la riga standard della regola udev per 057e:0337.
 native-adapter-help-button-help = Apri le note di configurazione Windows e Linux per installazioni di adattatori compatibili con Dolphin/Slippi.
@@ -1457,7 +1457,7 @@ results-replay-capture = Cattura replay
 results-cpu = CPU
 results-title-player = G{$index}: {$name}
 results-title-slot = Slot {$index}: {$name}
-results-row-kos = KOs
+results-row-kos = KO
 results-row-falls = Cadute
 results-row-sds = Auto-KO
 results-row-damage-given = Danno inflitto
@@ -1697,7 +1697,7 @@ controller-calibration-switch-save-available = salva
 controller-calibration-switch-save-unavailable = salvataggio non disponibile
 controller-calibration-switch-decision-help = Non salvata: Sinistra applica, Destra salva, Conferma scarta e cambia.
 controller-calibration-back = Indietro
-controller-calibration-back-help = Torna a Comandi. Prima annulla un'acquisizione attiva.
+controller-calibration-back-help = Torna a { Controls }. Prima annulla un'acquisizione attiva.
 controller-calibration-back-discard-confirm = Conferma: scarta bozza e torna
 controller-calibration-disconnected-draft-discarded = Controller disconnesso; bozza calibrazione scartata.
 
@@ -1823,7 +1823,7 @@ controller-calibration-hard-source-none = nessuna
 controller-calibration-hard-source-digital-button = clic digitale
 controller-calibration-hard-source-analog-threshold = soglia analogica
 controller-calibration-help = Su/Giù per spostarsi · Sinistra/Destra o i lati della riga per regolare · Conferma o il centro per cambiare precisione · Indietro per tornare.
-controller-calibration-tag-required-prerequisite = Aggiungi un tag giocatore in Comandi prima della calibrazione per abilitare Salva. Applica resta disponibile per questa connessione.
+controller-calibration-tag-required-prerequisite = Aggiungi un tag giocatore in { Controls } prima della calibrazione per abilitare Salva. Applica resta disponibile per questa connessione.
 controller-calibration-status-draft-or-active-differs = La bozza o la calibrazione attiva differiscono da quella salvata
 controller-calibration-capture-mode-neutral = Neutro
 controller-calibration-capture-mode-range = Corsa completa
@@ -1936,7 +1936,7 @@ replay-jump-in-connect = Collega un controller locale prima di entrare in battag
 replay-jump-in-unavailable = Non ci sono giocatori del replay da controllare.
 replay-jump-in-controller = {$controller} è entrato in battaglia.
 replay-jump-in-controllers = {$count} controller sono entrati in battaglia.
-results-returning-versus = Ritorno a Versus...
+results-returning-versus = Ritorno a { Versus }...
 replay-save-prompt = Salva replay: premi {$binding}
 replay-save-saving = Salvataggio del replay...
 replay-save-saved = Replay salvato: {$detail}
@@ -2000,7 +2000,7 @@ native-adapter-status-connected = Stato: {$count} adattatori nativi collegati su
 native-adapter-port-controller = P{$port} controller
 native-adapter-port-empty = P{$port} vuoto
 native-adapter-device-summary = Adattatore {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = Modalità PC rilevata: {$names}. Usa Comandi o passa alla modalità Wii U/NS per l’adattatore nativo.
+native-adapter-pc-mode-notice = Modalità PC rilevata: {$names}. Usa «{ Controls }» o passa alla modalità Wii U/NS per «{ Native-Adapter }».
 native-adapter-copy-linux-setup = Copia configurazione Linux
 native-adapter-copy-udev-rule = Copia regola udev
 point-lights-limited = Luci puntiformi: Limitate
@@ -2091,16 +2091,16 @@ native-adapter-controls-help = Prova gli input, modifica le mappature o calibra 
 native-adapter-copy-diagnostics = Copia diagnostica
 native-adapter-next-step =
     { $state ->
-        [disabled] L’USB nativo è disattivato in questa sessione. I controller in modalità PC possono comunque essere usati in Comandi.
+        [disabled] L’USB nativo è disattivato in questa sessione. I controller in modalità PC possono comunque essere usati in «{ Controls }».
         [unavailable] Impossibile avviare l’USB nativo. Apri la guida dell’adattatore per la configurazione della piattaforma, poi riprova.
         [stopped] Il polling è stato interrotto. Scegli Riavvia il polling oppure esegui una nuova scansione dopo aver corretto la configurazione.
         [access] Accesso negato. Apri la guida dell’adattatore, ricollegalo e avvia una nuova scansione.
         [busy] Chiudi Dolphin/Slippi e gli altri programmi che usano l’adattatore, poi avvia una nuova scansione.
         [error] Un adattatore richiede attenzione. Controlla i dettagli qui sotto, riprova o copia la diagnostica per l’assistenza.
-        [pc] La modalità PC funziona in Comandi. Per l’input diretto su quattro porte, seleziona la modalità Wii U/NS e avvia una nuova scansione.
+        [pc] La modalità PC funziona in «{ Controls }». Per l’input diretto su quattro porte, seleziona la modalità Wii U/NS e avvia una nuova scansione.
         [empty] Collega il cavo USB dati, seleziona la modalità Wii U/NS e cerca di nuovo gli adattatori.
         [ports] Adattatore pronto. Collega un controller a una porta, poi premi un pulsante per connetterlo.
-       *[ready] Premi un pulsante del controller per connetterlo. Apri Comandi e calibrazione per verificare l’input.
+       *[ready] Premi un pulsante del controller per connetterlo. Apri «{ native-adapter-controls }» per verificare l’input.
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2144,7 +2144,7 @@ native-adapter-polling-check = Attiva il polling rapido e controlla le frequenze
 native-adapter-windows-restore = Prima di rimuovere il servizio HIDUSBF, disattiva Filter On Device e riavvia il dispositivo.
 
 native-adapter-topic-controllers = Altri controller
-native-adapter-controllers-meaning = I controller Xbox, PlayStation e altri USB/Bluetooth usano Comandi con il normale driver di sistema. Non sostituirlo con il driver WinUSB dell’adattatore GameCube.
+native-adapter-controllers-meaning = I controller Xbox, PlayStation e altri USB/Bluetooth usano «{ Controls }» con il normale driver di sistema. Non sostituirlo con il driver WinUSB dell’adattatore GameCube.
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows: prova prima il controller in joy.cpl o nell’utilità del produttore. Se manca, prova un cavo USB dati e firmware/driver supportati dal produttore. Ricollega e riapri il gioco.
@@ -2152,7 +2152,7 @@ native-adapter-platform-controllers =
        *[other] Controlla prima il supporto del sistema e le istruzioni di collegamento del produttore. Prova via cavo. I pacchetti Antistatic sono attualmente destinati a Windows e Linux.
     }
 native-adapter-controllers-check = Alcuni controller cablati offrono modalità di polling del produttore: segui la guida del modello esatto. Bluetooth ha limiti diversi. Il polling elevato riguarda solo gli adattatori GameCube nativi.
-native-adapter-verify = Ricollega l’adattatore e ripeti la ricerca in Adattatore nativo. Collega un controller e premi un pulsante. Controlla la porta e prova gli input in Comandi.
+native-adapter-verify = Ricollega l’adattatore e ripeti la ricerca in «{ Native-Adapter }». Collega un controller e premi un pulsante. Controlla la porta e prova gli input in «{ Controls }».
 
 # Independent graphics quality groups
 video-detail-preset-value = Dettaglio: { TRANSLATE($value) }

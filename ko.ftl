@@ -78,7 +78,7 @@ TRAINING = 트레이닝
 COURSES = 코스
 battle-results = 배틀 결과
 Settings = 설정
-Controls = 조작 방식
+Controls = 조작 설정
 Discord = Discord ↗
 Guide = 가이드
 
@@ -103,11 +103,11 @@ first-run-title = Antistatic에 오신 것을 환영합니다
 first-run-intro = 시작할 항목을 선택하세요. 조작과 접근성은 메인 메뉴에서 언제든 바꿀 수 있습니다.
 first-run-versus = 로컬 대전
 first-run-versus-help = 이 기기를 함께 사용하는 플레이어의 대전을 설정합니다.
-first-run-controls = 조작
+first-run-controls = { Controls }
 first-run-controls-help = 입력을 확인하고 다시 지정하고 보정합니다.
-first-run-training = 트레이닝
+first-run-training = { Training }
 first-run-training-help = 트레이닝 도구와 목표를 사용해 자유롭게 연습합니다.
-first-run-courses = 코스
+first-run-courses = { Courses }
 first-run-courses-help = 안내 수업으로 이동, 공격, 방어와 복귀를 배웁니다.
 first-run-skip = 메인 메뉴로 이동 (건너뛰기)
 first-run-skip-help = 모드를 열지 않고 이 최초 안내를 완료합니다.
@@ -115,9 +115,9 @@ first-run-help = 시작할 항목을 선택하세요. 어떤 항목을 선택해
 Windowed = 창 모드
 Fullscreen = 전체화면
 
-main = 메뉴
-versus = 대전 모드
-training = 트레이닝
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = 스타트: { TRANSLATE($value) }
 
 # Audio Menu
@@ -170,8 +170,8 @@ ui-aa-2x = UI 안티앨리어싱: 2× MSAA
 ui-aa-4x = UI 안티앨리어싱: 4× MSAA
 ui-aa-8x = UI 안티앨리어싱: 8× MSAA
 
-bloom-off = Bloom: 끄기
-bloom-on = Bloom: 켜기
+bloom-off = 블룸: 끄기
+bloom-on = 블룸: 켜기
 reflections-low = 반사: 낮음
 video-screen-reflections-off = 화면 공간 반사: 끄기
 video-screen-reflections-low = 화면 공간 반사: 낮음
@@ -202,7 +202,7 @@ max-fps-144 = 최대 FPS: 144
 
 # Controls Menu
 
-controls-title = 조작 방식
+controls-title = 조작 설정
 controls-tag-untagged = (태그 없음)
 controls-tag-title = 플레이어 태그
 controls-tag-prompt = {$port}P ({$layout}). 태그는 1-24자의 영숫자, "-", "_"를 사용할 수 있습니다. 지우려면 비워두세요.
@@ -255,7 +255,7 @@ controls-tag-delete-help = 확인 후 {$tag}와 모든 컨트롤러 유형에 �
 controls-tag-delete-title = 태그를 삭제할까요?
 controls-tag-delete-body = "{$tag}"와 모든 컨트롤러 유형의 조작 설정 및 보정을 삭제하고 연결된 컨트롤러에서 할당을 해제할까요?
 controls-tag-delete-warning = 이 작업은 되돌릴 수 없습니다.
-controls-back-help = 컨트롤로 돌아갑니다.
+controls-back-help = ‘{ Controls }’ 메뉴로 돌아갑니다.
 controls-tag-select-help = 컨트롤러 태그를 선택하거나 만드세요.
 controls-edit-controls-help = 이 컨트롤러 프로필의 버튼, 트리거 및 아날로그 스틱 바인딩을 수정합니다.
 controls-tap-jump-set-tag-first-help = 먼저 컨트롤러 태그를 만든 뒤 기본 탭 점프 설정을 지정하세요.
@@ -525,7 +525,7 @@ controls-remap-command-remove = 제거
 controls-remap-add-help = {$action}에 다른 물리 입력을 추가합니다.
 controls-remap-replace-help = {$action}의 {$input}을 교체합니다.
 controls-remap-remove-help = {$action}에서 {$input}을 제거합니다.
-controls-remap-back-to-controls-help = 재매핑 목록 맨 아래까지 스크롤하지 않고 컨트롤로 돌아갑니다.
+controls-remap-back-to-controls-help = 재매핑 목록 맨 아래까지 스크롤하지 않고 ‘{ Controls }’ 메뉴로 돌아갑니다.
 controls-remap-help = 추가, 교체, 제거 중 하나를 고르세요. { controls-key-page-up } 또는 { controls-key-page-down } 키로 목록을 한 페이지씩 이동합니다.
 controls-remap-help-extended = 추가, 교체, 제거 중 하나를 고르세요. { controls-key-page-up } 또는 { controls-key-page-down } 키로 목록을 한 페이지씩 이동합니다. 뒤로는 취소입니다.
 controls-remap-jump-to-section = 섹션으로 이동
@@ -1099,7 +1099,7 @@ gameplay-pause-when-unfocused = 비활성 상태에서 일시 정지
 gameplay-pause-when-unfocused-help = 다른 창으로 전환하면 오프라인 대전과 훈련을 일시 정지합니다. 직접 다시 시작해야 합니다.
 gameplay-hold-to-pause = 길게 눌러 일시 정지
 gameplay-hold-to-pause-help = 스타트를 0.5초 동안 누르고 있으면 대전을 일시 정지합니다. 끄면 한 번만 눌러도 정지합니다.
-shared-settings-help = 설정으로 돌아갑니다.
+shared-settings-help = ‘{ Settings }’ 메뉴로 돌아갑니다.
 native-adapter-copy-udev-install-help = 057e:0337용 표준 udev 규칙 설치 및 다시 로드 명령을 복사합니다.
 native-adapter-copy-udev-line-help = 057e:0337용 표준 udev 규칙 줄만 복사합니다.
 native-adapter-help-button-help = Dolphin/Slippi와 호환되는 어댑터 설치용 Windows 및 Linux 설정 메모를 엽니다.
@@ -1456,7 +1456,7 @@ results-replay-capture = 리플레이 저장
 results-cpu = CPU
 results-title-player = {$index}P: {$name}
 results-title-slot = 슬롯 {$index}: {$name}
-results-row-kos = KOs
+results-row-kos = KO 수
 results-row-falls = 추락
 results-row-sds = 자멸
 results-row-damage-given = 준 피해
@@ -1692,7 +1692,7 @@ controller-calibration-switch-save-available = 저장
 controller-calibration-switch-save-unavailable = 저장 불가
 controller-calibration-switch-decision-help = 미저장: 왼쪽 적용, 오른쪽 저장, 확인 시 폐기하고 전환합니다.
 controller-calibration-back = 뒤로
-controller-calibration-back-help = 컨트롤로 돌아갑니다. 진행 중인 캡처는 먼저 취소됩니다.
+controller-calibration-back-help = ‘{ Controls }’ 메뉴로 돌아갑니다. 진행 중인 캡처는 먼저 취소됩니다.
 controller-calibration-back-discard-confirm = 확인: 초안을 폐기하고 돌아가기
 controller-calibration-disconnected-draft-discarded = 컨트롤러 연결 끊김. 보정 초안을 폐기했습니다.
 
@@ -1818,7 +1818,7 @@ controller-calibration-hard-source-none = 없음
 controller-calibration-hard-source-digital-button = 디지털 클릭
 controller-calibration-hard-source-analog-threshold = 아날로그 임계값
 controller-calibration-help = 위/아래로 이동 · 왼쪽/오른쪽 또는 행 양쪽으로 조정 · 확인 또는 행 가운데로 정밀도 변경 · 뒤로 돌아가기.
-controller-calibration-tag-required-prerequisite = 보정 전에 조작 방식에서 플레이어 태그를 추가하면 저장을 사용할 수 있습니다. 현재 연결에는 계속 적용할 수 있습니다.
+controller-calibration-tag-required-prerequisite = 보정 전에 ‘{ Controls }’에서 플레이어 태그를 추가하면 저장을 사용할 수 있습니다. 현재 연결에는 계속 적용할 수 있습니다.
 controller-calibration-status-draft-or-active-differs = 초안 또는 활성 설정이 저장된 설정과 다름
 controller-calibration-capture-mode-neutral = 중립
 controller-calibration-capture-mode-range = 전체 범위
@@ -1931,7 +1931,7 @@ replay-jump-in-connect = 대전에 참가하려면 로컬 컨트롤러를 연결
 replay-jump-in-unavailable = 조작할 수 있는 리플레이 플레이어가 없습니다.
 replay-jump-in-controller = {$controller}이(가) 대전에 참가했습니다.
 replay-jump-in-controllers = 컨트롤러 {$count}개가 대전에 참가했습니다.
-results-returning-versus = 대전 모드로 돌아가는 중...
+results-returning-versus = ‘{ Versus }’로 돌아가는 중...
 replay-save-prompt = 리플레이 저장: {$binding} 누르기
 replay-save-saving = 리플레이 저장 중...
 replay-save-saved = 리플레이 저장 완료: {$detail}
@@ -1995,7 +1995,7 @@ native-adapter-status-connected = 상태: 네이티브 어댑터 {$total}개 중
 native-adapter-port-controller = P{$port} 컨트롤러
 native-adapter-port-empty = P{$port} 비어 있음
 native-adapter-device-summary = 어댑터 {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = PC 모드 감지: {$names}. 조작 설정을 사용하거나 네이티브 어댑터용 Wii U/NS 모드로 전환하세요.
+native-adapter-pc-mode-notice = PC 모드 감지: {$names}. ‘{ Controls }’을 사용하거나 ‘{ Native-Adapter }’용 Wii U/NS 모드로 전환하세요.
 native-adapter-copy-linux-setup = Linux 설정 복사
 native-adapter-copy-udev-rule = udev 규칙 복사
 point-lights-limited = 포인트 조명: 제한
@@ -2081,21 +2081,21 @@ native-adapter-rescan = 어댑터 다시 검색
 native-adapter-rescan-help = 케이블, 모드 또는 드라이버를 변경한 뒤 어댑터를 찾습니다. 연결된 컨트롤러의 할당은 유지됩니다.
 native-adapter-retry = 폴링 다시 시작
 native-adapter-retry-help = 다시 검색하거나 컨트롤러 할당을 변경하지 않고 요청한 속도를 다시 시도합니다.
-native-adapter-controls = 조작 및 보정
+native-adapter-controls = 조작 설정 및 보정
 native-adapter-controls-help = 입력을 테스트하고, 매핑을 변경하거나 연결된 컨트롤러를 보정합니다. 연결하려면 먼저 컨트롤러 버튼을 누르세요.
 native-adapter-copy-diagnostics = 진단 정보 복사
 native-adapter-next-step =
     { $state ->
-        [disabled] 이 세션에서 네이티브 USB가 비활성화되어 있습니다. PC 모드 컨트롤러는 계속 조작 메뉴에서 사용할 수 있습니다.
+        [disabled] 이 세션에서 네이티브 USB가 비활성화되어 있습니다. PC 모드 컨트롤러는 계속 ‘{ Controls }’에서 사용할 수 있습니다.
         [unavailable] 네이티브 USB를 시작할 수 없습니다. 어댑터 도움말에서 플랫폼 설정을 확인한 다음 다시 시도하세요.
         [stopped] 폴링이 중지되었습니다. 폴링 다시 시작을 선택하거나 설정을 수정한 뒤 다시 검색하세요.
         [access] 액세스가 거부되었습니다. 어댑터 도움말을 열고 다시 연결한 다음 다시 검색하세요.
         [busy] Dolphin/Slippi 등 어댑터를 사용하는 프로그램을 닫고 다시 검색하세요.
         [error] 확인이 필요한 어댑터가 있습니다. 아래 세부 정보를 확인하고 다시 시도하거나 지원을 위해 진단 정보를 복사하세요.
-        [pc] PC 모드는 조작 메뉴에서 작동합니다. 4개 포트에 직접 입력하려면 Wii U/NS 모드를 선택하고 다시 검색하세요.
+        [pc] PC 모드는 ‘{ Controls }’에서 작동합니다. 4개 포트에 직접 입력하려면 Wii U/NS 모드를 선택하고 다시 검색하세요.
         [empty] 데이터 USB 케이블을 연결하고 Wii U/NS 모드를 선택한 다음 어댑터를 다시 검색하세요.
         [ports] 어댑터가 준비되었습니다. 컨트롤러를 포트에 연결한 뒤 버튼을 눌러 참가하세요.
-       *[ready] 컨트롤러 버튼을 눌러 참가하세요. 입력을 확인하려면 조작 및 보정을 여세요.
+       *[ready] 컨트롤러 버튼을 눌러 참가하세요. 입력을 확인하려면 ‘{ native-adapter-controls }’을 여세요.
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2139,7 +2139,7 @@ native-adapter-polling-check = 고속 폴링을 켜고 각 측정값을 확인�
 native-adapter-windows-restore = HIDUSBF 서비스를 제거하기 전에 Filter On Device를 끄고 장치를 다시 시작하세요.
 
 native-adapter-topic-controllers = 기타 컨트롤러
-native-adapter-controllers-meaning = Xbox, PlayStation 및 기타 USB/Bluetooth 패드는 일반 시스템 드라이버로 조작 설정을 사용합니다. GameCube 어댑터용 WinUSB 드라이버로 바꾸지 마세요.
+native-adapter-controllers-meaning = Xbox, PlayStation 및 기타 USB/Bluetooth 패드는 일반 시스템 드라이버로 ‘{ Controls }’을 사용합니다. GameCube 어댑터용 WinUSB 드라이버로 바꾸지 마세요.
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows: 먼저 joy.cpl이나 제조사 도구에서 패드를 테스트하세요. 표시되지 않으면 USB 데이터 케이블과 제조사가 지원하는 펌웨어/드라이버 설정을 확인하세요. 다시 연결한 뒤 게임을 여세요.
@@ -2147,7 +2147,7 @@ native-adapter-platform-controllers =
        *[other] 먼저 시스템의 지원 여부와 제조사의 연결 안내를 확인하고 유선 연결을 시도하세요. Antistatic 패키지는 현재 Windows와 Linux를 대상으로 합니다.
     }
 native-adapter-controllers-check = 일부 유선 패드는 제조사 폴링 모드를 제공합니다. 정확한 모델의 안내를 따르세요. Bluetooth의 제한은 다릅니다. 높은 어댑터 폴링은 네이티브 GameCube 어댑터에만 적용됩니다.
-native-adapter-verify = 어댑터를 다시 연결하고 네이티브 어댑터에서 다시 검색하세요. 컨트롤러를 연결해 버튼을 누른 뒤 포트를 확인하고 조작 설정에서 입력을 테스트하세요.
+native-adapter-verify = 어댑터를 다시 연결하고 ‘{ Native-Adapter }’에서 다시 검색하세요. 컨트롤러를 연결해 버튼을 누른 뒤 포트를 확인하고 ‘{ Controls }’에서 입력을 테스트하세요.
 
 # Independent graphics quality groups
 video-detail-preset-value = 세부 묘사: { TRANSLATE($value) }

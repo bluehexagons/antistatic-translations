@@ -77,13 +77,13 @@ training-soundtrack-doom = Doom
 TRAINING = TRAINING
 COURSES = KURSE
 battle-results = Kampfergebnisse
-Settings = Optionen
-Controls = Tastenbelegung
+Settings = Einstellungen
+Controls = Steuerung
 Discord = Discord ↗
 Guide = Anleitung
 
 # Settings Menu
-SETTINGS = OPTIONEN
+SETTINGS = EINSTELLUNGEN
 Audio = Audio
 Video = Video
 accessibility-title = Barrierefreiheit
@@ -103,11 +103,11 @@ first-run-title = Willkommen bei Antistatic
 first-run-intro = Wähle einen Startpunkt. Steuerung und Barrierefreiheit bleiben im Hauptmenü verfügbar.
 first-run-versus = Lokales Versus
 first-run-versus-help = Richte einen Kampf für Spieler an diesem Gerät ein.
-first-run-controls = Steuerung
+first-run-controls = { Controls }
 first-run-controls-help = Prüfe, belege und kalibriere deine Eingaben.
-first-run-training = Training
+first-run-training = { Training }
 first-run-training-help = Übe frei mit Trainingswerkzeugen und Zielen.
-first-run-courses = Kurse
+first-run-courses = { Courses }
 first-run-courses-help = Lerne in geführten Lektionen, wie du dich bewegst, angreifst, verteidigst und auf die Stage zurückkehrst.
 first-run-skip = Zum Hauptmenü (Überspringen)
 first-run-skip-help = Beende diese einmalige Einführung, ohne einen Modus zu öffnen.
@@ -115,17 +115,17 @@ first-run-help = Wähle, wo du beginnen möchtest. Jede Auswahl beendet diese ei
 Windowed = Fenstermodus
 Fullscreen = Vollbild
 
-main = Hauptmenü
-versus = Versus
-training = Training
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = Anfang: { TRANSLATE($value) }
 
 # Audio Menu
 AUDIO = AUDIO
 
-Play-Audio = Ton Abspielen
+Play-Audio = Ton abspielen
 
-Audio-volume = Volumen: {$value}
+Audio-volume = Gesamtlautstärke: {$value}
 SFX-volume = Soundeffektlautstärke: {$value}
 Music-volume = Musiklautstärke: {$value}
 UI-volume = UI-Lautstärke: {$value}
@@ -202,7 +202,7 @@ max-fps-144 = Max. FPS: 144
 
 # Controls Menu
 
-controls-title = TASTENBELEGUNG
+controls-title = STEUERUNG
 controls-tag-untagged = (kein Tag)
 controls-tag-title = Spieler-Tag
 controls-tag-prompt = S{$port} ({$layout}). Tags dürfen 1-24 alphanumerische Zeichen, „-“ oder „_“ enthalten. Leer lassen zum Löschen.
@@ -245,22 +245,22 @@ controls-tag-filter-label = Filter
 controls-tag-preconfigured = vorkonfiguriert
 controls-tag-rename-title = Tag umbenennen
 controls-tag-create-title = Tag erstellen
-controls-tag-apply-existing-help = Das passende gespeicherte Tag auf diesen Controller anwenden.
-controls-tag-create-empty-help = Ein neues Tag für diesen Controller erstellen.
-controls-tag-create-filtered-help = Dieses Tag für den Controller erstellen, falls der Name gültig ist.
-controls-tag-apply-saved-help = Dieses Tag und dessen gespeicherte Belegung auf den Controller anwenden.
-controls-tag-apply-preconfigured-help = Dieses vorkonfigurierte Tag mit der Standardbelegung für diesen Controllertyp anwenden.
-controls-tag-apply-default-help = Dieses Tag mit der Standardbelegung für diesen Controllertyp anwenden.
+controls-tag-apply-existing-help = Den passenden gespeicherten Tag auf diesen Controller anwenden.
+controls-tag-create-empty-help = Einen neuen Tag für diesen Controller erstellen.
+controls-tag-create-filtered-help = Diesen Tag für den Controller erstellen, falls der Name gültig ist.
+controls-tag-apply-saved-help = Diesen Tag und dessen gespeicherte Belegung auf den Controller anwenden.
+controls-tag-apply-preconfigured-help = Diesen vorkonfigurierten Tag mit der Standardbelegung für diesen Controllertyp anwenden.
+controls-tag-apply-default-help = Diesen Tag mit der Standardbelegung für diesen Controllertyp anwenden.
 controls-tag-delete-help = {$tag} samt gespeicherter Belegung und Kalibrierung für alle Controllertypen nach Bestätigung löschen.
 controls-tag-delete-title = Tag löschen?
 controls-tag-delete-body = „{$tag}“, dessen Belegung und Kalibrierung für alle Controllertypen löschen und von verbundenen Controllern entfernen?
 controls-tag-delete-warning = Das kann nicht rückgängig gemacht werden.
-controls-back-help = Zurück zu Steuerung.
+controls-back-help = Zurück zu { Controls }.
 controls-tag-select-help = Wähle oder erstelle ein Controller-Tag.
 controls-edit-controls-help = Tasten-, Trigger- und Analogstick-Belegungen für dieses Controllerprofil bearbeiten.
 controls-tap-jump-set-tag-first-help = Erstelle zuerst ein Controller-Tag und lege dann die Standard-Tap-Jump-Einstellung fest.
 controls-tap-jump-default-help = Umschalten, ob Hochdrücken diesen Controller standardmäßig springen lässt.
-controls-create-new-tag-help = Erstelle ein neues Tag und wechsle diesen Controller darauf.
+controls-create-new-tag-help = Erstelle einen neuen Tag und stelle diesen Controller darauf um.
 controls-choose-existing-tag-help = Wähle oder lösche ein gespeichertes Tag.
 controls-switch-controller-help = Das Steuerungsmenü auf diesen verbundenen Controller umschalten.
 menu-toggle-on = AN
@@ -525,9 +525,9 @@ controls-remap-command-remove = Entfernen
 controls-remap-add-help = Eine weitere physische Eingabe für {$action} hinzufügen.
 controls-remap-replace-help = {$input} für {$action} ersetzen.
 controls-remap-remove-help = {$input} von {$action} entfernen.
-controls-remap-back-to-controls-help = Zu Steuerung zurückkehren, ohne bis zum Ende der Belegungsliste zu scrollen.
-controls-remap-help = Wähle Hinzufügen, Ersetzen oder Entfernen. Mit Bild-Tasten springst du durch die Liste.
-controls-remap-help-extended = Wähle Hinzufügen, Ersetzen oder Entfernen. Mit Bild-Tasten springst du durch die Liste; Zurück bricht ab.
+controls-remap-back-to-controls-help = Zu { Controls } zurückkehren, ohne bis zum Ende der Belegungsliste zu scrollen.
+controls-remap-help = Wähle Hinzufügen, Ersetzen oder Entfernen. Mit { controls-key-page-up } und { controls-key-page-down } blätterst du durch die Liste.
+controls-remap-help-extended = Wähle Hinzufügen, Ersetzen oder Entfernen. Mit { controls-key-page-up } und { controls-key-page-down } blätterst du durch die Liste; Zurück bricht ab.
 controls-remap-jump-to-section = Zu Abschnitt springen
 controls-remap-jump-to-binding = Zu {$section} springen
 controls-remap-focus-section-help = Fokus auf die erste {$section}-Belegung setzen.
@@ -577,7 +577,7 @@ controllers = Controller
 
 # Versus Menu
 FFA = Einzeln
-Teams = Mannschaften
+Teams = Teams
 
 Disconnect = Trennen
 Copy-Lobby-Code = Lobby-Code kopieren
@@ -764,7 +764,7 @@ Starter = Starter
 Legal = Legal
 Miscellaneous = Verschiedenes
 
-Start-Battle = Starte den Kampf
+Start-Battle = Kampf starten
 
 # Start Menu
 quit-info = Schild + Angriff + Start zum Beenden
@@ -823,7 +823,7 @@ ko = {ko-korean} ({korean})
 # Shared UI labels
 Advanced = Erweitert
 Clear-Spawns = Spawns löschen
-Create-new-tag = Neues Tag erstellen
+Create-new-tag = Neuen Tag erstellen
 Credits = Credits
 CREDITS = CREDITS
 Cycle-Palette = Palette wechseln
@@ -833,14 +833,14 @@ Join = Beitreten
 Join-Lobby-Code = Einladungscode eingeben
 Main-Menu = Hauptmenü
 Mode = Modus
-Native-Adapter = Native-Adapter
-NATIVE-ADAPTER = NATIVE-ADAPTER
+Native-Adapter = Nativer Adapter
+NATIVE-ADAPTER = NATIVER ADAPTER
 NETPLAY-SETTINGS = NETPLAY-EINSTELLUNGEN
 Other-saved-tags = Andere gespeicherte Tags
 Profiles-for-this-controller-type = Profile für diesen Controllertyp
 Quick-Play = Schnelles Spiel
 Random-Color = Zufallsfarbe
-Rename-current-tag = Aktuelles Tag umbenennen
+Rename-current-tag = Aktuellen Tag umbenennen
 Reset-to-Defaults = Auf Standard zurücksetzen
 Spawn-CPU = CPU spawnen
 Team = Team
@@ -872,7 +872,7 @@ training-overlay-off = Aus
 training-overlay-stage-model = Modell
 training-overlay-stage-collision = Kollision
 training-overlay-stage-both = Modell + Kollision
-training-overlay-stage = Arena: { $value }
+training-overlay-stage = Stage: { $value }
 training-close-help = Das Trainingsmenü schließen.
 training-section-lesson = Lektion
 training-section-lesson-help = Die Lektion und ihr Ziel steuern sowie Physik und Musikstück wählen.
@@ -1052,7 +1052,7 @@ Open-Dolphin-Guide = Dolphin-Anleitung öffnen
 NATIVE-ADAPTER-HELP = ADAPTER-HILFE
 native-adapter-help-windows = Windows: Öffne Zadig, aktiviere „List All Devices“, wähle WUP-028 / 057E 0337 und installiere WinUSB.
 native-adapter-help-dolphin = Schließe Dolphin/Slippi und andere Programme, die den Adapter bereits beanspruchen könnten.
-native-adapter-help-back = Zurück zum Status des Native-Adapters.
+native-adapter-help-back = Zurück zum Status des nativen Adapters.
 help-credits-help = Zeige Credits, Copyright und Hinweise zu Drittanbietern an.
 help-back-help = Zurück zum Hauptmenü.
 help-help = Wähle ein Hilfeziel.
@@ -1080,7 +1080,7 @@ main-versus-help = Wähle Charaktere, CPUs, Teams, Regeln und eine Stage aus, be
 main-arcade-help = Spiele eine Reihe von Kämpfen, halte in „{ arcade-results-infinite-title }“ möglichst lange durch oder stelle dich Challenges.
 main-netplay-help = Finde ein Match oder nutze „{ Virtual-Couch }“, um eine Lobby zu erstellen oder ihr beizutreten.
 main-training-help = Öffne den Trainingsmodus mit Stage-, CPU-, Farb-, Palette- und Debug-Steuerungen.
-main-replays-help = Durchsuche, sieh dir an und spiele gespeicherte Replay-Dateien ab.
+main-replays-help = Gespeicherte Replays durchsuchen, ansehen und abspielen.
 main-settings-help = Ändere Audio, Grafik, Barrierefreiheit und weitere Spieleinstellungen.
 main-controls-help = Erstelle Controller-Tags und bearbeite getaggte oder gemeinsam genutzte ungetaggte Steuerungszuordnungen.
 main-exit-help = Beende Antistatic.
@@ -1100,7 +1100,7 @@ gameplay-pause-when-unfocused = Bei Fokusverlust pausieren
 gameplay-pause-when-unfocused-help = Pausiert Offline-Kämpfe und das Training beim Wechsel zu einem anderen Fenster. Setze das Spiel manuell fort.
 gameplay-hold-to-pause = Zum Pausieren halten
 gameplay-hold-to-pause-help = Halte Start eine halbe Sekunde, um einen Kampf zu pausieren. Wenn aus, genügt ein Druck.
-shared-settings-help = Zurück zu Einstellungen.
+shared-settings-help = Zurück zu { Settings }.
 native-adapter-copy-udev-install-help = Kopiere die Standardbefehle zur Installation und zum Neuladen der udev-Regel für 057e:0337.
 native-adapter-copy-udev-line-help = Kopiere nur die Standardzeile der udev-Regel für 057e:0337.
 native-adapter-help-button-help = Öffne Einrichtungsnotizen für Windows und Linux für Dolphin/Slippi-kompatible Adapterinstallationen.
@@ -1574,7 +1574,7 @@ replay-list-summary = {$date} - {$duration} - {$players} - {$result}
 replay-result-none = Kein Ergebnis
 replay-result-none-winner = Sieger: keiner
 replay-result-quit = Vorzeitig beendet
-replay-result-tie = Gleichstand
+replay-result-tie = Unentschieden
 replay-result-winner = Sieger: {$winner}
 replay-action-participants = Teilnehmer: {$players}
 replay-action-duration = Dauer: {$duration}
@@ -1698,7 +1698,7 @@ controller-calibration-switch-save-available = speichern
 controller-calibration-switch-save-unavailable = Speichern nicht verfügbar
 controller-calibration-switch-decision-help = Ungespeichert: Links anwenden, Rechts speichern, Bestätigen verwirft und wechselt.
 controller-calibration-back = Zurück
-controller-calibration-back-help = Zurück zu Steuerung. Eine aktive Erfassung wird zuerst abgebrochen.
+controller-calibration-back-help = Zurück zu { Controls }. Eine aktive Erfassung wird zuerst abgebrochen.
 controller-calibration-back-discard-confirm = Bestätigen: Entwurf verwerfen und zurück
 controller-calibration-disconnected-draft-discarded = Controller getrennt; Kalibrierungsentwurf verworfen.
 
@@ -1824,7 +1824,7 @@ controller-calibration-hard-source-none = keine
 controller-calibration-hard-source-digital-button = Digitalklick
 controller-calibration-hard-source-analog-threshold = Analogschwelle
 controller-calibration-help = Hoch/Runter bewegt · Links/Rechts oder Zeilenränder passen an · Bestätigen oder Zeilenmitte ändert die Genauigkeit · Zurück kehrt zurück.
-controller-calibration-tag-required-prerequisite = Vor der Kalibrierung unter Steuerung einen Spieler-Tag hinzufügen, um Speichern zu aktivieren. Anwenden bleibt für diese Verbindung verfügbar.
+controller-calibration-tag-required-prerequisite = Vor der Kalibrierung unter { Controls } einen Spieler-Tag hinzufügen, um Speichern zu aktivieren. Anwenden bleibt für diese Verbindung verfügbar.
 controller-calibration-status-draft-or-active-differs = Entwurf oder aktive Einstellung weicht von gespeicherter ab
 controller-calibration-capture-mode-neutral = Neutralstellung
 controller-calibration-capture-mode-range = Gesamtbereich
@@ -1937,7 +1937,7 @@ replay-jump-in-connect = Schließe vor dem Einstieg einen lokalen Controller an.
 replay-jump-in-unavailable = Keine Replay-Spieler zum Übernehmen verfügbar.
 replay-jump-in-controller = {$controller} ist dem Kampf beigetreten.
 replay-jump-in-controllers = {$count} Controller sind dem Kampf beigetreten.
-results-returning-versus = Zurück zu Versus...
+results-returning-versus = Zurück zu { Versus }...
 replay-save-prompt = Replay speichern: {$binding} drücken
 replay-save-saving = Replay wird gespeichert...
 replay-save-saved = Replay gespeichert: {$detail}
@@ -1996,12 +1996,12 @@ replay-settings-storage = Gespeicherte Replays liegen im Replay-Ordner der Antis
 help-about-title = HILFE & INFO
 help-about-heading = Info
 native-adapter-waiting-samples = Warte auf Messwerte
-native-adapter-status-empty = Status: Keine Native-Adapter verbunden
-native-adapter-status-connected = Status: {$count} von {$total} Native-Adaptern verbunden
+native-adapter-status-empty = Status: Keine nativen Adapter verbunden
+native-adapter-status-connected = Status: {$count} von {$total} nativen Adaptern verbunden
 native-adapter-port-controller = P{$port} Controller
 native-adapter-port-empty = P{$port} leer
 native-adapter-device-summary = Adapter {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = PC-Modus erkannt: {$names}. Nutze Steuerung oder wechsle für Native-Adapter in den Wii U/NS-Modus.
+native-adapter-pc-mode-notice = PC-Modus erkannt: {$names}. Nutze „{ Controls }“ oder wechsle für „{ Native-Adapter }“ in den Wii U/NS-Modus.
 native-adapter-copy-linux-setup = Linux-Einrichtung kopieren
 native-adapter-copy-udev-rule = udev-Regel kopieren
 point-lights-limited = Punktlichter: Begrenzt
@@ -2092,16 +2092,16 @@ native-adapter-controls-help = Eingaben testen, Belegungen ändern oder einen ve
 native-adapter-copy-diagnostics = Diagnosedaten kopieren
 native-adapter-next-step =
     { $state ->
-        [disabled] Native USB ist in dieser Sitzung deaktiviert. Controller im PC-Modus können weiterhin unter „Steuerung“ verwendet werden.
+        [disabled] Native USB ist in dieser Sitzung deaktiviert. Controller im PC-Modus können weiterhin unter „{ Controls }“ verwendet werden.
         [unavailable] Native USB konnte nicht gestartet werden. Öffne die Adapterhilfe für die Plattformkonfiguration und versuche es dann erneut.
         [stopped] Abfrage gestoppt. Wähle „Abfrage neu starten“ oder „Adapter erneut suchen“, nachdem du die Einrichtung korrigiert hast.
         [access] Zugriff verweigert. Öffne die Adapterhilfe, verbinde den Adapter erneut und suche erneut.
         [busy] Schließe Dolphin/Slippi und andere Programme, die den Adapter verwenden, und suche erneut.
         [error] Bei einem Adapter ist ein Eingreifen erforderlich. Prüfe die Details unten, versuche es erneut oder kopiere die Diagnosedaten für den Support.
-        [pc] Der PC-Modus funktioniert unter „Steuerung“. Für direkte Eingaben über vier Ports wähle den Wii-U/NS-Modus und suche erneut.
+        [pc] Der PC-Modus funktioniert unter „{ Controls }“. Für direkte Eingaben über vier Ports wähle den Wii-U/NS-Modus und suche erneut.
         [empty] Schließe das USB-Datenkabel an, wähle den Wii-U/NS-Modus und suche dann erneut nach Adaptern.
         [ports] Adapter bereit. Schließe einen Controller an einen Port an und drücke dann eine Taste, um ihn zu verbinden.
-       *[ready] Drücke eine Controller-Taste, um ihn zu verbinden. Öffne „Steuerung & Kalibrierung“, um die Eingabe zu prüfen.
+       *[ready] Drücke eine Controller-Taste, um ihn zu verbinden. Öffne „{ native-adapter-controls }“, um die Eingabe zu prüfen.
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2145,7 +2145,7 @@ native-adapter-polling-check = Höhere Abfragerate aktivieren und Messwerte prü
 native-adapter-windows-restore = Vor dem Entfernen des HIDUSBF-Dienstes Filter On Device deaktivieren und das Gerät neu starten.
 
 native-adapter-topic-controllers = Andere Controller
-native-adapter-controllers-meaning = Xbox-, PlayStation- und andere USB/Bluetooth-Controller verwenden Steuerung mit ihrem normalen Systemtreiber. Diesen nicht durch den WinUSB-Treiber des GameCube-Adapters ersetzen.
+native-adapter-controllers-meaning = Xbox-, PlayStation- und andere USB/Bluetooth-Controller richtest du unter „{ Controls }“ ein. Sie nutzen ihren normalen Systemtreiber. Diesen nicht durch den WinUSB-Treiber des GameCube-Adapters ersetzen.
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows: Controller zuerst in joy.cpl oder im Herstellerprogramm testen. Wird er nicht erkannt, USB-Datenkabel und unterstützte Firmware/Treiber des Herstellers prüfen. Neu verbinden und das Spiel erneut öffnen.
@@ -2153,7 +2153,7 @@ native-adapter-platform-controllers =
        *[other] Zuerst Controller-Unterstützung des Systems und Anschlussanleitung des Herstellers prüfen. Kabelverbindung versuchen. Antistatic-Pakete richten sich derzeit an Windows und Linux.
     }
 native-adapter-controllers-check = Manche kabelgebundenen Controller bieten eigene Abfragemodi; die Anleitung des genauen Modells befolgen. Für Bluetooth gelten andere Grenzen. Höhere Adapter-Abfragerate betrifft nur native GameCube-Adapter.
-native-adapter-verify = Schließe den Adapter erneut an und suche unter „Nativer Adapter“ danach. Verbinde einen Controller, drücke eine Taste und prüfe Anschluss und Eingaben unter „Steuerung“.
+native-adapter-verify = Schließe den Adapter erneut an und suche unter „{ Native-Adapter }“ danach. Verbinde einen Controller, drücke eine Taste und prüfe Anschluss und Eingaben unter „{ Controls }“.
 
 # Independent graphics quality groups
 video-detail-preset-value = Details: { TRANSLATE($value) }

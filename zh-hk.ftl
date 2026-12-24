@@ -54,10 +54,10 @@ Save = 保存
 Cancel = 取消
 Close-Symbol = ×
 
-Reset = 重啟
+Reset = 重設
 
 # Main Menu
-Versus = 對抗模式
+Versus = 對戰模式
 Arcade = 街機
 Training = 訓練
 Courses = 課程
@@ -78,7 +78,7 @@ TRAINING = 訓練
 COURSES = 課程
 battle-results = 對戰結果
 Settings = 設定
-Controls = 操作
+Controls = 控制設定
 Discord = Discord ↗
 Guide = 指南
 
@@ -103,11 +103,11 @@ first-run-title = 歡迎來到 Antistatic
 first-run-intro = 選擇一個起點。你可以隨時從主選單調整控制和輔助功能。
 first-run-versus = 本機對戰
 first-run-versus-help = 為共用此裝置的玩家設定對戰。
-first-run-controls = 控制
+first-run-controls = { Controls }
 first-run-controls-help = 檢視、重新配置和校準輸入。
-first-run-training = 訓練
+first-run-training = { Training }
 first-run-training-help = 使用訓練工具和目標自由練習。
-first-run-courses = 課程
+first-run-courses = { Courses }
 first-run-courses-help = 透過引導課程學習移動、攻擊、防禦和返回場地。
 first-run-skip = 前往主選單（略過）
 first-run-skip-help = 不開啟任何模式，完成這次首次引導。
@@ -115,9 +115,9 @@ first-run-help = 選擇從哪裡開始。選擇任何項目都會完成這次首
 Windowed = 窗口模式
 Fullscreen = 全屏
 
-main = 主界面
-versus = 對抗模式
-training = 訓練
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = 開始： { TRANSLATE($value) }
 
 # Audio Menu
@@ -170,8 +170,8 @@ ui-aa-2x = 介面抗鋸齒：2× MSAA
 ui-aa-4x = 介面抗鋸齒：4× MSAA
 ui-aa-8x = 介面抗鋸齒：8× MSAA
 
-bloom-off = Bloom：關閉
-bloom-on = Bloom：開啟
+bloom-off = 泛光：關閉
+bloom-on = 泛光：開啟
 reflections-low = 反射：低
 video-screen-reflections-off = 螢幕空間反射：關閉
 video-screen-reflections-low = 螢幕空間反射：低
@@ -202,7 +202,7 @@ max-fps-144 = 最大幀率：144
 
 # Controls Menu
 
-controls-title = 操作
+controls-title = 控制設定
 controls-tag-untagged = (無標籤)
 controls-tag-title = 玩家標籤
 controls-tag-prompt = {$port}號 ({$layout})。標籤可以是1-24個字母數字、「-」或「_」字符。留空以清除。
@@ -255,7 +255,7 @@ controls-tag-delete-help = 確認後刪除 {$tag} 及每種控制器類型已儲
 controls-tag-delete-title = 刪除標籤？
 controls-tag-delete-body = 刪除「{$tag}」、每種控制器類型的控制設定和校準，並取消其與已連接控制器的分配？
 controls-tag-delete-warning = 此操作無法復原。
-controls-back-help = 返回控制。
+controls-back-help = 返回{ Controls }。
 controls-tag-select-help = 選擇或建立控制器標籤。
 controls-edit-controls-help = 編輯此控制器設定檔的按鈕、扳機和類比搖桿綁定。
 controls-tap-jump-set-tag-first-help = 先建立控制器標籤，再設定預設輕點跳躍偏好。
@@ -525,7 +525,7 @@ controls-remap-command-remove = 移除
 controls-remap-add-help = 為 {$action} 加入另一個實體輸入。
 controls-remap-replace-help = 取代 {$action} 的 {$input}。
 controls-remap-remove-help = 從 {$action} 移除 {$input}。
-controls-remap-back-to-controls-help = 不用滾到重映射清單底部也可返回控制。
+controls-remap-back-to-controls-help = 不用滾到重映射清單底部也可返回{ Controls }。
 controls-remap-help = 選擇加入、取代或移除。按{ controls-key-page-up }或{ controls-key-page-down }鍵可逐頁瀏覽清單。
 controls-remap-help-extended = 選擇加入、取代或移除。按{ controls-key-page-up }或{ controls-key-page-down }鍵可逐頁瀏覽清單；返回鍵可取消。
 controls-remap-jump-to-section = 跳到分區
@@ -712,7 +712,7 @@ netplay-detail-unavailable = 無法顯示連線詳情。
 
 netplay-help-host-copy-code = 複製你的大廳代碼，以便其他玩家可以貼上。
 netplay-help-host-cancel-join = 停止當前的加入嘗試並返回就緒狀態。
-netplay-help-host-disconnect = 離開當前的netplay會話。
+netplay-help-host-disconnect = 離開目前的網上對戰。
 netplay-help-host-start-lobby = 開始新大廳並等待其他玩家加入。
 netplay-help-busy = 連線正忙，請稍候。
 netplay-help-join-cancel-lobby = 關閉當前大廳並停止等待其他玩家。
@@ -861,7 +861,7 @@ training-mode-selector-help = 在原版和 19XX 物理規則之間切換。
 training-overlays-help = 開啟或關閉此疊加層。
 training-overlay-stage-help = 依次切換場地模型、碰撞、兩者或都不顯示。
 training-overlay-data = 訓練資料
-training-overlay-inputs = 手掣輸入
+training-overlay-inputs = 控制器輸入
 training-overlay-timing = 受身和硬直取消
 training-overlay-timing-help = 顯示受身或硬直取消的按鍵還有多久有效，以及多久後可以再次按下。
 training-timing-tech = 受身
@@ -1099,7 +1099,7 @@ gameplay-pause-when-unfocused = 失去焦點時暫停
 gameplay-pause-when-unfocused-help = 切換至其他視窗時暫停離線對戰及訓練。須手動繼續。
 gameplay-hold-to-pause = 長按暫停
 gameplay-hold-to-pause-help = 按住開始鍵半秒即可暫停對戰。關閉後，按一下就會暫停。
-shared-settings-help = 返回設定。
+shared-settings-help = 返回{ Settings }。
 native-adapter-copy-udev-install-help = 複製 057e:0337 的標準 udev 規則安裝和重新載入命令。
 native-adapter-copy-udev-line-help = 只複製 057e:0337 的標準 udev 規則行。
 native-adapter-help-button-help = 開啟適用於 Dolphin/Slippi 相容轉接器安裝的 Windows 和 Linux 設定說明。
@@ -1456,7 +1456,7 @@ results-replay-capture = 重播記錄
 results-cpu = CPU
 results-title-player = {$index}號：{$name}
 results-title-slot = 槽位 {$index}: {$name}
-results-row-kos = KOs
+results-row-kos = KO 數
 results-row-falls = 墜落
 results-row-sds = 自滅
 results-row-damage-given = 造成傷害
@@ -1568,7 +1568,7 @@ replay-list-summary = {$date} - {$duration} - {$players} - {$result}
 replay-result-none = 無結果
 replay-result-none-winner = 勝者：無
 replay-result-quit = 提前退出
-replay-result-tie = 平手
+replay-result-tie = 平局
 replay-result-winner = 勝者：{$winner}
 replay-action-participants = 參與者：{$players}
 replay-action-duration = 時長：{$duration}
@@ -1692,7 +1692,7 @@ controller-calibration-switch-save-available = 儲存
 controller-calibration-switch-save-unavailable = 無法儲存
 controller-calibration-switch-decision-help = 未儲存：左套用，右儲存，確認則捨棄並切換。
 controller-calibration-back = 返回
-controller-calibration-back-help = 返回控制選單。進行中的擷取會先取消。
+controller-calibration-back-help = 返回{ Controls }。進行中的擷取會先取消。
 controller-calibration-back-discard-confirm = 確認：捨棄草稿並返回
 controller-calibration-disconnected-draft-discarded = 控制器已斷線；校準草稿已捨棄。
 
@@ -1818,7 +1818,7 @@ controller-calibration-hard-source-none = 無
 controller-calibration-hard-source-digital-button = 數碼點擊
 controller-calibration-hard-source-analog-threshold = 模擬門檻
 controller-calibration-help = 上下移動 · 左右或列兩側調整 · 確認或列中央更改精度 · 返回上一層。
-controller-calibration-tag-required-prerequisite = 校準前請在控制選單中新增玩家標籤以啟用儲存。仍可套用到目前連線。
+controller-calibration-tag-required-prerequisite = 校準前請在{ Controls }中新增玩家標籤以啟用儲存。仍可套用到目前連線。
 controller-calibration-status-draft-or-active-differs = 草稿或目前設定與已儲存設定不同
 controller-calibration-capture-mode-neutral = 中立位置
 controller-calibration-capture-mode-range = 完整範圍
@@ -1931,7 +1931,7 @@ replay-jump-in-connect = 請先連接本機控制器，再加入對戰。
 replay-jump-in-unavailable = 沒有可接管的重播玩家。
 replay-jump-in-controller = {$controller} 已加入對戰。
 replay-jump-in-controllers = {$count} 個控制器已加入對戰。
-results-returning-versus = 正在返回對戰模式…
+results-returning-versus = 正在返回{ Versus }…
 replay-save-prompt = 儲存重播：按 {$binding}
 replay-save-saving = 正在儲存重播…
 replay-save-saved = 重播已儲存：{$detail}
@@ -1939,7 +1939,7 @@ replay-save-failed = 重播儲存失敗
 pause-controller-label = {$port}號
 
 main-replays-label = 重播
-main-help-about-label = 說明與關於
+main-help-about-label = 說明與資訊
 help-homepage-label = 主頁
 
 # Network privacy controls
@@ -1995,7 +1995,7 @@ native-adapter-status-connected = 狀態：已連接 {$count}/{$total} 個原生
 native-adapter-port-controller = P{$port} 控制器
 native-adapter-port-empty = P{$port} 空
 native-adapter-device-summary = 轉接器 {$number}：{$rate} - {$ports}
-native-adapter-pc-mode-notice = 偵測到 PC 模式：{$names}。請使用控制設定，或切換至 Wii U/NS 模式以使用原生轉接器。
+native-adapter-pc-mode-notice = 偵測到 PC 模式：{$names}。請使用「{ Controls }」，或切換至 Wii U/NS 模式以使用「{ Native-Adapter }」。
 native-adapter-copy-linux-setup = 複製 Linux 設定
 native-adapter-copy-udev-rule = 複製 udev 規則
 point-lights-limited = 點光源：有限
@@ -2077,29 +2077,29 @@ controller-trigger-release-session = 已儲存的校準和扳機行程維持不�
 controller-trigger-release-done = 完成
 
 # Adapter connection, recovery and platform setup
-native-adapter-rescan = 重新掃描配接器
-native-adapter-rescan-help = 更換線纜、模式或驅動程式後尋找配接器。已連線的裝置會保留原有指派。
+native-adapter-rescan = 重新掃描轉接器
+native-adapter-rescan-help = 更換線纜、模式或驅動程式後尋找轉接器。已連線的裝置會保留原有指派。
 native-adapter-retry = 重新啟動輪詢
 native-adapter-retry-help = 重試要求的速率，不重新掃描，也不更改控制器指派。
-native-adapter-controls = 操作與校準
+native-adapter-controls = 控制設定與校準
 native-adapter-controls-help = 測試輸入、更改對應或校準已連線的控制器。請先按下控制器上的按鈕以連線。
 native-adapter-copy-diagnostics = 複製診斷資料
 native-adapter-next-step =
     { $state ->
-        [disabled] 此工作階段已停用原生 USB。PC 模式控制器仍可在「操作」中使用。
-        [unavailable] 無法啟動原生 USB。請開啟配接器說明查看平台設定，然後重試。
+        [disabled] 此工作階段已停用原生 USB。PC 模式控制器仍可在「{ Controls }」中使用。
+        [unavailable] 無法啟動原生 USB。請開啟轉接器說明查看平台設定，然後重試。
         [stopped] 輪詢已停止。請選擇「重新啟動輪詢」，或修正設定後重新掃描。
-        [access] 存取遭拒。請開啟配接器說明，重新連線後再掃描。
-        [busy] 請關閉 Dolphin/Slippi 和其他正在使用配接器的程式，然後重新掃描。
-        [error] 有配接器需要處理。請查看下方詳情、重試，或複製診斷資料以尋求支援。
-        [pc] PC 模式可在「操作」中使用。若要直接使用四個連接埠的輸入，請選擇 Wii U/NS 模式並重新掃描。
-        [empty] 請連接 USB 數據線，選擇 Wii U/NS 模式，然後重新掃描配接器。
-        [ports] 配接器已就緒。將控制器連接至連接埠，然後按下按鈕以加入。
-       *[ready] 按下控制器按鈕以加入。開啟「操作與校準」檢查輸入。
+        [access] 存取遭拒。請開啟轉接器說明，重新連線後再掃描。
+        [busy] 請關閉 Dolphin/Slippi 和其他正在使用轉接器的程式，然後重新掃描。
+        [error] 有轉接器需要處理。請查看下方詳情、重試，或複製診斷資料以尋求支援。
+        [pc] PC 模式可在「{ Controls }」中使用。若要直接使用四個連接埠的輸入，請選擇 Wii U/NS 模式並重新掃描。
+        [empty] 請連接 USB 數據線，選擇 Wii U/NS 模式，然後重新掃描轉接器。
+        [ports] 轉接器已就緒。將控制器連接至連接埠，然後按下按鈕以加入。
+       *[ready] 按下控制器按鈕以加入。開啟「{ native-adapter-controls }」檢查輸入。
     }
 native-adapter-polling-requested =
     { $mode ->
-        [available] 要求的速率：可用速率。請檢查每個配接器的實測速率。
+        [available] 要求的速率：可用速率。請檢查每個轉接器的實測速率。
        *[standard] 要求的速率：標準速率，約每秒 125 次報告。
     }
 native-adapter-rate-live = 實測 {$rate} Hz
@@ -2110,7 +2110,7 @@ native-adapter-action-result =
         [scan] 掃描完成。請檢查上方的連線狀態。
         [polling] 已套用輪詢要求。請檢查狀態和實測速率。
         [copy] 已複製診斷資料。請將其貼到支援報告中。
-        [setup] 已複製設定內容。請檢查後在終端機執行，重新連線配接器，然後再次掃描。
+        [setup] 已複製設定內容。請檢查後在終端機執行，重新連線轉接器，然後再次掃描。
         [rule] 已複製桌面工作階段存取規則。
         [save] 無法儲存此偏好設定，但它仍會在此工作階段生效。
        *[failed] 動作失敗（錯誤 {$code}）。請檢查狀態後重試。
@@ -2125,7 +2125,7 @@ native-adapter-platform-access =
     { $platform ->
         [win32] Windows：如果無法存取，請開啟 Zadig，啟用 List All Devices，選擇 WUP-028 / 057E:0337 並安裝 WinUSB。更改驅動程式前，請確認裝置無誤。
         [linux] Linux：如能正常使用，毋須新增規則。如存取被拒，請複製下方的 Linux 設定，檢查後在目前桌面工作階段的終端機執行。
-       *[other] 隨附的配接器支援以 Windows 和 Linux 為目標。此平台未經驗證；更改系統設定前，請查閱配接器指南。
+       *[other] 隨附的轉接器支援以 Windows 和 Linux 為目標。此平台未經驗證；更改系統設定前，請查閱轉接器指南。
     }
 native-adapter-access-existing = 複製的 Linux 設定只會在目標檔案不存在時建立專用規則。若檔案已存在，請先檢查，不要直接取代。
 native-adapter-polling-meaning = 遊戲選項控制應用程式讀取資料的頻率。它不會安裝驅動程式，也不會更改 USB 間隔。實測 Hz 統計已接受的報告次數，並非輸入延遲。
@@ -2133,13 +2133,13 @@ native-adapter-platform-polling =
     { $platform ->
         [linux] 關閉使用轉接器的應用程式，安裝 usb_oc-dkms 和相符的核心標頭檔。將 057e:0337 的間隔設為 2（500 Hz）或 1（1000 Hz）。更改間隔會重設裝置。
         [win32] 關閉遊戲，以系統管理員身分執行 HIDUSBF NoPatch 的 Setup.exe /all。核對 WUP-028（057E:0337），安裝服務，勾選 Filter On Device，選擇 500 Hz 並按 Restart。
-       *[other] 此平台的更快輪詢未經驗證。保留設定前，請確認系統支援並測量每個配接器。
+       *[other] 此平台的更快輪詢未經驗證。保留設定前，請確認系統支援並測量每個轉接器。
     }
 native-adapter-polling-check = 啟用高速輪詢並檢查各轉接器的實測速率。如不穩定，請嘗試 250 Hz。
 native-adapter-windows-restore = 移除 HIDUSBF 服務前，請取消勾選 Filter On Device 並重新啟動裝置。
 
 native-adapter-topic-controllers = 其他手掣
-native-adapter-controllers-meaning = Xbox、PlayStation 及其他 USB/藍牙手掣使用一般系統驅動程式，並在「控制」中設定。請勿將其驅動程式換成 GameCube 轉接器的 WinUSB 驅動程式。
+native-adapter-controllers-meaning = Xbox、PlayStation 及其他 USB/藍牙手掣使用一般系統驅動程式，並在「{ Controls }」中設定。請勿將其驅動程式換成 GameCube 轉接器的 WinUSB 驅動程式。
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows：先在 joy.cpl 或廠商工具測試手掣。如未顯示，請檢查 USB 數據線及廠商支援的韌體／驅動設定。重新連接後再開啟遊戲。
@@ -2147,7 +2147,7 @@ native-adapter-platform-controllers =
        *[other] 先檢查系統支援及廠商的連接說明，並嘗試有線連接。Antistatic 套件目前以 Windows 和 Linux 為目標平台。
     }
 native-adapter-controllers-check = 部分有線手掣提供廠商輪詢模式，請遵循確切型號的指南。藍牙的限制不同。「較高轉接器輪詢率」只影響原生 GameCube 轉接器。
-native-adapter-verify = 重新連接轉接器，在原生轉接器選單重新掃描。接上控制器並按任意按鈕，確認連接埠後在控制設定中測試輸入。
+native-adapter-verify = 重新連接轉接器，在「{ Native-Adapter }」中重新掃描。接上控制器並按任意按鈕，確認連接埠後在「{ Controls }」中測試輸入。
 
 # Independent graphics quality groups
 video-detail-preset-value = 細節: { TRANSLATE($value) }

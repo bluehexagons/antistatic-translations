@@ -49,12 +49,12 @@ versus-color-preset-help = 色の系統を選びます。選ぶたびに小さ�
 
 # Navigation
 Back = 戻る
-Exit = 終了する
+Exit = 終了
 Save = セーブ
 Cancel = キャンセル
 Close-Symbol = ×
 
-Reset = リセットする
+Reset = リセット
 
 # Main Menu
 Versus = 対戦
@@ -78,14 +78,14 @@ TRAINING = トレーニング
 COURSES = コース
 battle-results = バトル結果
 Settings = 設定
-Controls = 操作方法
+Controls = 操作設定
 Discord = Discord ↗
 Guide = ガイド
 
 # Settings Menu
 SETTINGS = 設定
 Audio = オーディオ
-Video = ビデオクオリティ
+Video = ビデオ
 accessibility-title = アクセシビリティ
 settings-accessibility-help = 動き、ヒット演出、メニュー音、フォーカス表示を調整します。
 accessibility-reduced-motion = 動きを減らす
@@ -103,11 +103,11 @@ first-run-title = Antistaticへようこそ
 first-run-intro = 最初に遊ぶ項目を選んでください。操作とアクセシビリティはメインメニューからいつでも変更できます。
 first-run-versus = ローカル対戦
 first-run-versus-help = このデバイスを共有するプレイヤーの対戦を設定します。
-first-run-controls = 操作設定
+first-run-controls = { Controls }
 first-run-controls-help = 入力の確認、割り当て変更、調整を行います。
-first-run-training = トレーニング
+first-run-training = { Training }
 first-run-training-help = トレーニング機能とターゲットを使って自由に練習します。
-first-run-courses = コース
+first-run-courses = { Courses }
 first-run-courses-help = ガイド付きレッスンで移動、攻撃、防御、復帰を学びます。
 first-run-skip = メインメニューへ（スキップ）
 first-run-skip-help = モードを開かずに、この初回案内を完了します。
@@ -115,15 +115,15 @@ first-run-help = 最初に遊ぶ項目を選んでください。どの項目で
 Windowed = ウィンドウモード
 Fullscreen = フルスクリーン
 
-main = メインメニュー
-versus = 対戦
-training = トレーニング
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = 開始：{ TRANSLATE($value) }
 
 # Audio Menu
 AUDIO = オーディオ
 
-Play-Audio = オーディオを再生する
+Play-Audio = オーディオを再生
 
 Audio-volume = ボリューム：{$value}
 SFX-volume = エフェクト：{$value}
@@ -132,7 +132,7 @@ UI-volume = UI：{$value}
 Voice-volume = 音声：{$value}
 
 # Video Menu
-VIDEO = ビデオ品質
+VIDEO = ビデオ
 Display = ディスプレイ
 Quality = 品質
 Effects = エフェクト
@@ -170,8 +170,8 @@ ui-aa-2x = UIのアンチエイリアス：2× MSAA
 ui-aa-4x = UIのアンチエイリアス：4× MSAA
 ui-aa-8x = UIのアンチエイリアス：8× MSAA
 
-bloom-off = Bloom：オフ
-bloom-on = Bloom：オン
+bloom-off = ブルーム：オフ
+bloom-on = ブルーム：オン
 reflections-low = 反射：低
 video-screen-reflections-off = スクリーン空間反射：オフ
 video-screen-reflections-low = スクリーン空間反射：低
@@ -202,7 +202,7 @@ max-fps-144 = 最大FPS：144
 
 # Controls Menu
 
-controls-title = 操作方法
+controls-title = 操作設定
 controls-tag-untagged = (タグなし)
 controls-tag-title = プレイヤータグ
 controls-tag-prompt = {$port}P ({$layout})。タグは1-24文字の英数字、「-」、「_」が使用できます。空白にするとクリアされます。
@@ -230,8 +230,8 @@ controls-choose-existing-tag = 既存のタグを選択
 controls-create-tag = タグを作成
 controls-edit-controls = ボタンとスティックを編集
 controls-tap-jump-default = タップジャンプ初期値: {$state}
-controls-state-on = ON
-controls-state-off = OFF
+controls-state-on = オン
+controls-state-off = オフ
 controls-netplay-blocked = ネット対戦中はボタン設定を変更できません
 controls-no-local-controllers = 有効なコントローラーがありません。ゲーム操作キーまたはコントローラーのボタンを押して接続してください。
 controls-no-layout = コントローラーにレイアウトがありません
@@ -255,7 +255,7 @@ controls-tag-delete-help = 確認後に {$tag} と全コントローラー種類
 controls-tag-delete-title = タグを削除しますか？
 controls-tag-delete-body = 「{$tag}」と全コントローラー種類の設定・調整を削除し、接続中のコントローラーから割り当てを解除しますか？
 controls-tag-delete-warning = この操作は取り消せません。
-controls-back-help = コントロールに戻ります。
+controls-back-help = 「{ Controls }」に戻ります。
 controls-tag-select-help = コントローラータグを選ぶか作成してください。
 controls-edit-controls-help = このコントローラープロファイルのボタン、トリガー、アナログスティックの割り当てを編集します。
 controls-tap-jump-set-tag-first-help = 先にコントローラータグを作成してから、タップジャンプの既定値を設定します。
@@ -509,28 +509,28 @@ controls-remap-section-sticks-triggers = スティックとトリガー
 controls-remap-unbound = 未割り当て
 controls-remap-free-buttons = 空きボタン: {$buttons}
 controls-remap-free-axes = 空き軸: {$axes}
-controls-remap-conflict-detail = {$input} はすでに {$actions} に割り当てられています。
+controls-remap-conflict-detail = {$input} はすでに {$actions}に割り当てられています。
 controls-remap-row-label = {$label}: {$input}
-controls-remap-capture-key-hint = {$action} に割り当てるキーボードキーを押してください。{ controls-key-escape } でキャンセル。
-controls-remap-capture-button-hint = {$action} に割り当てる {$layout} のボタンを押してください。戻るでキャンセル。
-controls-remap-capture-axis-hint = {$action} に割り当てる {$layout} のスティック/トリガーを動かしてください。戻るでキャンセル。
-controls-remap-capture-add-title = {$action} を追加
-controls-remap-capture-replace-title = {$action} を置き換え
+controls-remap-capture-key-hint = {$action}に割り当てるキーボードキーを押してください。{ controls-key-escape } でキャンセル。
+controls-remap-capture-button-hint = {$action}に割り当てる {$layout} のボタンを押してください。戻るでキャンセル。
+controls-remap-capture-axis-hint = {$action}に割り当てる {$layout} のスティック/トリガーを動かしてください。戻るでキャンセル。
+controls-remap-capture-add-title = {$action}を追加
+controls-remap-capture-replace-title = {$action}を置き換え
 controls-remap-capture-matching-input = この操作に対応する入力を使ってください。
-controls-remap-confirm-reassign = {$action} に再割り当てするには確認してください。
+controls-remap-confirm-reassign = {$action}に再割り当てするには確認してください。
 controls-remap-confirm-cancel-help = 決定で置き換え、戻るでキャンセル。
 controls-remap-command-add = 追加
 controls-remap-command-replace = 置き換え
 controls-remap-command-remove = 削除
-controls-remap-add-help = {$action} に別の物理入力を追加します。
-controls-remap-replace-help = {$action} の {$input} を置き換えます。
-controls-remap-remove-help = {$action} から {$input} を削除します。
-controls-remap-back-to-controls-help = 割り当て一覧の一番下までスクロールせずにコントロールへ戻ります。
+controls-remap-add-help = {$action}に別の物理入力を追加します。
+controls-remap-replace-help = {$action}の {$input} を置き換えます。
+controls-remap-remove-help = {$action}から {$input} を削除します。
+controls-remap-back-to-controls-help = 割り当て一覧の一番下までスクロールせずに「{ Controls }」へ戻ります。
 controls-remap-help = 追加、置き換え、削除を選んでください。{ controls-key-page-up }と{ controls-key-page-down }で一覧をページ単位で移動できます。
 controls-remap-help-extended = 追加、置き換え、削除を選んでください。{ controls-key-page-up }と{ controls-key-page-down }で一覧をページ単位で移動できます。戻るでキャンセル。
 controls-remap-jump-to-section = セクションへ移動
-controls-remap-jump-to-binding = {$section} へ移動
-controls-remap-focus-section-help = {$section} の最初の割り当てへフォーカスを移動します。
+controls-remap-jump-to-binding = {$section}へ移動
+controls-remap-focus-section-help = {$section}の最初の割り当てへフォーカスを移動します。
 controls-remap-reset-help = この操作プロファイルを既定のレイアウトに戻します。2 回の確認が必要です。
 controls-remap-reset-confirm = もう一度押してリセットを確認
 controls-quick-map-action-unbound = 未割り当て
@@ -579,8 +579,8 @@ controllers = コントローラー
 FFA = 個人戦
 Teams = チーム
 
-Disconnect = 切断する
-Copy-Lobby-Code = ロビーコードのコピー
+Disconnect = 切断
+Copy-Lobby-Code = ロビーコードをコピー
 
 # Netplay Menu
 NETPLAY = ネット対戦
@@ -641,7 +641,7 @@ matchmaking-status-error = {$error} もう一度試すにはキャラクター�
 
 # Match by Code
 match-code-title = コードで対戦
-match-code-hint = 自分のコードを共有し、相手のコードを入力してください。2人とも「検索」を押します。大文字と小文字は区別されません。
+match-code-hint = お互いのコードを入力し、2人とも「検索」を押します。大文字と小文字は区別されません。
 match-code-own-label = 自分のコード：{$code}
 match-code-peer-label = フレンドのコード：{$code}
 match-code-peer-unset = フレンドのコード：（未設定）
@@ -778,8 +778,8 @@ pause-tap-jump = タップジャンプ
 
 # Arcade Mode
 arcade-connect = コントローラーを接続して、任意のボタンを押して参加します。
-arcade-return-prompt = 確認を押してメインメニューに戻ります。
-arcade-return-to-arcade-prompt = 確認を押してアーケードメニューに戻ります。
+arcade-return-prompt = 決定を押してメインメニューに戻ります。
+arcade-return-to-arcade-prompt = 決定を押してアーケードメニューに戻ります。
 
 # Replay
 replay-paused = リプレイ一時停止中
@@ -894,7 +894,7 @@ training-hud = HUD
 training-hud-help = ストック、ダメージ、トレーニングデータ、コースの案内など、ゲーム内 UI を表示／非表示にします。トレーニングメニューは引き続き使えます。
 training-player-color-help = このプレイヤーの色の系統を選びます。選ぶたびに小さなランダム変化が加わります。
 training-cpu-level-down-help = 新しいトレーニング CPU の CPU レベルを下げます。
-training-cpu-level-current-help = 新しく生成するトレーニング CPU の現在の CPU レベルです。確認で切り替えます。
+training-cpu-level-current-help = 新しく生成するトレーニング CPU の現在の CPU レベルです。決定で切り替えます。
 training-cpu-level-up-help = 新しいトレーニング CPU の CPU レベルを上げます。
 training-cpu-behavior = 行動: { $behavior }
 training-spawn-cpu-help = 選択したキャラクター、レベル、行動で CPU を生成します。
@@ -978,9 +978,9 @@ versus-start-help = 十分なプレイヤー、CPU、チーム、ステージが
 versus-starter-help = スターターステージをランダムに選んで対戦を開始します。
 versus-legal-help = 合法なスターターまたはカウンターピックステージをランダムに選んで対戦を開始します。
 versus-misc-help = その他のステージ。
-versus-stage-preview-help = ホバーでこのステージをプレビューし、確認で選択して開始します。
-versus-stage-preview-counterpick-help = ホバーでこのカウンターピックステージをプレビューし、確認で選択して開始します。
-versus-stage-preview-misc-help = ホバーでこのその他ステージをプレビューし、確認で選択して開始します。
+versus-stage-preview-help = ホバーでこのステージをプレビューし、決定で選択して開始します。
+versus-stage-preview-counterpick-help = ホバーでこのカウンターピックステージをプレビューし、決定で選択して開始します。
+versus-stage-preview-misc-help = ホバーでこのその他ステージをプレビューし、決定で選択して開始します。
 versus-mode-selector-help = バニラと 19XX の物理ルールを切り替えます。
 versus-tab-stages-help = 対戦で使うステージを探して選びます。
 versus-tab-characters-help = 対戦で使うファイターを選び、CPU を追加します。
@@ -1099,7 +1099,7 @@ gameplay-pause-when-unfocused = 非アクティブ時に一時停止
 gameplay-pause-when-unfocused-help = 別のウィンドウに切り替えると、オフライン対戦やトレーニングを一時停止します。再開は手動です。
 gameplay-hold-to-pause = 長押しで一時停止
 gameplay-hold-to-pause-help = スタートを0.5秒長押しすると対戦を一時停止します。オフにすると一度押すだけで停止します。
-shared-settings-help = 設定に戻ります。
+shared-settings-help = 「{ Settings }」に戻ります。
 native-adapter-copy-udev-install-help = 057e:0337 用の標準 udev ルールのインストールと再読み込みコマンドをコピーします。
 native-adapter-copy-udev-line-help = 057e:0337 用の標準 udev ルール行のみをコピーします。
 native-adapter-help-button-help = Dolphin/Slippi と互換性のあるアダプターのインストール手順（Windows/Linux）を開きます。
@@ -1280,7 +1280,7 @@ arcade-retries-help = 敗北でランを終了するまでのリトライ回数�
 arcade-battles-help = ラン内の総バトル数。
 arcade-start-help = 参加中のプレイヤーでゲームを開始します。
 controls-remap-page-help = メニュー操作、コンソール、フルスクリーン、トレーニングモードのキー割り当てを変更します。
-controls-remap-reset-binding-help = {$action} をデフォルトの割り当てに戻します。
+controls-remap-reset-binding-help = {$action}をデフォルトの割り当てに戻します。
 controls-remap-reset-all-help = すべてのキーボードショートカットを内蔵のデフォルトに戻します。
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = {$dir} 内のリプレイファイルを検索し直します。
@@ -1456,7 +1456,7 @@ results-replay-capture = リプレイ保存
 results-cpu = CPU
 results-title-player = {$index}P：{$name}
 results-title-slot = スロット {$index}: {$name}
-results-row-kos = KOs
+results-row-kos = KO数
 results-row-falls = 落下
 results-row-sds = 自滅
 results-row-damage-given = 与えたダメージ
@@ -1501,23 +1501,23 @@ shortcut-label-restore-state = ステート復元
 shortcut-bind = 割り当て
 shortcut-add = 追加
 shortcut-replace = 置き換え
-shortcut-remove-key = {$key} を削除
+shortcut-remove-key = {$key}を削除
 shortcut-capture-bind-title = キーを割り当て: {$action}
 shortcut-capture-replace-title = キーを置き換え: {$action}
 shortcut-capture-hint = 割り当てるキーを押すか、{ controls-key-escape } でキャンセルします。
-shortcut-conflict-detail = {$key} はすでに {$action} に割り当てられています。再割り当てしますか？
+shortcut-conflict-detail = {$key} はすでに {$action}に割り当てられています。再割り当てしますか？
 shortcut-conflict-hint = { controls-key-enter } で再割り当て、{ controls-key-escape } でキャンセルします。
-shortcut-min-binding = {$action} には少なくとも 1 つの割り当てが必要です。
+shortcut-min-binding = {$action}には少なくとも 1 つの割り当てが必要です。
 shortcut-overlap-menu = メニュー操作と重複: {$keys} はメニュー操作にも使われます。メニューではコントローラー割り当てが優先されます。
 shortcut-overlap-actions = ショートカット重複: {$overlaps}。ゲームプレイ中はコントローラー割り当てが優先されます。
 shortcut-reset-all = すべてのショートカットを初期設定に戻す
 character-select-help = キャラクターを選択します。
 
 matchmaking-service-fallback-stun = 代替 STUN
-matchmaking-status-preparing-binding = 「{ Quick-Play }」 を準備中... オンライン対戦用のローカルポートを開いています。
-matchmaking-status-preparing-primary-stun = 「{ Quick-Play }」 を準備中... {$service} 経由で公開 UDP 経路を確認しています。
-matchmaking-status-preparing-fallback-stun = 「{ Quick-Play }」 を準備中... プライマリ STUN に失敗したため、{$service} 経由で再試行しています。
-matchmaking-status-preparing-queueing = 「{ Quick-Play }」 を準備中... キューに参加しています。
+matchmaking-status-preparing-binding = 「{ Quick-Play }」を準備中... オンライン対戦用のローカルポートを開いています。
+matchmaking-status-preparing-primary-stun = 「{ Quick-Play }」を準備中... {$service} 経由で公開 UDP 経路を確認しています。
+matchmaking-status-preparing-fallback-stun = 「{ Quick-Play }」を準備中... プライマリ STUN に失敗したため、{$service} 経由で再試行しています。
+matchmaking-status-preparing-queueing = 「{ Quick-Play }」を準備中... キューに参加しています。
 matchmaking-status-connecting-tunneling = 対戦相手が見つかりました。P2P ルートを開いています...
 matchmaking-status-connecting-peer = P2P ルートが開きました。接続ハンドシェイクを完了しています...
 matchmaking-status-waiting-peer = ルートが開きました。相手プレイヤーを待っています...
@@ -1530,7 +1530,7 @@ netplay-detail-registering-lobby = ロビーをサーバーに登録していま
 netplay-detail-tunneling = プレイヤーが見つかりました。直接接続を確立しています…
 netplay-detail-waiting-for-peer = ルートが開きました。相手プレイヤーの接続完了を待っています...
 netplay-detail-starting-battle = 接続準備完了。対戦を開始しています...
-netplay-detail-matchmaking-binding = 「{ Quick-Play }」 を準備中。オンライン対戦用のローカルポートを開いています...
+netplay-detail-matchmaking-binding = 「{ Quick-Play }」を準備中。オンライン対戦用のローカルポートを開いています...
 netplay-detail-matchmaking-primary-stun = {$service} 経由で公開 UDP 経路を確認しています...
 netplay-detail-matchmaking-fallback-stun = プライマリ STUN から応答がありません。{$service} を試しています...
 netplay-detail-matchmaking-queueing = マッチメイキングのキューに参加しています...
@@ -1692,7 +1692,7 @@ controller-calibration-switch-save-available = 保存
 controller-calibration-switch-save-unavailable = 保存不可
 controller-calibration-switch-decision-help = 未保存: 左で適用、右で保存、決定で破棄して切り替えます。
 controller-calibration-back = 戻る
-controller-calibration-back-help = コントロールへ戻ります。取得中の場合は先にキャンセルします。
+controller-calibration-back-help = 「{ Controls }」へ戻ります。取得中の場合は先にキャンセルします。
 controller-calibration-back-discard-confirm = 決定: 下書きを破棄して戻る
 controller-calibration-disconnected-draft-discarded = コントローラー切断。調整の下書きを破棄しました。
 
@@ -1705,7 +1705,7 @@ controller-calibration-phob-board-v2-value = PhobGCC v2
 controller-calibration-phob-calibrate-c-stick = Cスティックを校正する: A+X+Y+R
 controller-calibration-phob-calibrate-left = メインスティックの校正: A+X+Y+L
 controller-calibration-phob-calibration-complete = 完了（キーボード/マウスのみ）
-controller-calibration-phob-calibration-confirm = 確認: ファームウェアのキャリブレーションを開始します
+controller-calibration-phob-calibration-confirm = 決定: ファームウェアのキャリブレーションを開始します
 controller-calibration-phob-calibration-help = コントローラー上で完了する必要があるファームウェア ワークフローを開始します。
 controller-calibration-phob-calibration-no-cancel = コントローラー入力では中止も完了もできません。本体側の手順を終え、キーボード/マウスで「完了」を選んでください。進めない場合は抜き差ししてください。
 controller-calibration-phob-calibration-phases = もう一方のスティックの指示に従い、中心・外周・ノッチの全手順を進めます。両方の段階を終えてから「完了」を選んでください。
@@ -1818,7 +1818,7 @@ controller-calibration-hard-source-none = なし
 controller-calibration-hard-source-digital-button = デジタルクリック
 controller-calibration-hard-source-analog-threshold = アナログしきい値
 controller-calibration-help = 上下で移動 · 左右または行の両側で調整 · 決定または行中央で精度変更 · 戻るで前画面へ。
-controller-calibration-tag-required-prerequisite = 調整前に「操作方法」でプレイヤータグを追加すると保存できます。現在の接続への適用は引き続き利用できます。
+controller-calibration-tag-required-prerequisite = 調整前に「{ Controls }」でプレイヤータグを追加すると保存できます。現在の接続への適用は引き続き利用できます。
 controller-calibration-status-draft-or-active-differs = 下書きまたは適用中の設定が保存済みと異なります
 controller-calibration-capture-mode-neutral = ニュートラル
 controller-calibration-capture-mode-range = 全範囲
@@ -1863,10 +1863,10 @@ privacy-summary-open = 概要を読む
 privacy-policy-open-english = 英語の全文を読む
 privacy-summary-online = アカウント、広告、第三者の分析サービスはありません。オンライン対戦では、接続先アドレス、プレイヤータグ、操作入力が相手に共有される場合があります。
 privacy-summary-network = ネットワークは初期設定で有効です。無効にするとオンライン対戦が終了し、レポートも送信されません。接続サービス、STUN、LAN アドレスの共有はネットワーク設定で変更できます。
-privacy-summary-crashes = 初期設定ではクラッシュ報告の送信前に確認します。「常に送信」では起動時に要約を送信でき、「送信しない」では未送信の報告を破棄します。未加工のログは端末に残ります。
+privacy-summary-crashes = 初期設定ではクラッシュレポートの送信前に確認します。「常に送信」では起動時に要約を送信でき、「送信しない」では未送信の報告を破棄します。未加工のログは端末に残ります。
 privacy-summary-metrics = プレイとパフォーマンスの統計は初期設定で無効です。自動レポートに IP アドレス、プレイヤータグ、操作入力、リプレイは含まれません。
 privacy-summary-feedback = フィードバックは送信操作をしたときだけ送られます。直近のマッチング報告 ID が含まれる場合があります。個人情報は入力しないでください。
-privacy-summary-retention = Antistatic のレポートサービスでは、統計を30日間、クラッシュ報告とオンライン対戦の報告を90日間、フィードバックを365日間保存します。
+privacy-summary-retention = Antistatic のレポートサービスでは、統計を30日間、クラッシュレポートとオンライン対戦の報告を90日間、フィードバックを365日間保存します。
 privacy-summary-contact = プライバシーに関するお問い合わせ：{ $email }
 privacy-crash-send-pending = 保留中のレポートを送信
 privacy-crash-send-pending-help = 同意待ちのクラッシュレポートを送ります。
@@ -1931,7 +1931,7 @@ replay-jump-in-connect = 対戦に参加するには、ローカルコントロ�
 replay-jump-in-unavailable = 操作できるリプレイのプレイヤーがいません。
 replay-jump-in-controller = {$controller} が対戦に参加しました。
 replay-jump-in-controllers = {$count} 台のコントローラーが対戦に参加しました。
-results-returning-versus = 対戦モードに戻ります…
+results-returning-versus = 「{ Versus }」に戻ります…
 replay-save-prompt = リプレイを保存：{$binding} を押す
 replay-save-saving = リプレイを保存中…
 replay-save-saved = リプレイを保存しました：{$detail}
@@ -1987,7 +1987,7 @@ replay-settings-record = リプレイを記録
 replay-settings-auto-save = リプレイを自動保存
 replay-settings-compression = 保存ファイルを圧縮
 replay-settings-storage = リプレイはAntistaticのアプリデータ内のリプレイフォルダーに、年と月ごとに保存されます。
-help-about-title = ヘルプと情報
+help-about-title = ヘルプ・情報
 help-about-heading = 情報
 native-adapter-waiting-samples = サンプルを待機中
 native-adapter-status-empty = 状態: ネイティブアダプター未接続
@@ -1995,7 +1995,7 @@ native-adapter-status-connected = 状態: {$total}台中{$count}台のネイテ�
 native-adapter-port-controller = P{$port} コントローラー
 native-adapter-port-empty = P{$port} 未接続
 native-adapter-device-summary = アダプター {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = PCモードを検出: {$names}。操作設定を使うか、ネイティブアダプター用にWii U/NSモードに切り替えてください。
+native-adapter-pc-mode-notice = PCモードを検出: {$names}。「{ Controls }」を使うか、「{ Native-Adapter }」用にWii U/NSモードに切り替えてください。
 native-adapter-copy-linux-setup = Linux設定をコピー
 native-adapter-copy-udev-rule = udevルールをコピー
 point-lights-limited = 点光源: 制限あり
@@ -2081,21 +2081,21 @@ native-adapter-rescan = アダプターを再スキャン
 native-adapter-rescan-help = ケーブル、モード、ドライバーを変更した後にアダプターを検索します。接続中の割り当ては維持されます。
 native-adapter-retry = ポーリングを再開
 native-adapter-retry-help = 再スキャンやコントローラーの割り当て変更をせずに、要求したレートを再試行します。
-native-adapter-controls = 操作とキャリブレーション
+native-adapter-controls = 操作設定とキャリブレーション
 native-adapter-controls-help = 入力をテストしたり、割り当てを変更したり、接続済みコントローラーを調整したりできます。接続するには、まずコントローラーのボタンを押してください。
 native-adapter-copy-diagnostics = 診断情報をコピー
 native-adapter-next-step =
     { $state ->
-        [disabled] このセッションではネイティブ USB が無効です。PC モードのコントローラーは「操作」から引き続き使用できます。
+        [disabled] このセッションではネイティブ USB が無効です。PC モードのコントローラーは「{ Controls }」から引き続き使用できます。
         [unavailable] ネイティブ USB を開始できませんでした。アダプターのヘルプでプラットフォームの設定を確認してから、再試行してください。
         [stopped] ポーリングが停止しました。「ポーリングを再開」を選ぶか、設定を修正してから再スキャンしてください。
         [access] アクセスが拒否されました。アダプターのヘルプを開き、再接続してから再スキャンしてください。
         [busy] Dolphin/Slippi など、アダプターを使用中のプログラムを終了してから再スキャンしてください。
         [error] 対応が必要なアダプターがあります。以下の詳細を確認し、再試行するか、サポート用に診断情報をコピーしてください。
-        [pc] PC モードは「操作」で動作します。4 ポートへの直接入力には Wii U/NS モードを選択して再スキャンしてください。
+        [pc] PC モードは「{ Controls }」で動作します。4 ポートへの直接入力には Wii U/NS モードを選択して再スキャンしてください。
         [empty] データ用 USB ケーブルを接続し、Wii U/NS モードを選択してからアダプターを再スキャンしてください。
         [ports] アダプターの準備ができました。コントローラーをポートに接続し、ボタンを押して参加してください。
-       *[ready] コントローラーのボタンを押して参加してください。入力を確認するには「操作とキャリブレーション」を開いてください。
+       *[ready] コントローラーのボタンを押して参加してください。入力を確認するには「{ native-adapter-controls }」を開いてください。
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2139,7 +2139,7 @@ native-adapter-polling-check = 高速ポーリングを有効にし、各実測�
 native-adapter-windows-restore = HIDUSBF のサービスを削除する前に Filter On Device を外し、機器を再起動します。
 
 native-adapter-topic-controllers = その他のコントローラー
-native-adapter-controllers-meaning = Xbox、PlayStation、その他の USB/Bluetooth パッドは通常のシステムドライバーで「操作設定」を使用します。GameCube アダプター用の WinUSB ドライバーに置き換えないでください。
+native-adapter-controllers-meaning = Xbox、PlayStation、その他の USB/Bluetooth パッドは通常のシステムドライバーで「{ Controls }」を使用します。GameCube アダプター用の WinUSB ドライバーに置き換えないでください。
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows：まず joy.cpl またはメーカーのツールで動作を確認します。認識されない場合は USB データケーブルと対応ファームウェア／ドライバーを確認し、接続し直してゲームを再起動してください。
@@ -2147,7 +2147,7 @@ native-adapter-platform-controllers =
        *[other] まずシステムの対応状況とメーカーの接続手順を確認し、有線接続を試してください。Antistatic の配布パッケージは現在 Windows と Linux 向けです。
     }
 native-adapter-controllers-check = 有線パッドにはメーカー独自のポーリング設定がある場合があります。正確な機種の説明に従ってください。Bluetooth の制限は異なります。高速ポーリング設定はネイティブ GameCube アダプター専用です。
-native-adapter-verify = 接続タップをつなぎ直し、ネイティブアダプターで再検索します。コントローラーを挿してボタンを押し、ポートを確認してから操作設定で入力をテストします。
+native-adapter-verify = アダプターをつなぎ直し、「{ Native-Adapter }」で再検索します。コントローラーを挿してボタンを押し、ポートを確認してから「{ Controls }」で入力をテストします。
 
 # Independent graphics quality groups
 video-detail-preset-value = 詳細: { TRANSLATE($value) }

@@ -103,11 +103,11 @@ first-run-title = Welcome to Antistatic
 first-run-intro = Choose a starting point. Controls and accessibility remain available from the Main Menu.
 first-run-versus = Local Versus
 first-run-versus-help = Set up a match for players sharing this device.
-first-run-controls = Controls
+first-run-controls = { Controls }
 first-run-controls-help = Review, remap, and calibrate your inputs.
-first-run-training = Training
+first-run-training = { Training }
 first-run-training-help = Practice freely with training tools and targets.
-first-run-courses = Courses
+first-run-courses = { Courses }
 first-run-courses-help = Learn movement, attacks, defense, and recovery through guided lessons.
 first-run-skip = Go to Main Menu (Skip)
 first-run-skip-help = Finish this one-time orientation without opening a mode.
@@ -115,9 +115,9 @@ first-run-help = Choose where to begin. Any choice completes this one-time orien
 Windowed = Windowed
 Fullscreen = Fullscreen
 
-main = Main Menu
-versus = Versus
-training = Training
+main = { Main-Menu }
+versus = { Versus }
+training = { Training }
 start-mode = Start: { TRANSLATE($value) }
 
 # Audio Menu
@@ -275,7 +275,7 @@ controls-tag-delete-help = Delete {$tag} and its saved controls and calibration 
 controls-tag-delete-title = Delete Tag?
 controls-tag-delete-body = Delete "{$tag}", its controls and calibration for every controller type, and unassign it from connected controllers?
 controls-tag-delete-warning = This cannot be undone.
-controls-back-help = Return to Controls.
+controls-back-help = Return to { Controls }.
 controls-tag-select-help = Choose or create a controller tag.
 controls-edit-controls-help = Edit button, trigger, and analog-stick bindings for this controller profile.
 controls-tap-jump-set-tag-first-help = Create a controller tag first, then set the default tap-jump preference.
@@ -545,7 +545,7 @@ controls-remap-command-remove = Remove
 controls-remap-add-help = Add another physical input for {$action}.
 controls-remap-replace-help = Replace {$input} for {$action}.
 controls-remap-remove-help = Remove {$input} from {$action}.
-controls-remap-back-to-controls-help = Return to Controls without scrolling to the bottom of the remap list.
+controls-remap-back-to-controls-help = Return to { Controls } without scrolling to the bottom of the remap list.
 controls-remap-help = Choose Add, Replace, or Remove. Use { controls-key-page-up } and { controls-key-page-down } to move through the list.
 controls-remap-help-extended = Choose Add, Replace, or Remove. Use { controls-key-page-up } and { controls-key-page-down } to move through the list. Back cancels.
 controls-remap-jump-to-section = Jump to section
@@ -1100,7 +1100,7 @@ gameplay-pause-when-unfocused = Pause When Unfocused
 gameplay-pause-when-unfocused-help = Pause offline matches and Training when you switch away. Resume manually.
 gameplay-hold-to-pause = Hold to Pause
 gameplay-hold-to-pause-help = Hold Start for half a second to pause a battle. When off, a single press pauses.
-shared-settings-help = Return to Settings.
+shared-settings-help = Return to { Settings }.
 
 native-adapter-copy-udev-install-help = Copy the standard udev rule install and reload commands for 057e:0337.
 native-adapter-copy-udev-line-help = Copy only the standard 057e:0337 udev rule line.
@@ -1717,7 +1717,7 @@ controller-calibration-switch-save-available = save
 controller-calibration-switch-save-unavailable = save unavailable
 controller-calibration-switch-decision-help = Unsaved draft: Left applies, Right saves, Confirm discards and switches.
 controller-calibration-back = Back
-controller-calibration-back-help = Return to Controls. An active capture is canceled first.
+controller-calibration-back-help = Return to { Controls }. An active capture is canceled first.
 controller-calibration-back-discard-confirm = Confirm: Discard Draft and Go Back
 controller-calibration-disconnected-draft-discarded = Controller disconnected; calibration draft discarded.
 
@@ -1843,7 +1843,7 @@ controller-calibration-hard-source-none = none
 controller-calibration-hard-source-digital-button = digital click
 controller-calibration-hard-source-analog-threshold = analog threshold
 controller-calibration-help = Up/Down move · Left/Right or row sides adjust · Confirm or row center changes precision · Back returns.
-controller-calibration-tag-required-prerequisite = Add a Player Tag in Controls before calibration to enable Save. Apply remains available for this connection.
+controller-calibration-tag-required-prerequisite = Add a Player Tag in { Controls } before calibration to enable Save. Apply remains available for this connection.
 controller-calibration-status-draft-or-active-differs = Draft or active differs from saved
 controller-calibration-capture-mode-neutral = Neutral
 controller-calibration-capture-mode-range = Full Range
@@ -1956,7 +1956,7 @@ replay-jump-in-connect = Connect a local controller before jumping in.
 replay-jump-in-unavailable = No replay players are available to jump into.
 replay-jump-in-controller = {$controller} joined the battle.
 replay-jump-in-controllers = {$count} controllers joined the battle.
-results-returning-versus = Returning to Versus...
+results-returning-versus = Returning to { Versus }...
 replay-save-prompt = Save replay: press {$binding}
 replay-save-saving = Saving replay...
 replay-save-saved = Replay saved: {$detail}
@@ -2020,7 +2020,7 @@ native-adapter-status-connected = Status: {$count} of {$total} native adapters c
 native-adapter-port-controller = P{$port} controller
 native-adapter-port-empty = P{$port} empty
 native-adapter-device-summary = Adapter {$number}: {$rate} - {$ports}
-native-adapter-pc-mode-notice = PC mode detected: {$names}. Use Controls, or switch to Wii U/NS mode for Native Adapter.
+native-adapter-pc-mode-notice = PC mode detected: {$names}. Use { Controls }, or switch to Wii U/NS mode for { Native-Adapter }.
 native-adapter-copy-linux-setup = Copy Linux Setup
 native-adapter-copy-udev-rule = Copy udev Rule
 point-lights-limited = Point Lights: Limited
@@ -2111,16 +2111,16 @@ native-adapter-controls-help = Test input, change mappings, or calibrate a joine
 native-adapter-copy-diagnostics = Copy diagnostics
 native-adapter-next-step =
     { $state ->
-        [disabled] Native USB is disabled in this session. PC-mode controllers can still use Controls.
+        [disabled] Native USB is disabled in this session. PC-mode controllers can still use { Controls }.
         [unavailable] Native USB could not start. Open Adapter Help for platform setup, then retry.
         [stopped] Polling stopped. Choose Restart polling, or Rescan after fixing setup.
         [access] Access was denied. Open Adapter Help, then reconnect and rescan.
         [busy] Close Dolphin/Slippi and other adapter users, then rescan.
         [error] An adapter needs attention. Check the details below, retry, or copy diagnostics for support.
-        [pc] PC mode works in Controls. For direct four-port input, select Wii U/NS mode and rescan.
+        [pc] PC mode works in { Controls }. For direct four-port input, select Wii U/NS mode and rescan.
         [empty] Connect the data USB lead, select Wii U/NS mode, then Rescan adapters.
         [ports] Adapter ready. Connect a controller to a port, then press a button to join.
-       *[ready] Press a controller button to join. Open Controls & calibration to check input.
+       *[ready] Press a controller button to join. Open { native-adapter-controls } to check input.
     }
 native-adapter-polling-requested =
     { $mode ->
@@ -2164,7 +2164,7 @@ native-adapter-polling-check = Enable higher polling and check each measured rat
 native-adapter-windows-restore = To undo HIDUSBF, clear Filter On Device and restart the device before removing the service.
 
 native-adapter-topic-controllers = Other controllers
-native-adapter-controllers-meaning = Xbox, PlayStation and other USB/Bluetooth pads use Controls with their normal system driver. Do not replace their driver with the GameCube adapter’s WinUSB driver.
+native-adapter-controllers-meaning = Xbox, PlayStation and other USB/Bluetooth pads use { Controls } with their normal system driver. Do not replace their driver with the GameCube adapter’s WinUSB driver.
 native-adapter-platform-controllers =
     { $platform ->
         [win32] Windows: first test the pad in joy.cpl or its vendor utility. If missing, try a data USB cable and the vendor’s supported firmware/driver setup. Reconnect, then reopen the game.
@@ -2172,7 +2172,7 @@ native-adapter-platform-controllers =
        *[other] Check the system’s controller support and the vendor’s connection instructions first. Try a wired connection. Antistatic packages currently target Windows and Linux.
     }
 native-adapter-controllers-check = Some wired pads have vendor polling modes; follow the exact model’s guide. Bluetooth has different limits. Higher adapter polling affects native GameCube adapters only.
-native-adapter-verify = Reconnect the adapter and rescan in Native Adapter. Plug in a controller and press a button. Check its port, then test input in Controls.
+native-adapter-verify = Reconnect the adapter and rescan in { Native-Adapter }. Plug in a controller and press a button. Check its port, then test input in { Controls }.
 
 # Independent graphics quality groups
 video-detail-preset-value = Detail: { TRANSLATE($value) }
