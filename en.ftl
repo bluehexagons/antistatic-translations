@@ -1293,7 +1293,6 @@ controls-remap-reset-all-help = Restore every keyboard shortcut to its built-in 
 
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = Rescan saved replay files from {$dir}.
-replay-entry-help = {$players} on {$stage}; {$duration} ({$truncated}); {$result}; {$version}; {$compression}.
 replay-unreadable-help = Could not read replay: {$error}
 replay-actions-watch-help = Watch from the start. Pause playback and press Confirm to take control.
 replay-actions-back-help = Return to the replay list.
@@ -1557,8 +1556,7 @@ netplay-detail-matchmaking-fallback-stun = Primary STUN did not answer. Trying {
 netplay-detail-matchmaking-queueing = Joining the matchmaking queue...
 netplay-detail-matchmaking-wait = In queue for {$wait}s. Players waiting: {$players}.
 replay-stage-fallback = Stage {$number}
-replay-error-format = This file uses replay format { $recorded }. This build supports format { $supported }. Try opening it with the Antistatic build that recorded it.
-replay-error-item-rules = Items and enemies have changed since Antistatic { $version } recorded this match. Try opening it with that build.
+replay-other-build = Recorded in Antistatic { $version }. Watch it in that version.
 replay-error-unreadable = Check that the file is complete and readable, or copy it again.
 replay-error-library = Check that Antistatic can read the replay folder, then refresh the list.
 replay-error-export = Export failed. Check available disk space and write permissions, then try again.
