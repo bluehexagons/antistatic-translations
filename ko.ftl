@@ -2248,6 +2248,8 @@ training-data-di-angle = DI 각도: { NUMBER($value, minimumFractionDigits: 1, m
 training-data-di-strength = DI 입력 강도: { $value }
 training-data-sdi = SDI 이동량: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = ASDI 이동량: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = KO되는 누적 피해: { $value }
+training-data-ko-di = 최선의 DI 시: { $value }
 
 # Menu navigation and presentation
 range-hint = 확인으로 조절

@@ -2274,6 +2274,8 @@ training-data-di-angle = DI angle: { NUMBER($value, minimumFractionDigits: 1, ma
 training-data-di-strength = DI strength: { $value }
 training-data-sdi = SDI offset: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = ASDI offset: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = KO from damage: { $value }
+training-data-ko-di = With best DI: { $value }
 
 # Menu navigation and presentation
 range-hint = Confirm adjusts

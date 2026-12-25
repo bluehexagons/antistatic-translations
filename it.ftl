@@ -2253,6 +2253,8 @@ training-data-di-angle = Angolo DI: { NUMBER($value, minimumFractionDigits: 1, m
 training-data-di-strength = Intensità DI: { $value }
 training-data-sdi = Spostamento SDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = Spostamento ASDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = KO a partire da: { $value }
+training-data-ko-di = Con la DI migliore: { $value }
 
 # Menu navigation and presentation
 range-hint = Conferma per regolare

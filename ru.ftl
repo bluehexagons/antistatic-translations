@@ -2267,6 +2267,8 @@ training-data-di-angle = Угол DI: { NUMBER($value, minimumFractionDigits: 1,
 training-data-di-strength = Сила ввода DI: { $value }
 training-data-sdi = Смещение SDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = Смещение ASDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = Нокаут при уроне от: { $value }
+training-data-ko-di = При лучшем DI: { $value }
 
 # Menu navigation and presentation
 range-hint = Подтверждение — настройка

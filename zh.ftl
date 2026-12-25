@@ -2248,6 +2248,8 @@ training-data-di-angle = DI 角度：{ NUMBER($value, minimumFractionDigits: 1, 
 training-data-di-strength = DI 输入幅度：{ $value }
 training-data-sdi = SDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）
 training-data-asdi = ASDI 位移：（{ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) }）
+training-data-ko = KO 所需累积伤害：{ $value }
+training-data-ko-di = 最佳 DI 时：{ $value }
 
 # Menu navigation and presentation
 range-hint = 确认键调整

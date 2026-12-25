@@ -2254,6 +2254,8 @@ training-data-di-angle = DI-Winkel: { NUMBER($value, minimumFractionDigits: 1, m
 training-data-di-strength = DI-Stärke: { $value }
 training-data-sdi = SDI-Versatz: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = ASDI-Versatz: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = KO ab Schaden: { $value }
+training-data-ko-di = Mit bester DI: { $value }
 
 # Menu navigation and presentation
 range-hint = Bestätigen zum Anpassen

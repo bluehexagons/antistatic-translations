@@ -2248,6 +2248,8 @@ training-data-di-angle = ベクトル変更後の角度：{ NUMBER($value, minim
 training-data-di-strength = ベクトル変更の入力強度：{ $value }
 training-data-sdi = ヒットストップずらし： ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = オートずらし： ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
+training-data-ko = KOに必要な蓄積ダメージ：{ $value }
+training-data-ko-di = 最善のベクトル変更時：{ $value }
 
 # Menu navigation and presentation
 range-hint = 決定で調整
