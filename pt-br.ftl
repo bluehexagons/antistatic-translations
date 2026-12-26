@@ -275,7 +275,7 @@ controls-tag-delete-help = Após a confirmação, exclui {$tag}, seus comandos e
 controls-tag-delete-title = Excluir apelido?
 controls-tag-delete-body = Excluir “{$tag}”, seus comandos e sua calibração para todos os tipos de controle e desvinculá-lo dos controles conectados?
 controls-tag-delete-warning = Esta ação não pode ser desfeita.
-controls-back-help = Volte a { Controls }.
+controls-back-help = Volte ao menu { Controls }.
 controls-tag-select-help = Escolha ou crie um apelido para o controle.
 controls-edit-controls-help = Edite os comandos dos botões, gatilhos e analógicos deste perfil.
 controls-tap-jump-set-tag-first-help = Crie um apelido para o controle antes de configurar o pulo com cima.
@@ -348,7 +348,7 @@ course-instruction-defense-grab = Agarre o alvo de treino.
 course-instruction-defense-throw = Depois de agarrar o alvo, escolha uma direção para arremessá-lo.
 course-instruction-advanced-stick = Dê um toque rápido no analógico direito para atacar, ou toque no analógico de movimento ao pressionar Ataque.
 course-instruction-advanced-air-dodge = Pule e pressione Escudo até o fim para fazer uma esquiva aérea.
-course-instruction-advanced-v-cancel = Fique perto do alvo e espere o “!”. Toque em Pulo, ataque no ar na direção oposta ao alvo e pressione Escudo até o fim durante o ataque para reduzir a repulsão.
+course-instruction-advanced-v-cancel = Espere o “!” perto do alvo. Pule, ataque no ar para longe dele e pressione Escudo até o fim durante o golpe para reduzir a repulsão.
 course-instruction-advanced-grab-drain = Continue segurando o alvo sem arremessá-lo. Sua energia vai diminuindo, mais rápido após golpes durante o agarrão.
 course-instruction-advanced-pummel = Enquanto segura o alvo, toque em Ataque ou Agarrão para golpeá-lo.
 course-instruction-advanced-grab = Agarre o alvo de novo para praticar como manter o agarrão sob pressão.
@@ -456,7 +456,7 @@ course-defense-feedback-success = No momento certo! O golpe foi bloqueado.
 course-feedback-v-cancel-missed = Pressione Escudo até o fim durante o ataque aéreo, antes que o alvo acerte você.
 course-feedback-wave-dash-missed = Esquive na diagonal em direção ao chão para manter o impulso.
 course-feedback-lag-cancel-missed = Depois de atacar no ar, pressione Escudo pouco antes de pousar.
-course-feedback-meteor-cancel-missed = Pressione Pulo após o lançamento meteoro, antes de acabar o atordoamento.
+course-feedback-meteor-cancel-missed = Depois de ser lançado para baixo, pressione Pulo antes de acabar o atordoamento.
 course-feedback-tech-missed = Pressione Escudo até o fim mais perto da hora do impacto.
 course-feedback-tech-direction = Segure para um lado durante o amortecimento para escolher a direção.
 course-demonstration-label = Demonstração
@@ -556,10 +556,10 @@ controls-remap-reset-confirm = Pressione de novo para confirmar a redefinição
 controls-quick-map-action-unbound = Sem comando
 controls-quick-map-action-hard-shield-1-short = Escudo 1
 controls-quick-map-action-hard-shield-2-short = Escudo 2
-controls-quick-map-action-dpad-up-short = Dir. cima
-controls-quick-map-action-dpad-down-short = Dir. baixo
-controls-quick-map-action-dpad-left-short = Dir. esq.
-controls-quick-map-action-dpad-right-short = Dir. dir.
+controls-quick-map-action-dpad-up-short = Dir. ↑
+controls-quick-map-action-dpad-down-short = Dir. ↓
+controls-quick-map-action-dpad-left-short = Dir. ←
+controls-quick-map-action-dpad-right-short = Dir. →
 controls-quick-map-title = Ajuste rápido: {$layout}
 controls-quick-map-mode-editing = Confirme ou clique em uma ação para atribuir · Volte ou clique no título para sair
 controls-quick-map-mode-ready = Confirme para abrir o ajuste rápido
@@ -740,7 +740,7 @@ netplay-advanced-direct-help = Alternativa manual. Digite endereço:porta para j
 netplay-advanced-stun-help = Alternativa pela internet. Compartilhe se não conseguir entrar na sala normalmente e precisar da ajuda do roteador para estabelecer uma conexão direta.
 netplay-advanced-lan-help = Alternativa para rede local. Compartilhe seu endereço local acessível se os jogadores estiverem na mesma rede.
 netplay-advanced-localhost-help = Alternativa de teste. Use apenas com as duas instâncias do jogo rodando no mesmo computador.
-netplay-advanced-back-help = Volte ao Sofá virtual.
+netplay-advanced-back-help = Volte ao { Virtual-Couch }.
 netplay-buffer-auto = Automático
 netplay-buffer-frames = { $frames } quadros
 
@@ -913,8 +913,8 @@ item-rom-small = ROM (pequena)
 item-blaster = Blaster
 item-ram-stick = Pente de RAM
 item-bios-chip = Chip da BIOS
-item-capacitance-trap = Armadilha de capacitância
-item-materializer = Materializador descartável
+item-capacitance-trap = Armadilha capacitiva
+item-materializer = Materializador (1×)
 item-rom-large = ROM (grande)
 npc-crawler = Rastejante
 npc-pinger = Emissor de ping
@@ -1105,7 +1105,7 @@ gameplay-pause-when-unfocused = Pausar ao perder o foco
 gameplay-pause-when-unfocused-help = Pause partidas offline e o treino quando trocar de janela. Retome a partida manualmente.
 gameplay-hold-to-pause = Segurar para pausar
 gameplay-hold-to-pause-help = Segure Start por meio segundo para pausar a luta. Se desativar esta opção, basta apertar uma vez.
-shared-settings-help = Volte a { Settings }.
+shared-settings-help = Volte ao menu { Settings }.
 
 native-adapter-copy-udev-install-help = Copie os comandos padrão para instalar e recarregar a regra do udev para 057e:0337.
 native-adapter-copy-udev-line-help = Copie só a linha da regra padrão do udev para 057e:0337.
@@ -1415,7 +1415,7 @@ challenge-crawlers-title = Depuração
 challenge-crawlers-goal = Derrote todos os Rastejantes. Eles chegam em ondas.
 challenge-crawlers-hud = Derrote os Rastejantes
 challenge-traps-title = Pavio curto
-challenge-traps-goal = Há poucos pontos de vida e armadilhas de capacitância caem o tempo todo. Derrote todos os rivais.
+challenge-traps-goal = Há poucos pontos de vida e armadilhas capacitivas caem o tempo todo. Derrote todos os rivais.
 challenge-traps-hud = Derrote os rivais
 challenge-daemon-title = Encerrar processo
 challenge-daemon-goal = Derrote todos os Daemons. Os ajudantes deles não contam.
@@ -1478,7 +1478,7 @@ results-row-falls = Quedas
 results-row-sds = Autonocautes
 results-row-damage-given = Dano causado
 results-row-damage-taken = Dano sofrido
-results-row-blocked = Bloqueios
+results-row-blocked = Dano bloqueado
 results-row-parries = Parries
 results-row-power-shields = Bloqueios perfeitos
 results-row-lag-cancels = Cancelamentos ao pousar
@@ -1486,7 +1486,7 @@ results-row-kb-given = Repulsão causada
 results-row-kb-taken = Repulsão sofrida
 results-row-kb-absorbed = Repulsão absorvida
 results-row-ledge-grabs = Agarrões na borda
-results-row-ledge-time = Tempo na borda
+results-row-ledge-time = Quadros na borda
 results-row-crouch-cancels = Cancelamentos agachados
 results-row-velocity-cancels = Cancelamentos de velocidade
 
@@ -1716,7 +1716,7 @@ controller-calibration-switch-save-available = salvar
 controller-calibration-switch-save-unavailable = não é possível salvar
 controller-calibration-switch-decision-help = Rascunho não salvo. Esquerda aplica, direita salva e Confirmar descarta e troca de controle.
 controller-calibration-back = Voltar
-controller-calibration-back-help = Volte a { Controls }. Uma captura em andamento será cancelada antes.
+controller-calibration-back-help = Volte ao menu { Controls }. Uma captura em andamento será cancelada antes.
 controller-calibration-back-discard-confirm = Confirmar: descartar rascunho e voltar
 controller-calibration-disconnected-draft-discarded = Controle desconectado. Rascunho de calibração descartado.
 
@@ -2100,7 +2100,7 @@ controller-trigger-release-session = A calibração salva e o curso dos gatilhos
 controller-trigger-release-done = Concluir
 
 # Conexão, recuperação e configuração do adaptador
-native-adapter-rescan = Buscar adaptadores de novo
+native-adapter-rescan = Buscar adaptadores
 native-adapter-rescan-help = Encontre adaptadores após trocar de cabo, modo ou driver. As conexões que já funcionam mantêm suas atribuições.
 native-adapter-retry = Reiniciar leitura
 native-adapter-retry-help = Tente a frequência solicitada novamente sem refazer a busca nem alterar as atribuições dos controles.
@@ -2116,7 +2116,7 @@ native-adapter-next-step =
         [busy] Feche o Dolphin, o Slippi e outros aplicativos que usam o adaptador e refaça a busca.
         [error] Um adaptador precisa de atenção. Confira os detalhes abaixo, tente de novo ou copie o diagnóstico para o suporte.
         [pc] O modo PC funciona em { Controls }. Para ler as quatro portas diretamente, selecione o modo Wii U/NS e refaça a busca.
-        [empty] Conecte o cabo USB de dados, selecione o modo Wii U/NS e escolha Buscar adaptadores de novo.
+        [empty] Conecte o cabo USB de dados, selecione o modo Wii U/NS e escolha { native-adapter-rescan }.
         [ports] Adaptador pronto. Conecte um controle a uma porta e pressione um botão para ativá-lo.
        *[ready] Pressione um botão do controle para ativá-lo. Abra { native-adapter-controls } para conferir os comandos.
     }
@@ -2263,18 +2263,18 @@ training-data-damage = Dano do golpe: { NUMBER($value, minimumFractionDigits: 1,
 training-data-total-damage = Dano do combo: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
 training-data-knockback = Repulsão: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }
 training-data-angle = Ângulo de lançamento: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
-training-data-hitstun = Atordoamento: { $value } q
-training-data-early = Antes do fim do atordoamento: { $value } q
-training-data-late = Após o fim do atordoamento: { $value ->
+training-data-hitstun = Atordoamento (quadros): { $value }
+training-data-early = Antes do fim (quadros): { $value }
+training-data-late = Após o fim (quadros): { $value ->
     [-1] —
-   *[other] { $value } q
+   *[other] { $value }
     }
 training-data-stale = Desgaste do golpe: { $value }
 training-data-di-angle = Ângulo da DI: { NUMBER($value, minimumFractionDigits: 1, maximumFractionDigits: 1) }°
 training-data-di-strength = Intensidade da DI: { $value }
 training-data-sdi = Deslocamento por SDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
 training-data-asdi = Deslocamento por ASDI: ({ NUMBER($x, maximumFractionDigits: 0) }; { NUMBER($y, maximumFractionDigits: 0) })
-training-data-ko = Nocaute a partir de: { $value }
+training-data-ko = Dano para nocautear: { $value }
 training-data-ko-di = Com a melhor DI: { $value }
 
 # Navegação e apresentação dos menus
