@@ -796,6 +796,7 @@ ja-japanese = 日本語
 zh-chinese-cn = 简体中文
 zh-chinese-hk = 繁體中文
 ko-korean = 한국어
+pt-brazilian-portuguese = Português (Brasil)
 
 english = 英語
 spanish = スペイン語

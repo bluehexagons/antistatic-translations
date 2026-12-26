@@ -11,6 +11,7 @@ export const translationFiles = [
   'it.ftl',
   'ja.ftl',
   'ko.ftl',
+  'pt-br.ftl',
   'ru.ftl',
   'zh.ftl',
   'zh-hk.ftl',
