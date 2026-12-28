@@ -1,5 +1,4 @@
 # Nouns
-ANTISTATIC = ANTISTATIC
 Antistatic = Antistatic
 
 Silicon = Кремний
@@ -8,7 +7,6 @@ Xenon = Ксенон
 Helium = Гелий
 Carbon = Углерод
 Rhodium = Родий
-
 
 Ruins = Руины
 Transistor = Транзистор
@@ -27,7 +25,6 @@ Debug = Отладка
 Collision-Lab = Лаборатория столкновений
 Flatzone = Плоская зона
 Hazard-Lab = Лаборатория опасностей
-Mayhem-Reactor = Реактор хаоса
 Reactor = Реактор
 Particle-Lab = Лаборатория частиц
 Visual-Test = Графический тест
@@ -52,7 +49,6 @@ Back = Назад
 Exit = Выход
 Save = Сохранить
 Cancel = Отмена
-Close-Symbol = ×
 
 Reset = Сброс
 
@@ -74,8 +70,6 @@ training-soundtrack-auto = Автовыбор
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = ТРЕНИРОВКА
-COURSES = КУРСЫ
 battle-results = Результаты боя
 Settings = Настройки
 Controls = Управление
@@ -182,7 +176,6 @@ perf-overlay-fps = Производительность: FPS
 perf-overlay-frame-time = Производительность: FPS + ms
 perf-overlay-detailed = Производительность: Подробно
 
-
 point-lights-off = Точечные источники света: Выкл
 point-lights-on = Точечные источники света: Вкл
 
@@ -192,7 +185,6 @@ particles-full = Частицы: Высоко
 particles-cinematic = Частицы: Кино
 particles-max = Частицы: Максимум
 particles-off = Частицы: Выкл
-
 
 max-fps-off = Макс. FPS: Выкл
 max-fps-30 = Макс. FPS: 30
@@ -238,7 +230,6 @@ controls-no-layout = У контроллера нет раскладки
 controls-set-tag-before-editing = Установите тег перед редактированием управления
 controls-no-mapping = Для этого контроллера нет доступного назначения
 controls-set-tag-before-tap-jump = Установите тег, чтобы сохранить настройку прыжка вверх по умолчанию
-controls-connected-controllers = Подключённые контроллеры
 controls-default-reset-blocked = Управление по умолчанию нельзя сбросить из этого меню
 controls-tag-filter-entry-help = Введите текст для фильтрации сохранённых тегов контроллера; геймпады могут использовать крестовину.
 controls-tag-filter-label = Фильтр
@@ -452,7 +443,6 @@ help-bluehex-bluesky-help = Читать bluehexagons в Bluesky.
 help-bluehex-patreon-help = Поддержать bluehexagons на Patreon.
 controls-source-keyboard = Клавиатура
 controls-source-keyboard-defaults = Стандартная клавиатура
-controls-current-menu-controls-heading = Текущие элементы управления меню
 controls-current-menu-controls-summary = {$source} · Перемещение: {$navigate} · Подтвердить: {$confirm} · Назад: {$back}
 controls-action-attack = Атака
 controls-action-jump = Прыжок
@@ -534,8 +524,6 @@ controls-remap-focus-section-help = Переместить фокус к пер�
 controls-remap-reset-help = Сбрасывает этот профиль управления к раскладке по умолчанию. Требуются два подтверждения.
 controls-remap-reset-confirm = Нажмите ещё раз для подтверждения сброса
 controls-quick-map-action-unbound = Не назначено
-controls-quick-map-action-hard-shield-1-short = Щит 1
-controls-quick-map-action-hard-shield-2-short = Щит 2
 controls-quick-map-action-dpad-up-short = D-вверх
 controls-quick-map-action-dpad-down-short = D-вниз
 controls-quick-map-action-dpad-left-short = D-влево
@@ -544,7 +532,6 @@ controls-quick-map-title = Быстрая раскладка: {$layout}
 controls-quick-map-mode-editing = Подтвердить или нажать действие, чтобы применить · Назад или нажать заголовок, чтобы выйти
 controls-quick-map-mode-ready = Подтвердить открывает быстрое редактирование
 controls-quick-map-mode-unavailable = Управление недоступно
-controls-quick-map-assign = Назначить
 controls-gcn-analog = {$side} аналог
 controls-gcn-click = Клик {$side}
 controls-quick-map-assign-input = Назначить {$input}
@@ -752,7 +739,6 @@ netplay-buffer-frames =
        *[other] { $frames } кадров
     }
 
-
 netplay-direct-connect-prompt = Введите IP-адрес:порт. Порт по умолчанию: {$port}.
 netplay-stun-connect-title = Использовать службу STUN?
 netplay-stun-connect-prompt = Этот код использовал {$service} для обнаружения {$address}:{$port}.
@@ -767,7 +753,6 @@ Stages = Арены
 CPU = CPU
 
 Starter = Стартер
-Legal = Турнирные
 Miscellaneous = Разное
 
 Start-Battle = Начать бой
@@ -805,28 +790,6 @@ zh-chinese-hk = 繁體中文
 ko-korean = 한국어
 pt-brazilian-portuguese = Português (Brasil)
 
-english = английский
-spanish = испанский
-french = французский
-italian = итальянский
-german = немецкий
-russian = {ru-russian}
-japanese = японский
-chinese-cn = Упрощенный китайский
-chinese-hk = Традиционный китайский
-korean = корейский
-
-en = {en-english} ({english})
-es = {es-spanish} ({spanish})
-fr = {fr-french} ({french})
-it = {it-italian} ({italian})
-de = {de-german} ({german})
-ru = {ru-russian}
-ja = {ja-japanese} ({japanese})
-zh = {zh-chinese-cn} ({chinese-cn})
-zh-hk = {zh-chinese-hk} ({chinese-hk})
-ko = {ko-korean} ({korean})
-
 # Shared UI labels
 Advanced = Дополнительно
 Clear-Spawns = Очистить точки спавна
@@ -847,7 +810,6 @@ Other-saved-tags = Другие сохранённые теги
 Profiles-for-this-controller-type = Профили для этого типа контроллера
 Quick-Play = Быстрый матч
 Random-Color = Случайный цвет
-Rename-current-tag = Переименовать текущий тег
 Reset-to-Defaults = Сбросить по умолчанию
 Spawn-CPU = Создать CPU
 Team = Команда
@@ -860,7 +822,6 @@ training-label-player = Игрок
 training-label-savestate = Состояние
 Save-State = Сохранить состояние
 Load-State = Загрузить состояние
-State-Saved = Состояние сохранено
 State-Restored = Состояние восстановлено
 No-State-Saved = Нет сохранённого состояния
 shared-main-menu-help = Вернуться в главное меню.
@@ -1745,7 +1706,6 @@ controller-calibration-phob-setting-c-offset-x = Смещение стика C �
 controller-calibration-phob-setting-c-offset-y = Смещение стика C по Y
 controller-calibration-phob-adapter-port = Адаптер { $adapter }, порт { $port }
 controller-calibration-phob-time-left = Осталось { $seconds } с
-controller-calibration-phob-board-unconfirmed = доска не подтверждена
 controller-calibration-phob-board-v1 = Выберите PhobGCC v1.
 controller-calibration-phob-board-v1-value = PhobGCC v1
 controller-calibration-phob-board-v2 = Выберите PhobGCC v2.
@@ -1776,12 +1736,10 @@ controller-calibration-phob-enter-configure = Включить Configure Mode
 controller-calibration-phob-enter-configure-instruction = На физическом контроллере удерживайте A+X+Y+Start, пока оба джойстика не сообщат о верхнем правом углу, затем отпустите.
 controller-calibration-phob-exit-safe-instruction = Удерживайте A+X+Y+Start, пока оба стика не укажут вправо вверх. Отпустите и подождите четыре секунды.
 controller-calibration-phob-host-correction-stale = Коррекция Antistatic после калибровки прошивки: активная {$active}; сохранённая {$saved}. Проверьте значения по умолчанию или выполните захват заново.
-controller-calibration-phob-instruction-none = ни одна команда не ожидает выполнения
 controller-calibration-phob-mode-configure = Configure Mode
 controller-calibration-phob-mode-safe = Safe Mode
 controller-calibration-phob-mode-unknown = режим неизвестен
 controller-calibration-phob-open = Открыть руководство по PhobGCC
-controller-calibration-phob-open-guide-031 = Открыть официальную инструкцию по прошивке 0.31
 controller-calibration-phob-open-help = Проверьте PhobGCC v1 или v2, откалибруйте стики или сбросьте настройки.
 controller-calibration-phob-open-phobvision-029-v2 = Открыть руководство PhobVision 0.29 (только с версией v2)
 controller-calibration-phob-open-release-031 = Открыть примечания к выпуску прошивки 0.31
@@ -1798,10 +1756,7 @@ controller-calibration-phob-raw-enable = Включить необработан
 controller-calibration-phob-raw-enable-instruction = Удерживайте L+R+крестовина вверх, пока оба индикатора стиков не сместятся в правый верхний угол, затем отпустите кнопки.
 controller-calibration-phob-raw-values = После обработки прошивкой: основной стик X {$leftX}, Y {$leftY}; стик C X {$cX}, Y {$cY} (0..100)
 controller-calibration-phob-remap-warning = Команды используют физические кнопки по надписям на корпусе, несмотря на переназначение. Antistatic видит сообщаемые кнопки, которые могут отличаться.
-controller-calibration-phob-result-matched = Ответ в стиле фоба совпал
-controller-calibration-phob-result-none = пока нет ответа
 controller-calibration-phob-result-version-known = прошивка {$version}
-controller-calibration-phob-result-version-no-response = нет ответа прошивки; версия неизвестна
 controller-calibration-phob-return-safe = Вернуться в Safe Mode
 controller-calibration-phob-safe-recovery = Чтобы гарантировать Safe Mode, отключите и снова подключите контроллер. Затем откройте руководство заново; обнаруженное состояние сбрасывается при отключении.
 controller-calibration-phob-setting-c-response-x-raw = Байт отклика стика C по оси X
@@ -1821,7 +1776,6 @@ controller-calibration-phob-setting-main-waveshaping-x-raw = Исходное з
 controller-calibration-phob-setting-main-waveshaping-y = формирование волны основного джойстика Y
 controller-calibration-phob-setting-main-waveshaping-y-raw = Исходное значение кривой основного стика по оси Y
 controller-calibration-phob-setting-row = {$setting}: {$value} {$unit}
-controller-calibration-phob-setting-rows-none = нет декодированных настроек
 controller-calibration-phob-settings-c-stick-instruction = Кратко нажмите R+Start одновременно, отпустите и подождите две секунды.
 controller-calibration-phob-settings-main-instruction = Кратко нажмите L+Start одновременно, отпустите и подождите две секунды.
 controller-calibration-phob-settings-read-only = Эти показания не меняют настройки прошивки. Используйте официальные инструкции для внесения изменений и сброса настроек.
@@ -1831,13 +1785,9 @@ controller-calibration-phob-setting-trigger-left-value = значение лев
 controller-calibration-phob-setting-trigger-right-mode = правый режим триггера
 controller-calibration-phob-setting-trigger-right-value = правильное значение триггера
 controller-calibration-phob-setup-active = Крестовина — движение · A — выбор · B — назад
-controller-calibration-phob-setup-enter = Включить режим настройки Phob
 controller-calibration-phob-setup-exit = Выйти из руководства
 controller-calibration-phob-stale-state-current = текущий
 controller-calibration-phob-stale-state-stale = несвежий
-controller-calibration-phob-status = Доска: {$board} · Режим: {$mode} · Результат: {$result} · Шаг: {$instruction} · {$raw} · Настройки: {$rows}
-controller-calibration-phob-unit-protocol-byte = байт протокола
-controller-calibration-phob-unit-setting-value = значение настройки
 controller-calibration-phob-unit-trigger-byte = триггерный байт
 controller-calibration-phob-unofficial-warning = Неофициальный помощник PhobGCC, не связанный с проектом. Подтвердите плату и прошивку; Antistatic не определяет оборудование и не записывает настройки.
 controller-calibration-phob-version-instruction = Кратко нажмите A+Z+крестовина вверх одновременно, отпустите и подождите две секунды.
@@ -1896,10 +1846,7 @@ controller-calibration-origin-reason-insufficient-reports = недостаточ
 controller-calibration-origin-reason-unstable = ввод двигался; отпустите управление и переподключите контроллер
 controller-calibration-origin-reason-implausible = начало вне ожидаемого диапазона; отпустите управление и переподключите контроллер
 controller-calibration-origin-reason-unsafe-bounds = начало сделает коррекцию небезопасной; захватите нейтраль и полный диапазон
-controller-calibration-phob-setup-suspended-raw = Режим настройки Phob приостановлен, пока идёт диагностика. Чтобы продолжить, отключите вывод необработанных данных.
 controller-calibration-phob-result-version-custom = ответ нестандартной прошивки: X {$x}, Y {$y}
-controller-calibration-phob-result-unknown = нераспознанный ответ
-controller-calibration-phob-raw-mode-off = режим необработанных значений выключен
 
 # Конфиденциальность, отчёты и обратная связь
 privacy-title = Конфиденциальность

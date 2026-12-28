@@ -1,5 +1,4 @@
 # Nouns
-ANTISTATIC = ANTISTATIC
 Antistatic = Antistatic
 
 Silicon = Silicium
@@ -8,7 +7,6 @@ Xenon = Xénon
 Helium = Hélium
 Carbon = Carbone
 Rhodium = Rhodium
-
 
 Ruins = Ruines
 Transistor = Transistor
@@ -27,7 +25,6 @@ Debug = Débogage
 Collision-Lab = Labo des collisions
 Flatzone = Zone plate
 Hazard-Lab = Labo des dangers
-Mayhem-Reactor = Réacteur du chaos
 Reactor = Réacteur
 Particle-Lab = Labo des particules
 Visual-Test = Test visuel
@@ -52,7 +49,6 @@ Back = Retour
 Exit = Sortir
 Save = Sauvegarder
 Cancel = Annuler
-Close-Symbol = ×
 
 Reset = Réinitialiser
 
@@ -84,8 +80,6 @@ training-soundtrack-auto = Automatique
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = ENTRAÎNEMENT
-COURSES = PARCOURS
 battle-results = Résultats du combat
 Settings = Paramètres
 Controls = Commandes
@@ -192,7 +186,6 @@ perf-overlay-fps = Performances : FPS
 perf-overlay-frame-time = Performances : FPS + ms
 perf-overlay-detailed = Performances : Détails
 
-
 point-lights-off = Lumières ponctuelles : Désactivées
 point-lights-on = Lumières ponctuelles : Activées
 
@@ -202,7 +195,6 @@ particles-full = Particules : Élevé
 particles-cinematic = Particules : Cinématique
 particles-max = Particules : Maximum
 particles-off = Particules : Désactivé
-
 
 max-fps-off = FPS max : Désactivé
 max-fps-30 = FPS max : 30
@@ -248,7 +240,6 @@ controls-no-layout = La manette n'a pas de configuration
 controls-set-tag-before-editing = Définissez un tag avant de modifier les contrôles
 controls-no-mapping = Aucune assignation disponible pour cette manette
 controls-set-tag-before-tap-jump = Définissez un tag pour enregistrer le saut avec le stick par défaut
-controls-connected-controllers = Manettes connectées
 controls-default-reset-blocked = Les contrôles par défaut ne peuvent pas être réinitialisés depuis ce menu
 controls-tag-filter-entry-help = Tapez pour filtrer les tags de manette enregistrés ; les manettes peuvent utiliser la croix directionnelle.
 controls-tag-filter-label = Filtre
@@ -462,7 +453,6 @@ help-bluehex-bluesky-help = Suivez bluehexagons sur Bluesky.
 help-bluehex-patreon-help = Soutenez bluehexagons sur Patreon.
 controls-source-keyboard = Clavier
 controls-source-keyboard-defaults = Paramètres clavier par défaut
-controls-current-menu-controls-heading = Contrôles actuels du menu
 controls-current-menu-controls-summary = {$source} · Déplacer : {$navigate} · Confirmer : {$confirm} · Retour : {$back}
 controls-action-attack = Attaque
 controls-action-jump = Saut
@@ -544,8 +534,6 @@ controls-remap-focus-section-help = Déplacer le focus vers la première affecta
 controls-remap-reset-help = Réinitialise ce profil de contrôles à sa disposition par défaut. Deux confirmations sont nécessaires.
 controls-remap-reset-confirm = Appuyez encore pour confirmer la réinitialisation
 controls-quick-map-action-unbound = Non assigné
-controls-quick-map-action-hard-shield-1-short = Bouclier 1
-controls-quick-map-action-hard-shield-2-short = Bouclier 2
 controls-quick-map-action-dpad-up-short = D-Haut
 controls-quick-map-action-dpad-down-short = D-Bas
 controls-quick-map-action-dpad-left-short = D-Gauche
@@ -554,7 +542,6 @@ controls-quick-map-title = Configuration rapide {$layout}
 controls-quick-map-mode-editing = Confirmer ou cliquer sur une action pour appliquer · Retour ou cliquer sur le titre pour quitter
 controls-quick-map-mode-ready = Confirmer ouvre l'édition rapide
 controls-quick-map-mode-unavailable = Contrôles indisponibles
-controls-quick-map-assign = Assigner
 controls-gcn-analog = {$side} analog.
 controls-gcn-click = Clic {$side}
 controls-quick-map-assign-input = Assigner {$input}
@@ -747,7 +734,6 @@ netplay-advanced-back-help = Retour au Canapé virtuel.
 netplay-buffer-auto = Automatique
 netplay-buffer-frames = { $frames } images
 
-
 netplay-direct-connect-prompt = Entrez l'adresse IP:port. Le port par défaut est {$port}.
 netplay-stun-connect-title = Utiliser le service STUN ?
 netplay-stun-connect-prompt = Ce code a utilisé {$service} pour découvrir {$address}:{$port}.
@@ -762,7 +748,6 @@ Stages = Arènes
 CPU = CPU
 
 Starter = Starter
-Legal = Légal
 Miscellaneous = Divers
 
 Start-Battle = Commencer le combat
@@ -800,28 +785,6 @@ zh-chinese-hk = 繁體中文
 ko-korean = 한국어
 pt-brazilian-portuguese = Português (Brasil)
 
-english = Anglais
-spanish = Espagnol
-french = {fr-french}
-italian = Italien
-german = Allemand
-russian = Russe
-japanese = Japonais
-chinese-cn = Chinois simplifié
-chinese-hk = Chinois traditionnel
-korean = Coréen
-
-en = {en-english} ({english})
-es = {es-spanish} ({spanish})
-fr = {fr-french}
-it = {it-italian} ({italian})
-de = {de-german} ({german})
-ru = {ru-russian} ({russian})
-ja = {ja-japanese} ({japanese})
-zh = {zh-chinese-cn} ({chinese-cn})
-zh-hk = {zh-chinese-hk} ({chinese-hk})
-ko = {ko-korean} ({korean})
-
 # Shared UI labels
 Advanced = Avancé
 Clear-Spawns = Effacer les apparitions
@@ -842,7 +805,6 @@ Other-saved-tags = Autres tags enregistrés
 Profiles-for-this-controller-type = Profils pour ce type de manette
 Quick-Play = Partie rapide
 Random-Color = Couleur aléatoire
-Rename-current-tag = Renommer le tag actuel
 Reset-to-Defaults = Réinitialiser par défaut
 Spawn-CPU = Ajouter un CPU
 Team = Équipe
@@ -855,7 +817,6 @@ training-label-player = Joueur
 training-label-savestate = Sauvegarde d'état
 Save-State = Sauvegarder l'état
 Load-State = Charger l'état
-State-Saved = État sauvegardé
 State-Restored = État restauré
 No-State-Saved = Aucun état sauvegardé
 shared-main-menu-help = Retourner au menu principal.
@@ -1731,7 +1692,6 @@ controller-calibration-phob-setting-c-offset-x = Décalage X du stick C
 controller-calibration-phob-setting-c-offset-y = Décalage Y du stick C
 controller-calibration-phob-adapter-port = Adaptateur { $adapter }, port { $port }
 controller-calibration-phob-time-left = Encore { $seconds } s
-controller-calibration-phob-board-unconfirmed = tableau non confirmé
 controller-calibration-phob-board-v1 = Sélectionnez PhobGCC v1
 controller-calibration-phob-board-v1-value = PhobGCCv1
 controller-calibration-phob-board-v2 = Sélectionnez PhobGCC v2
@@ -1762,12 +1722,10 @@ controller-calibration-phob-enter-configure = Activer le Configure Mode
 controller-calibration-phob-enter-configure-instruction = Sur la manette physique, maintenez A+X+Y+Start jusqu'à ce que les deux sticks se trouvent en haut à droite, puis relâchez.
 controller-calibration-phob-exit-safe-instruction = Maintenez A+X+Y+Start jusqu’à ce que les deux sticks pointent en haut à droite. Relâchez et attendez quatre secondes.
 controller-calibration-phob-host-correction-stale = Correction Antistatic après calibrage du firmware : active {$active} ; sauvegardée {$saved}. Vérifiez les valeurs par défaut ou refaites une capture.
-controller-calibration-phob-instruction-none = aucune commande en attente
 controller-calibration-phob-mode-configure = Configure Mode
 controller-calibration-phob-mode-safe = Safe Mode
 controller-calibration-phob-mode-unknown = mode inconnu
 controller-calibration-phob-open = Ouvrir le guide PhobGCC
-controller-calibration-phob-open-guide-031 = Ouvrir le guide officiel du firmware 0.31
 controller-calibration-phob-open-help = Vérifiez votre PhobGCC v1 ou v2, calibrez les sticks ou réinitialisez les réglages.
 controller-calibration-phob-open-phobvision-029-v2 = Ouvrir le guide PhobVision 0.29 (équipé v2 uniquement)
 controller-calibration-phob-open-release-031 = Notes de version du micrologiciel ouvert 0.31
@@ -1784,10 +1742,7 @@ controller-calibration-phob-raw-enable = Activer la sortie brute : L+R+croix ha
 controller-calibration-phob-raw-enable-instruction = Maintenez L+R+croix haut jusqu’à ce que les deux indicateurs passent en haut à droite, puis relâchez les boutons.
 controller-calibration-phob-raw-values = après firmware, principal X {$leftX}, Y {$leftY} ; C-stick X {$cX}, Y {$cY} (0..100)
 controller-calibration-phob-remap-warning = Les commandes utilisent les boutons physiques inscrits malgré les remappages. Antistatic observe les boutons signalés, qui peuvent différer.
-controller-calibration-phob-result-matched = Réponse de style phob correspondante
-controller-calibration-phob-result-none = pas encore de réponse
 controller-calibration-phob-result-version-known = micrologiciel {$version}
-controller-calibration-phob-result-version-no-response = aucune réponse du micrologiciel ; version inconnue
 controller-calibration-phob-return-safe = Retour à Safe Mode
 controller-calibration-phob-safe-recovery = Pour garantir le Safe Mode, débranchez puis rebranchez la manette. Rouvrez ce guide ; l'état détecté est réinitialisé à la déconnexion.
 controller-calibration-phob-setting-c-response-x-raw = C-stick Octet de réponse X
@@ -1807,7 +1762,6 @@ controller-calibration-phob-setting-main-waveshaping-x-raw = Mise en forme d’o
 controller-calibration-phob-setting-main-waveshaping-y = mise en forme des ondes du manche principal Y
 controller-calibration-phob-setting-main-waveshaping-y-raw = mise en forme d'onde du bâton principal Y brut
 controller-calibration-phob-setting-row = {$setting} : {$value} {$unit}
-controller-calibration-phob-setting-rows-none = aucun paramètre décodé
 controller-calibration-phob-settings-c-stick-instruction = Appuyez brièvement sur R+Start ensemble, relâchez et attendez deux secondes.
 controller-calibration-phob-settings-main-instruction = Appuyez brièvement sur L+Start ensemble, relâchez et attendez deux secondes.
 controller-calibration-phob-settings-read-only = Ces lectures ne modifient pas les paramètres du micrologiciel. Utilisez les instructions officielles pour les modifications et les réinitialisations.
@@ -1817,13 +1771,9 @@ controller-calibration-phob-setting-trigger-left-value = valeur de déclenchemen
 controller-calibration-phob-setting-trigger-right-mode = mode de déclenchement droit
 controller-calibration-phob-setting-trigger-right-value = valeur de déclenchement droite
 controller-calibration-phob-setup-active = Croix pour naviguer · A choisir · B retour
-controller-calibration-phob-setup-enter = Activer le mode de configuration Phob
 controller-calibration-phob-setup-exit = Quitter le guide
 controller-calibration-phob-stale-state-current = actuel
 controller-calibration-phob-stale-state-stale = vicié
-controller-calibration-phob-status = Carte : {$board} · Mode : {$mode} · Résultat : {$result} · Étape : {$instruction} · {$raw} · Paramètres : {$rows}
-controller-calibration-phob-unit-protocol-byte = octet de protocole
-controller-calibration-phob-unit-setting-value = valeur de réglage
 controller-calibration-phob-unit-trigger-byte = octet de déclenchement
 controller-calibration-phob-unofficial-warning = Assistant PhobGCC non officiel et sans affiliation. Confirmez carte et firmware ; Antistatic ne peut ni identifier le matériel ni écrire de réglages.
 controller-calibration-phob-version-instruction = Appuyez brièvement sur A+Z+croix haut ensemble, relâchez et attendez deux secondes.
@@ -1882,10 +1832,7 @@ controller-calibration-origin-reason-insufficient-reports = pas assez de rapport
 controller-calibration-origin-reason-unstable = l'entrée a bougé ; relâchez les commandes et reconnectez
 controller-calibration-origin-reason-implausible = origine hors de la plage attendue ; relâchez les commandes et reconnectez
 controller-calibration-origin-reason-unsafe-bounds = l'origine rendrait la correction dangereuse ; capturez Neutre et Amplitude complète
-controller-calibration-phob-setup-suspended-raw = Le mode de configuration Phob est suspendu pendant le diagnostic. Désactivez la sortie brute pour reprendre.
 controller-calibration-phob-result-version-custom = réponse de firmware personnalisée : X {$x}, Y {$y}
-controller-calibration-phob-result-unknown = réponse non reconnue
-controller-calibration-phob-raw-mode-off = mode brut désactivé
 
 # Confidentialité, rapports et avis
 privacy-title = Confidentialité

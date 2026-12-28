@@ -1,5 +1,4 @@
 # Nouns
-ANTISTATIC = ANTISTATIC
 Antistatic = Antistatic
 
 Silicon = 硅
@@ -8,7 +7,6 @@ Xenon = 氙
 Helium = 氦
 Carbon = 碳
 Rhodium = 铑
-
 
 Ruins = 废墟
 Transistor = 晶体管
@@ -27,7 +25,6 @@ Debug = 调试
 Collision-Lab = 碰撞实验室
 Flatzone = 平坦区
 Hazard-Lab = 危险实验室
-Mayhem-Reactor = 混乱反应堆
 Reactor = 反应堆
 Particle-Lab = 粒子实验室
 Visual-Test = 画面测试
@@ -52,7 +49,6 @@ Back = 返回
 Exit = 退出
 Save = 保存
 Cancel = 取消
-Close-Symbol = ×
 
 Reset = 重置
 
@@ -74,8 +70,6 @@ training-soundtrack-auto = 自动选择
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = 训练
-COURSES = 课程
 battle-results = 对战结果
 Settings = 设置
 Controls = 控制设置
@@ -182,7 +176,6 @@ perf-overlay-fps = 性能显示：FPS
 perf-overlay-frame-time = 性能显示：FPS + ms
 perf-overlay-detailed = 性能显示：详细
 
-
 point-lights-off = 点光源：关闭
 point-lights-on = 点光源：开启
 
@@ -192,7 +185,6 @@ particles-full = 粒子：高
 particles-cinematic = 粒子：电影级
 particles-max = 粒子：最高
 particles-off = 粒子：关闭
-
 
 max-fps-off = 最大帧率：关闭
 max-fps-30 = 最大帧率：30
@@ -238,7 +230,6 @@ controls-no-layout = 控制器没有布局
 controls-set-tag-before-editing = 请先设置标签，再编辑控制
 controls-no-mapping = 此控制器没有可用映射
 controls-set-tag-before-tap-jump = 请设置标签以保存上跳默认值
-controls-connected-controllers = 已连接控制器
 controls-default-reset-blocked = 不能从此菜单重置默认控制
 controls-tag-filter-entry-help = 输入以筛选已保存的控制器标签；手柄可以使用方向键。
 controls-tag-filter-label = 过滤
@@ -452,7 +443,6 @@ help-bluehex-bluesky-help = 在 Bluesky 关注 bluehexagons。
 help-bluehex-patreon-help = 在 Patreon 支持 bluehexagons。
 controls-source-keyboard = 键盘
 controls-source-keyboard-defaults = 键盘默认值
-controls-current-menu-controls-heading = 当前菜单控制
 controls-current-menu-controls-summary = {$source} · 移动：{$navigate} · 确认：{$confirm} · 返回：{$back}
 controls-action-attack = 攻击
 controls-action-jump = 跳跃
@@ -534,8 +524,6 @@ controls-remap-focus-section-help = 将焦点移到 {$section} 的第一个绑�
 controls-remap-reset-help = 将此控制配置重置为默认布局。需要两次确认。
 controls-remap-reset-confirm = 再按一次以确认重置
 controls-quick-map-action-unbound = 未绑定
-controls-quick-map-action-hard-shield-1-short = 盾 1
-controls-quick-map-action-hard-shield-2-short = 盾 2
 controls-quick-map-action-dpad-up-short = D-上
 controls-quick-map-action-dpad-down-short = D-下
 controls-quick-map-action-dpad-left-short = D-左
@@ -544,7 +532,6 @@ controls-quick-map-title = {$layout} 快速布局
 controls-quick-map-mode-editing = 确认或点击操作以应用 · 返回或点击标题以退出
 controls-quick-map-mode-ready = 确认进入快速编辑
 controls-quick-map-mode-unavailable = 控制不可用
-controls-quick-map-assign = 分配
 controls-gcn-analog = {$side} 模拟
 controls-gcn-click = {$side} 按键
 controls-quick-map-assign-input = 分配 {$input}
@@ -747,7 +734,6 @@ netplay-advanced-back-help = 返回虚拟沙发。
 netplay-buffer-auto = 自动
 netplay-buffer-frames = { $frames } 帧
 
-
 netplay-direct-connect-prompt = 输入IP地址:端口。端口默认为 {$port}。
 netplay-stun-connect-title = 使用STUN服务？
 netplay-stun-connect-prompt = 此代码使用 {$service} 发现了 {$address}:{$port}。
@@ -762,7 +748,6 @@ Stages = 场地
 CPU = CPU
 
 Starter = 起始
-Legal = 赛事
 Miscellaneous = 其他
 
 Start-Battle = 开始战斗
@@ -800,28 +785,6 @@ zh-chinese-hk = 繁體中文
 ko-korean = 한국어
 pt-brazilian-portuguese = Português (Brasil)
 
-english = 英语
-spanish = 西班牙文
-french = 法文
-italian = 意大利文
-german = 德语
-russian = 俄语
-japanese = 日语
-chinese-cn = {zh-chinese-cn}
-chinese-hk = 繁体中文
-korean = 韩语
-
-en = {en-english} ({english})
-es = {es-spanish} ({spanish})
-fr = {fr-french} ({french})
-it = {it-italian} ({italian})
-de = {de-german} ({german})
-ru = {ru-russian} ({russian})
-ja = {ja-japanese} ({japanese})
-zh = {zh-chinese-cn}
-zh-hk = {zh-chinese-hk} ({chinese-hk})
-ko = {ko-korean} ({korean})
-
 # Shared UI labels
 Advanced = 高级
 Clear-Spawns = 清除生成点
@@ -842,7 +805,6 @@ Other-saved-tags = 其他已保存标签
 Profiles-for-this-controller-type = 此控制器类型的配置
 Quick-Play = 快速对战
 Random-Color = 随机颜色
-Rename-current-tag = 重命名当前标签
 Reset-to-Defaults = 重置为默认值
 Spawn-CPU = 生成 CPU
 Team = 队伍
@@ -855,7 +817,6 @@ training-label-player = 玩家
 training-label-savestate = 状态保存
 Save-State = 保存状态
 Load-State = 读取状态
-State-Saved = 状态已保存
 State-Restored = 状态已恢复
 No-State-Saved = 没有已保存状态
 shared-main-menu-help = 返回主菜单。
@@ -1726,7 +1687,6 @@ controller-calibration-phob-setting-c-offset-x = C 摇杆 X 轴偏移
 controller-calibration-phob-setting-c-offset-y = C 摇杆 Y 轴偏移
 controller-calibration-phob-adapter-port = 适配器 { $adapter }，端口 { $port }
 controller-calibration-phob-time-left = 还剩 { $seconds } 秒
-controller-calibration-phob-board-unconfirmed = 董事会未经确认
 controller-calibration-phob-board-v1 = 选择PhobGCC v1
 controller-calibration-phob-board-v1-value = PhobGCC v1
 controller-calibration-phob-board-v2 = 选择PhobGCC v2
@@ -1757,12 +1717,10 @@ controller-calibration-phob-enter-configure = 进入 Configure Mode
 controller-calibration-phob-enter-configure-instruction = 在物理控制器上，按住 A+X+Y+Start 直到两个摇杆都报告位于右上角，然后松开。
 controller-calibration-phob-exit-safe-instruction = 按住 A+X+Y+Start，直到两个摇杆都指向右上方。松开并等待 4 秒。
 controller-calibration-phob-host-correction-stale = 固件校准后的 Antistatic 校正：当前使用 {$active}；已保存 {$saved}。请检查默认值或重新采集。
-controller-calibration-phob-instruction-none = 没有待处理的命令
 controller-calibration-phob-mode-configure = Configure Mode
 controller-calibration-phob-mode-safe = Safe Mode
 controller-calibration-phob-mode-unknown = 模式未知
 controller-calibration-phob-open = 打开PhobGCC指南
-controller-calibration-phob-open-guide-031 = 打开官方固件0.31指南
 controller-calibration-phob-open-help = 检查 PhobGCC v1 或 v2，校准摇杆或重置设置。
 controller-calibration-phob-open-phobvision-029-v2 = 打开PhobVision 0.29指南（仅配备v2）
 controller-calibration-phob-open-release-031 = 开放固件 0.31 发行说明
@@ -1779,10 +1737,7 @@ controller-calibration-phob-raw-enable = 启用原始输出：L+R+十字键上
 controller-calibration-phob-raw-enable-instruction = 按住 L+R+十字键上，等两个摇杆指示移到右上角后松开按键。
 controller-calibration-phob-raw-values = 固件处理后主摇杆 X {$leftX}，Y {$leftY}；C 摇杆 X {$cX}，Y {$cY} (0..100)
 controller-calibration-phob-remap-warning = 命令始终使用外壳标注的物理按钮，不受固件重映射影响。Antistatic 看到的是报告按钮，两者可能不同。
-controller-calibration-phob-result-matched = 匹配的 Phob 式响应
-controller-calibration-phob-result-none = 尚未回复
 controller-calibration-phob-result-version-known = 固件 {$version}
-controller-calibration-phob-result-version-no-response = 固件无响应；版本未知
 controller-calibration-phob-return-safe = 返回Safe Mode
 controller-calibration-phob-safe-recovery = 要确保进入 Safe Mode，请拔下再插回控制器。之后重新打开本指南；断开连接会重置检测状态。
 controller-calibration-phob-setting-c-response-x-raw = C 摇杆 X 响应字节
@@ -1802,7 +1757,6 @@ controller-calibration-phob-setting-main-waveshaping-x-raw = 主摇杆波形整�
 controller-calibration-phob-setting-main-waveshaping-y = 主杆波形整形Y
 controller-calibration-phob-setting-main-waveshaping-y-raw = 主摇杆波形整形 Y 原始值
 controller-calibration-phob-setting-row = {$setting}：{$value} {$unit}
-controller-calibration-phob-setting-rows-none = 没有解码设置
 controller-calibration-phob-settings-c-stick-instruction = 同时短按 R+Start，松开后等待两秒。
 controller-calibration-phob-settings-main-instruction = 同时短按 L+Start，松开后等待两秒。
 controller-calibration-phob-settings-read-only = 这些读数不会更改固件设置。使用官方说明进行更改和重置。
@@ -1812,13 +1766,9 @@ controller-calibration-phob-setting-trigger-left-value = 左触发值
 controller-calibration-phob-setting-trigger-right-mode = 右触发模式
 controller-calibration-phob-setting-trigger-right-value = 右触发值
 controller-calibration-phob-setup-active = 方向键移动 · A 选择 · B 返回
-controller-calibration-phob-setup-enter = 进入 Phob 设置模式
 controller-calibration-phob-setup-exit = 退出指南
 controller-calibration-phob-stale-state-current = 当前的
 controller-calibration-phob-stale-state-stale = 陈旧
-controller-calibration-phob-status = 开发板：{$board} · 模式：{$mode} · 结果：{$result} · 步骤：{$instruction} · {$raw} · 设置：{$rows}
-controller-calibration-phob-unit-protocol-byte = 协议字节
-controller-calibration-phob-unit-setting-value = 设定值
 controller-calibration-phob-unit-trigger-byte = 触发字节
 controller-calibration-phob-unofficial-warning = 此 PhobGCC 助手非官方且无隶属关系。请确认主板和固件；Antistatic 不会识别硬件或写入设置。
 controller-calibration-phob-version-instruction = 同时短按 A+Z+十字键上，松开后等待两秒。
@@ -1877,10 +1827,7 @@ controller-calibration-origin-reason-insufficient-reports = 有效报告不足�
 controller-calibration-origin-reason-unstable = 输入发生移动；请松开控制并重新连接
 controller-calibration-origin-reason-implausible = 原点超出预期范围；请松开控制并重新连接
 controller-calibration-origin-reason-unsafe-bounds = 原点会导致修正不安全；请采集中立位置和完整范围
-controller-calibration-phob-setup-suspended-raw = 原始数据诊断期间，Phob 设置模式暂停。关闭原始输出即可恢复。
 controller-calibration-phob-result-version-custom = 自定义固件响应：X {$x}，Y {$y}
-controller-calibration-phob-result-unknown = 无法识别的响应
-controller-calibration-phob-raw-mode-off = 原始模式关闭
 
 # 隐私、报告与反馈
 privacy-title = 隐私

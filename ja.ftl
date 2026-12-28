@@ -1,5 +1,4 @@
 # Nouns
-ANTISTATIC = ANTISTATIC
 Antistatic = Antistatic
 
 Silicon = ケイ素
@@ -8,7 +7,6 @@ Xenon = キセノン
 Helium = ヘリウム
 Carbon = 炭素
 Rhodium = ロジウム
-
 
 Ruins = 遺跡
 Transistor = トランジスタ
@@ -27,7 +25,6 @@ Debug = デバッグ
 Collision-Lab = 衝突ラボ
 Flatzone = フラットゾーン
 Hazard-Lab = ギミックラボ
-Mayhem-Reactor = カオスリアクター
 Reactor = リアクター
 Particle-Lab = パーティクルラボ
 Visual-Test = 描画テスト
@@ -52,7 +49,6 @@ Back = 戻る
 Exit = 終了
 Save = セーブ
 Cancel = キャンセル
-Close-Symbol = ×
 
 Reset = リセット
 
@@ -74,8 +70,6 @@ training-soundtrack-auto = 自動選択
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = トレーニング
-COURSES = コース
 battle-results = バトル結果
 Settings = 設定
 Controls = 操作設定
@@ -182,7 +176,6 @@ perf-overlay-fps = パフォーマンス表示：FPS
 perf-overlay-frame-time = パフォーマンス表示：FPS + ms
 perf-overlay-detailed = パフォーマンス表示：詳細
 
-
 point-lights-off = ポイントライト：オフ
 point-lights-on = ポイントライト：オン
 
@@ -192,7 +185,6 @@ particles-full = パーティクル：高
 particles-cinematic = パーティクル：シネマティック
 particles-max = パーティクル：最大
 particles-off = パーティクル：オフ
-
 
 max-fps-off = 最大FPS：オフ
 max-fps-30 = 最大FPS：30
@@ -238,7 +230,6 @@ controls-no-layout = コントローラーにレイアウトがありません
 controls-set-tag-before-editing = ボタン設定を編集する前にタグを設定してください
 controls-no-mapping = このコントローラーで利用できるマッピングがありません
 controls-set-tag-before-tap-jump = タップジャンプ初期値を保存するにはタグを設定してください
-controls-connected-controllers = 接続中のコントローラー
 controls-default-reset-blocked = このメニューから初期設定をリセットすることはできません
 controls-tag-filter-entry-help = 保存されたコントローラータグを絞り込むには入力してください。ゲームパッドでは十字キーを使えます。
 controls-tag-filter-label = フィルター
@@ -452,7 +443,6 @@ help-bluehex-bluesky-help = Blueskyでbluehexagonsをフォローします。
 help-bluehex-patreon-help = Patreonでbluehexagonsを支援します。
 controls-source-keyboard = キーボード
 controls-source-keyboard-defaults = キーボード既定値
-controls-current-menu-controls-heading = 現在のメニュー操作
 controls-current-menu-controls-summary = {$source} · 移動: {$navigate} · 決定: {$confirm} · 戻る: {$back}
 controls-action-attack = 攻撃
 controls-action-jump = ジャンプ
@@ -534,8 +524,6 @@ controls-remap-focus-section-help = {$section}の最初の割り当てへフォ�
 controls-remap-reset-help = この操作プロファイルを既定のレイアウトに戻します。2 回の確認が必要です。
 controls-remap-reset-confirm = もう一度押してリセットを確認
 controls-quick-map-action-unbound = 未割り当て
-controls-quick-map-action-hard-shield-1-short = シールド 1
-controls-quick-map-action-hard-shield-2-short = シールド 2
 controls-quick-map-action-dpad-up-short = D-上
 controls-quick-map-action-dpad-down-short = D-下
 controls-quick-map-action-dpad-left-short = D-左
@@ -544,7 +532,6 @@ controls-quick-map-title = {$layout} クイックレイアウト
 controls-quick-map-mode-editing = 決定またはアクションをクリックして適用 · 戻るまたはタイトルをクリックして終了
 controls-quick-map-mode-ready = 決定でクイック編集
 controls-quick-map-mode-unavailable = 操作を利用できません
-controls-quick-map-assign = 割り当て
 controls-gcn-analog = {$side} アナログ
 controls-gcn-click = {$side} クリック
 controls-quick-map-assign-input = {$input} を割り当て
@@ -747,7 +734,6 @@ netplay-advanced-back-help = バーチャルカウチに戻ります。
 netplay-buffer-auto = 自動
 netplay-buffer-frames = { $frames }フレーム
 
-
 netplay-direct-connect-prompt = IPアドレス:ポートを入力してください。ポートはデフォルトで {$port} です。
 netplay-stun-connect-title = STUNサービスを使用しますか？
 netplay-stun-connect-prompt = このコードは {$service} を使用して {$address}:{$port} を検出しました。
@@ -762,7 +748,6 @@ Stages = ステージ
 CPU = CPU
 
 Starter = スターター
-Legal = 公式
 Miscellaneous = その他
 
 Start-Battle = バトルを開始
@@ -800,28 +785,6 @@ zh-chinese-hk = 繁體中文
 ko-korean = 한국어
 pt-brazilian-portuguese = Português (Brasil)
 
-english = 英語
-spanish = スペイン語
-french = フランス語
-italian = イタリア語
-german = ドイツ語
-russian = ロシア語
-japanese = {ja-japanese}
-chinese-cn = 簡体字中国語
-chinese-hk = 繁体字中国語
-korean = 韓国語
-
-en = {en-english} ({english})
-es = {es-spanish} ({spanish})
-fr = {fr-french} ({french})
-it = {it-italian} ({italian})
-de = {de-german} ({german})
-ru = {ru-russian} ({russian})
-ja = {ja-japanese}
-zh = {zh-chinese-cn} ({chinese-cn})
-zh-hk = {zh-chinese-hk} ({chinese-hk})
-ko = {ko-korean} ({korean})
-
 # Shared UI labels
 Advanced = 詳細
 Clear-Spawns = スポーンをクリア
@@ -842,7 +805,6 @@ Other-saved-tags = 他の保存済みタグ
 Profiles-for-this-controller-type = このコントローラー種別のプロファイル
 Quick-Play = クイックプレイ
 Random-Color = ランダムカラー
-Rename-current-tag = 現在のタグ名を変更
 Reset-to-Defaults = 初期設定に戻す
 Spawn-CPU = CPU生成
 Team = チーム
@@ -855,7 +817,6 @@ training-label-player = プレイヤー
 training-label-savestate = 状態保存
 Save-State = 状態を保存
 Load-State = 状態を読み込み
-State-Saved = 状態を保存しました
 State-Restored = 状態を復元しました
 No-State-Saved = 保存された状態がありません
 shared-main-menu-help = メインメニューに戻ります。
@@ -1726,7 +1687,6 @@ controller-calibration-phob-setting-c-offset-x = Cスティックの X オフセ
 controller-calibration-phob-setting-c-offset-y = Cスティックの Y オフセット
 controller-calibration-phob-adapter-port = アダプター { $adapter }、ポート { $port }
 controller-calibration-phob-time-left = 残り { $seconds } 秒
-controller-calibration-phob-board-unconfirmed = ボード未確認
 controller-calibration-phob-board-v1 = PhobGCC v1 を選択します
 controller-calibration-phob-board-v1-value = PhobGCC v1
 controller-calibration-phob-board-v2 = PhobGCC v2 を選択します
@@ -1757,12 +1717,10 @@ controller-calibration-phob-enter-configure = Configure Mode を開始
 controller-calibration-phob-enter-configure-instruction = 物理コントローラーで、両方のスティックが右上になるまで A+X+Y+Start を押し続けてから放します。
 controller-calibration-phob-exit-safe-instruction = 両スティックが右上を指すまで A+X+Y+Start を押し続け、離して 4 秒待ちます。
 controller-calibration-phob-host-correction-stale = ファームウェア調整後の Antistatic 補正：使用中 {$active}、保存済み {$saved}。初期値を確認するか再取得してください。
-controller-calibration-phob-instruction-none = 保留中のコマンドはありません
 controller-calibration-phob-mode-configure = Configure Mode
 controller-calibration-phob-mode-safe = Safe Mode
 controller-calibration-phob-mode-unknown = モード不明
 controller-calibration-phob-open = PhobGCC ガイドを開く
-controller-calibration-phob-open-guide-031 = 公式ファームウェア 0.31 ガイドを開く
 controller-calibration-phob-open-help = PhobGCC v1／v2 の確認、スティックの補正、設定のリセットを行います。
 controller-calibration-phob-open-phobvision-029-v2 = PhobVision 0.29 ガイドを開く (装備されている v2 のみ)
 controller-calibration-phob-open-release-031 = ファームウェア 0.31 リリース ノートを開く
@@ -1779,10 +1737,7 @@ controller-calibration-phob-raw-enable = 生の出力を有効にする: L+R+十
 controller-calibration-phob-raw-enable-instruction = L+R+十字キー上 を押し続け、両方のスティック表示が右上に移動したら、ボタンを離します。
 controller-calibration-phob-raw-values = ファームウェア処理後 メイン X {$leftX}、Y {$leftY}; Cスティック X {$cX}、Y {$cY} (0..100)
 controller-calibration-phob-remap-warning = コマンドは再割り当てに関係なく、外装表記どおりの物理ボタンを使います。Antistatic が受け取る報告ボタンとは異なる場合があります。
-controller-calibration-phob-result-matched = Phob スタイルの応答が一致しました
-controller-calibration-phob-result-none = まだ応答がありません
 controller-calibration-phob-result-version-known = ファームウェア {$version}
-controller-calibration-phob-result-version-no-response = ファームウェアが応答しません。バージョン不明
 controller-calibration-phob-return-safe = Safe Modeに戻る
 controller-calibration-phob-safe-recovery = Safe Mode を確実にするには、コントローラーを抜き差ししてください。その後ガイドを開き直してください。検出状態は切断時にリセットされます。
 controller-calibration-phob-setting-c-response-x-raw = Cスティック X 応答バイト
@@ -1802,7 +1757,6 @@ controller-calibration-phob-setting-main-waveshaping-x-raw = メインスティ�
 controller-calibration-phob-setting-main-waveshaping-y = メインスティックウェーブシェイピングY
 controller-calibration-phob-setting-main-waveshaping-y-raw = メインスティック波形整形 Y 生値
 controller-calibration-phob-setting-row = {$setting}: {$value} {$unit}
-controller-calibration-phob-setting-rows-none = デコードされた設定はありません
 controller-calibration-phob-settings-c-stick-instruction = R+Start を同時に短く押し、離してから 2 秒待ってください。
 controller-calibration-phob-settings-main-instruction = L+Start を同時に短く押し、離してから 2 秒待ってください。
 controller-calibration-phob-settings-read-only = これらの読み出しはファームウェア設定を変更しません。変更とリセットについては公式の手順を使用してください。
@@ -1812,13 +1766,9 @@ controller-calibration-phob-setting-trigger-left-value = 左トリガー値
 controller-calibration-phob-setting-trigger-right-mode = 右トリガーモード
 controller-calibration-phob-setting-trigger-right-value = 右トリガー値
 controller-calibration-phob-setup-active = 十字ボタンで移動 · A で決定 · B で戻る
-controller-calibration-phob-setup-enter = Phob セットアップモードを開始
 controller-calibration-phob-setup-exit = ガイドを終了
 controller-calibration-phob-stale-state-current = 現在
 controller-calibration-phob-stale-state-stale = 古い
-controller-calibration-phob-status = ボード: {$board} · モード: {$mode} · 結果: {$result} · ステップ: {$instruction} · {$raw} · 設定: {$rows}
-controller-calibration-phob-unit-protocol-byte = プロトコルバイト
-controller-calibration-phob-unit-setting-value = 設定値
 controller-calibration-phob-unit-trigger-byte = トリガーバイト
 controller-calibration-phob-unofficial-warning = PhobGCC 非公式・非提携ヘルパーです。基板とファームウェアを確認してください。Antistatic は機器を特定せず、設定も書き込みません。
 controller-calibration-phob-version-instruction = A+Z+十字キー上 を同時に短く押し、離してから 2 秒待ってください。
@@ -1877,10 +1827,7 @@ controller-calibration-origin-reason-insufficient-reports = 正常なレポー�
 controller-calibration-origin-reason-unstable = 入力が動きました。操作を離して再接続してください
 controller-calibration-origin-reason-implausible = 原点が想定範囲外です。操作を離して再接続してください
 controller-calibration-origin-reason-unsafe-bounds = 原点による補正が安全ではありません。ニュートラルと全範囲を取得してください
-controller-calibration-phob-setup-suspended-raw = 生データの診断中は Phob セットアップモードが一時停止します。再開するには生データ出力を無効にします。
 controller-calibration-phob-result-version-custom = カスタムファームウェア応答: X {$x}、Y {$y}
-controller-calibration-phob-result-unknown = 認識できない応答
-controller-calibration-phob-raw-mode-off = 生モードオフ
 
 # プライバシー、レポート、フィードバック
 privacy-title = プライバシー

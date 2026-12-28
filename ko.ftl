@@ -1,5 +1,4 @@
 # Nouns
-ANTISTATIC = ANTISTATIC
 Antistatic = Antistatic
 
 Silicon = 규소
@@ -8,7 +7,6 @@ Xenon = 제논
 Helium = 헬륨
 Carbon = 탄소
 Rhodium = 로듐
-
 
 Ruins = 유적
 Transistor = 트랜지스터
@@ -27,7 +25,6 @@ Debug = 디버그
 Collision-Lab = 충돌 실험실
 Flatzone = 평면 지대
 Hazard-Lab = 위험 요소 실험실
-Mayhem-Reactor = 혼돈의 원자로
 Reactor = 원자로
 Particle-Lab = 입자 실험실
 Visual-Test = 그래픽 테스트
@@ -52,7 +49,6 @@ Back = 뒤로
 Exit = 나가기
 Save = 저장
 Cancel = 취소
-Close-Symbol = ×
 
 Reset = 초기화
 
@@ -74,8 +70,6 @@ training-soundtrack-auto = 자동 선택
 training-soundtrack-bells = Bells
 training-soundtrack-grittier = Grittier
 training-soundtrack-doom = Doom
-TRAINING = 트레이닝
-COURSES = 코스
 battle-results = 배틀 결과
 Settings = 설정
 Controls = 조작 설정
@@ -182,7 +176,6 @@ perf-overlay-fps = 성능 표시: FPS
 perf-overlay-frame-time = 성능 표시: FPS + ms
 perf-overlay-detailed = 성능 표시: 상세
 
-
 point-lights-off = 점광원: 끄기
 point-lights-on = 점광원: 켜기
 
@@ -192,7 +185,6 @@ particles-full = 파티클: 높음
 particles-cinematic = 파티클: 시네마틱
 particles-max = 파티클: 최대
 particles-off = 파티클: 끄기
-
 
 max-fps-off = 최대 FPS: 끄기
 max-fps-30 = 최대 FPS: 30
@@ -238,7 +230,6 @@ controls-no-layout = 컨트롤러에 레이아웃이 없습니다
 controls-set-tag-before-editing = 조작 설정을 편집하기 전에 태그를 설정하세요
 controls-no-mapping = 이 컨트롤러에 사용할 수 있는 매핑이 없습니다
 controls-set-tag-before-tap-jump = 탭 점프 기본값을 저장하려면 태그를 설정하세요
-controls-connected-controllers = 연결된 컨트롤러
 controls-default-reset-blocked = 이 메뉴에서는 기본 조작 설정을 초기화할 수 없습니다
 controls-tag-filter-entry-help = 저장된 컨트롤러 태그를 필터링하려면 입력하세요. 게임패드는 방향 패드를 사용할 수 있습니다.
 controls-tag-filter-label = 필터
@@ -452,7 +443,6 @@ help-bluehex-bluesky-help = Bluesky에서 bluehexagons를 팔로우합니다.
 help-bluehex-patreon-help = Patreon에서 bluehexagons를 후원합니다.
 controls-source-keyboard = 키보드
 controls-source-keyboard-defaults = 키보드 기본값
-controls-current-menu-controls-heading = 현재 메뉴 조작
 controls-current-menu-controls-summary = {$source} · 이동: {$navigate} · 확인: {$confirm} · 뒤로: {$back}
 controls-action-attack = 공격
 controls-action-jump = 점프
@@ -534,8 +524,6 @@ controls-remap-focus-section-help = {$section}의 첫 번째 바인딩으로 포
 controls-remap-reset-help = 이 조작 프로필을 기본 레이아웃으로 재설정합니다. 두 번 확인이 필요합니다.
 controls-remap-reset-confirm = 다시 눌러 재설정을 확인하세요
 controls-quick-map-action-unbound = 미할당
-controls-quick-map-action-hard-shield-1-short = 실드 1
-controls-quick-map-action-hard-shield-2-short = 실드 2
 controls-quick-map-action-dpad-up-short = D-위
 controls-quick-map-action-dpad-down-short = D-아래
 controls-quick-map-action-dpad-left-short = D-왼쪽
@@ -544,7 +532,6 @@ controls-quick-map-title = {$layout} 빠른 레이아웃
 controls-quick-map-mode-editing = 확인하거나 동작을 클릭해 적용 · 뒤로 가거나 제목을 클릭해 나가기
 controls-quick-map-mode-ready = 확인으로 빠른 편집
 controls-quick-map-mode-unavailable = 조작 사용 불가
-controls-quick-map-assign = 할당
 controls-gcn-analog = {$side} 아날로그
 controls-gcn-click = {$side} 클릭
 controls-quick-map-assign-input = {$input} 할당
@@ -747,7 +734,6 @@ netplay-advanced-back-help = 버추얼 카우치로 돌아갑니다.
 netplay-buffer-auto = 자동
 netplay-buffer-frames = { $frames }프레임
 
-
 netplay-direct-connect-prompt = IP 주소:포트를 입력하세요. 포트 기본값은 {$port}입니다.
 netplay-stun-connect-title = STUN 서비스를 사용할까요?
 netplay-stun-connect-prompt = 이 코드는 {$service}를 사용하여 {$address}:{$port}를 찾았습니다.
@@ -762,7 +748,6 @@ Stages = 스테이지
 CPU = CPU
 
 Starter = 스타터
-Legal = 공식
 Miscellaneous = 기타
 
 Start-Battle = 전투 시작
@@ -800,28 +785,6 @@ zh-chinese-hk = 繁體中文
 ko-korean = 한국어
 pt-brazilian-portuguese = Português (Brasil)
 
-english = 영어
-spanish = 스페인어
-french = 프랑스어
-italian = 이탈리아어
-german = 독일어
-russian = 러시아어
-japanese = 일본어
-chinese-cn = 중국어 간체
-chinese-hk = 중국어 번체
-korean = {ko-korean}
-
-en = {en-english} ({english})
-es = {es-spanish} ({spanish})
-fr = {fr-french} ({french})
-it = {it-italian} ({italian})
-de = {de-german} ({german})
-ru = {ru-russian} ({russian})
-ja = {ja-japanese} ({japanese})
-zh = {zh-chinese-cn} ({chinese-cn})
-zh-hk = {zh-chinese-hk} ({chinese-hk})
-ko = {ko-korean}
-
 # Shared UI labels
 Advanced = 고급
 Clear-Spawns = 스폰 지우기
@@ -842,7 +805,6 @@ Other-saved-tags = 다른 저장된 태그
 Profiles-for-this-controller-type = 이 컨트롤러 유형용 프로필
 Quick-Play = 빠른 대전
 Random-Color = 랜덤 색상
-Rename-current-tag = 현재 태그 이름 바꾸기
 Reset-to-Defaults = 기본값으로 재설정
 Spawn-CPU = CPU 생성
 Team = 팀
@@ -855,7 +817,6 @@ training-label-player = 플레이어
 training-label-savestate = 상태 저장
 Save-State = 상태 저장
 Load-State = 상태 불러오기
-State-Saved = 상태 저장됨
 State-Restored = 상태 복원됨
 No-State-Saved = 저장된 상태 없음
 shared-main-menu-help = 메인 메뉴로 돌아갑니다.
@@ -1726,7 +1687,6 @@ controller-calibration-phob-setting-c-offset-x = C 스틱 X 오프셋
 controller-calibration-phob-setting-c-offset-y = C 스틱 Y 오프셋
 controller-calibration-phob-adapter-port = 어댑터 { $adapter }, 포트 { $port }
 controller-calibration-phob-time-left = { $seconds }초 남음
-controller-calibration-phob-board-unconfirmed = 보드 미확인
 controller-calibration-phob-board-v1 = PhobGCC v1 선택
 controller-calibration-phob-board-v1-value = PhobGCC v1
 controller-calibration-phob-board-v2 = PhobGCC v2 선택
@@ -1757,12 +1717,10 @@ controller-calibration-phob-enter-configure = Configure Mode 시작
 controller-calibration-phob-enter-configure-instruction = 물리적 컨트롤러에서 두 스틱이 모두 오른쪽 상단에 표시될 때까지 A+X+Y+Start를 누른 다음 놓습니다.
 controller-calibration-phob-exit-safe-instruction = 두 스틱이 오른쪽 위를 가리킬 때까지 A+X+Y+Start를 누르세요. 버튼을 놓고 4초 기다리세요.
 controller-calibration-phob-host-correction-stale = 펌웨어 보정 후 Antistatic 교정: 사용 중 {$active}, 저장됨 {$saved}. 기본값을 검토하거나 다시 캡처하세요.
-controller-calibration-phob-instruction-none = 보류 중인 명령 없음
 controller-calibration-phob-mode-configure = Configure Mode
 controller-calibration-phob-mode-safe = Safe Mode
 controller-calibration-phob-mode-unknown = 모드를 알 수 없음
 controller-calibration-phob-open = PhobGCC 가이드 열기
-controller-calibration-phob-open-guide-031 = 공식 펌웨어 0.31 가이드 열기
 controller-calibration-phob-open-help = PhobGCC v1 또는 v2를 확인하고 스틱을 보정하거나 설정을 초기화합니다.
 controller-calibration-phob-open-phobvision-029-v2 = PhobVision 0.29 가이드 열기(v2 장착만 해당)
 controller-calibration-phob-open-release-031 = 오픈 펌웨어 0.31 릴리스 노트
@@ -1779,10 +1737,7 @@ controller-calibration-phob-raw-enable = 원시 출력 활성화: L+R+방향 패
 controller-calibration-phob-raw-enable-instruction = L+R+방향 패드 위 조합을 누르고 두 스틱 표시가 오른쪽 위로 이동하면 버튼을 놓으세요.
 controller-calibration-phob-raw-values = 펌웨어 처리 후 메인 X {$leftX}, Y {$leftY}; C 스틱 X {$cX}, Y {$cY} (0..100)
 controller-calibration-phob-remap-warning = 명령은 재매핑과 관계없이 외부 표기와 같은 물리 버튼을 사용합니다. Antistatic에 보고되는 버튼은 다를 수 있습니다.
-controller-calibration-phob-result-matched = Phob 스타일 응답 일치
-controller-calibration-phob-result-none = 아직 응답이 없습니다
 controller-calibration-phob-result-version-known = 펌웨어 {$version}
-controller-calibration-phob-result-version-no-response = 펌웨어 응답이 없습니다. 버전을 알 수 없음
 controller-calibration-phob-return-safe = Safe Mode로 돌아가기
 controller-calibration-phob-safe-recovery = Safe Mode를 확실히 하려면 컨트롤러를 뺐다가 다시 연결하세요. 이후 가이드를 다시 여세요. 감지 상태는 연결 해제 시 초기화됩니다.
 controller-calibration-phob-setting-c-response-x-raw = C 스틱 X 응답 바이트
@@ -1802,7 +1757,6 @@ controller-calibration-phob-setting-main-waveshaping-x-raw = 메인 스틱 웨�
 controller-calibration-phob-setting-main-waveshaping-y = 메인스틱 웨이브쉐이핑 Y
 controller-calibration-phob-setting-main-waveshaping-y-raw = 메인 스틱 웨이브쉐이핑 Y 원시 값
 controller-calibration-phob-setting-row = {$setting}: {$value} {$unit}
-controller-calibration-phob-setting-rows-none = 디코딩된 설정 없음
 controller-calibration-phob-settings-c-stick-instruction = R+Start 버튼을 동시에 짧게 눌렀다가 놓고 2초간 기다리세요.
 controller-calibration-phob-settings-main-instruction = L+Start 버튼을 동시에 짧게 눌렀다가 놓고 2초간 기다리세요.
 controller-calibration-phob-settings-read-only = 이러한 판독값은 펌웨어 설정을 변경하지 않습니다. 변경 및 재설정에 대해서는 공식 지침을 따르십시오.
@@ -1812,13 +1766,9 @@ controller-calibration-phob-setting-trigger-left-value = 왼쪽 트리거 값
 controller-calibration-phob-setting-trigger-right-mode = 오른쪽 트리거 모드
 controller-calibration-phob-setting-trigger-right-value = 오른쪽 트리거 값
 controller-calibration-phob-setup-active = 방향 패드로 이동 · A 선택 · B 뒤로
-controller-calibration-phob-setup-enter = Phob 설정 모드 시작
 controller-calibration-phob-setup-exit = 가이드 나가기
 controller-calibration-phob-stale-state-current = 현재의
 controller-calibration-phob-stale-state-stale = 탁한
-controller-calibration-phob-status = 보드: {$board} · 모드: {$mode} · 결과: {$result} · 단계: {$instruction} · {$raw} · 설정: {$rows}
-controller-calibration-phob-unit-protocol-byte = 프로토콜 바이트
-controller-calibration-phob-unit-setting-value = 설정값
 controller-calibration-phob-unit-trigger-byte = 트리거 바이트
 controller-calibration-phob-unofficial-warning = 비공식이며 제휴되지 않은 PhobGCC 도우미입니다. 보드와 펌웨어를 확인하세요. Antistatic는 하드웨어를 식별하거나 설정을 기록하지 않습니다.
 controller-calibration-phob-version-instruction = A+Z+방향 패드 위 버튼을 동시에 짧게 눌렀다가 놓고 2초간 기다리세요.
@@ -1877,10 +1827,7 @@ controller-calibration-origin-reason-insufficient-reports = 정상 보고서 부
 controller-calibration-origin-reason-unstable = 입력이 움직였습니다. 조작을 놓고 다시 연결하세요
 controller-calibration-origin-reason-implausible = 원점이 예상 범위를 벗어났습니다. 조작을 놓고 다시 연결하세요
 controller-calibration-origin-reason-unsafe-bounds = 원점 때문에 안전하게 보정할 수 없습니다. 중립 및 전체 범위를 캡처하세요
-controller-calibration-phob-setup-suspended-raw = 원시 데이터 진단 중에는 Phob 설정 모드가 일시 중지됩니다. 원시 출력을 끄면 다시 시작됩니다.
 controller-calibration-phob-result-version-custom = 맞춤 펌웨어 응답: X {$x}, Y {$y}
-controller-calibration-phob-result-unknown = 인식할 수 없는 응답
-controller-calibration-phob-raw-mode-off = 원시 모드 꺼짐
 
 # 개인정보, 보고서 및 의견
 privacy-title = 개인정보
