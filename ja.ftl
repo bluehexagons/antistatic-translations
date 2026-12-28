@@ -23,7 +23,6 @@ Divided = 分断
 Pillars = 柱
 Debug = デバッグ
 Collision-Lab = 衝突ラボ
-Flatzone = フラットゾーン
 Hazard-Lab = ギミックラボ
 Reactor = リアクター
 Particle-Lab = パーティクルラボ

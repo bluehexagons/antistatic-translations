@@ -23,7 +23,6 @@ Divided = 分界
 Pillars = 支柱
 Debug = 除錯
 Collision-Lab = 碰撞實驗室
-Flatzone = 平坦區
 Hazard-Lab = 危險實驗室
 Reactor = 反應堆
 Particle-Lab = 粒子實驗室

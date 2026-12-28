@@ -23,7 +23,6 @@ Divided = Разделённый
 Pillars = Столпы
 Debug = Отладка
 Collision-Lab = Лаборатория столкновений
-Flatzone = Плоская зона
 Hazard-Lab = Лаборатория опасностей
 Reactor = Реактор
 Particle-Lab = Лаборатория частиц

@@ -23,7 +23,6 @@ Divided = Diviso
 Pillars = Pilastri
 Debug = Modalità debug
 Collision-Lab = Laboratorio collisioni
-Flatzone = Zona piatta
 Hazard-Lab = Laboratorio dei pericoli
 Reactor = Reattore
 Particle-Lab = Laboratorio particelle

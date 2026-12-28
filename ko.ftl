@@ -23,7 +23,6 @@ Divided = 갈라진 무대
 Pillars = 기둥
 Debug = 디버그
 Collision-Lab = 충돌 실험실
-Flatzone = 평면 지대
 Hazard-Lab = 위험 요소 실험실
 Reactor = 원자로
 Particle-Lab = 입자 실험실
