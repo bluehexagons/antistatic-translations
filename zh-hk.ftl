@@ -1032,13 +1032,13 @@ netplay-match-by-code-help = 與朋友交換代碼以建立私人對戰。
 credits-help = 製作人員與署名。
 
 credits-heading = Antistatic - 製作人員與署名
-credits-copyright = Copyright (c) 2026 bluehexagons / Loren Crain. 保留所有權利。
+credits-copyright = Copyright (c) 2018-2026 bluehexagons, LLC. 保留所有權利。
 credits-developer = 開發者：bluehexagons (Loren Crain)。
 credits-original = 原創音效、模型、動畫、玩法、介面與引擎程式碼皆為內部製作。
-credits-runtime = 開源執行階段/工具：Node.js、TypeScript、CMake、Fluent、gl-matrix、jsonc-parser。
-credits-libraries = 原生函式庫：SDL3、SDL3_image、SDL3_mixer、GLEW、FreeType、HarfBuzz、libvorbisfile、libusb。
+credits-runtime = 開源執行階段/工具：V8、Node.js、TypeScript、CMake、Fluent、gl-matrix、jsonc-parser。
+credits-libraries = 原生函式庫：SDL3、SDL3_image、SDL3_mixer、GLEW、FreeType、HarfBuzz、libvorbisfile、libusb、libuv、curl、OpenSSL、zlib、Zstandard。
 credits-build = 建置/檢查工具：npm、oxlint、oxfmt，以及各平台編譯器工具鏈。
-credits-fonts = 隨附字型：Noto Sans、Noto Sans CJK、Noto Sans Symbols、Noto Sans Symbols 2、Noto Sans Math、IBM Plex Mono。
+credits-fonts = 隨附字型：Noto Sans、Noto Sans CJK、Noto Sans Symbols、Noto Sans Symbols 2、Noto Sans Math、Noto Emoji、IBM Plex Mono。
 credits-tools = 製作工具：3D 模型使用 Blender；音訊與音樂使用 Audacity 和 LMMS。
 credits-packages = bluehexagons 套件：capacitor、easing、trace 和 antistatic-translations。
 credits-thanks = 感謝這些專案的維護者與貢獻者。

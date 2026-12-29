@@ -1042,13 +1042,13 @@ netplay-match-by-code-help = Обменяйтесь кодами с другом
 credits-help = Титры и атрибуция.
 
 credits-heading = Antistatic - титры и атрибуция
-credits-copyright = Copyright (c) 2026 bluehexagons / Loren Crain. Все права защищены.
+credits-copyright = Copyright (c) 2018-2026 bluehexagons, LLC. Все права защищены.
 credits-developer = Разработчик: bluehexagons (Loren Crain).
 credits-original = Оригинальные звуки, модели, анимации, игровой процесс, интерфейс и код движка созданы внутри команды.
-credits-runtime = Открытые runtime/инструменты: Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
-credits-libraries = Нативные библиотеки: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb.
+credits-runtime = Открытые runtime/инструменты: V8, Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
+credits-libraries = Нативные библиотеки: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb, libuv, curl, OpenSSL, zlib, Zstandard.
 credits-build = Инструменты сборки и проверки: npm, oxlint, oxfmt и платформенные цепочки компиляторов.
-credits-fonts = В комплект входят шрифты: Noto Sans, Noto Sans CJK, Noto Sans Symbols, Noto Sans Symbols 2, Noto Sans Math, IBM Plex Mono.
+credits-fonts = В комплект входят шрифты: Noto Sans, Noto Sans CJK, Noto Sans Symbols, Noto Sans Symbols 2, Noto Sans Math, Noto Emoji, IBM Plex Mono.
 credits-tools = Инструменты производства: Blender для 3D-моделей; Audacity и LMMS для аудио и музыки.
 credits-packages = Пакеты bluehexagons: capacitor, easing, trace и antistatic-translations.
 credits-thanks = Спасибо сопровождающим и участникам этих проектов.

@@ -1032,13 +1032,13 @@ netplay-match-by-code-help = 친구와 코드를 교환해 비공개 매치를 �
 credits-help = 크레딧 및 출처 표기.
 
 credits-heading = Antistatic - 크레딧 및 출처 표기
-credits-copyright = Copyright (c) 2026 bluehexagons / Loren Crain. 모든 권리 보유.
+credits-copyright = Copyright (c) 2018-2026 bluehexagons, LLC. 모든 권리 보유.
 credits-developer = 개발자: bluehexagons (Loren Crain).
 credits-original = 오리지널 사운드, 모델, 애니메이션, 게임플레이, UI, 엔진 코드는 모두 자체 제작되었습니다.
-credits-runtime = 오픈 소스 런타임/도구: Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
-credits-libraries = 네이티브 라이브러리: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb.
+credits-runtime = 오픈 소스 런타임/도구: V8, Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
+credits-libraries = 네이티브 라이브러리: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb, libuv, curl, OpenSSL, zlib, Zstandard.
 credits-build = 빌드/검사 도구: npm, oxlint, oxfmt 및 각 플랫폼 컴파일러 툴체인.
-credits-fonts = 포함된 글꼴: Noto Sans, Noto Sans CJK, Noto Sans Symbols, Noto Sans Symbols 2, Noto Sans Math, IBM Plex Mono.
+credits-fonts = 포함된 글꼴: Noto Sans, Noto Sans CJK, Noto Sans Symbols, Noto Sans Symbols 2, Noto Sans Math, Noto Emoji, IBM Plex Mono.
 credits-tools = 제작 도구: 3D 모델용 Blender, 오디오와 음악용 Audacity 및 LMMS.
 credits-packages = bluehexagons 패키지: capacitor, easing, trace, antistatic-translations.
 credits-thanks = 이 프로젝트들을 유지하고 기여해 주신 분들께 감사드립니다.

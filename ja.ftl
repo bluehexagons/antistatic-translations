@@ -1032,13 +1032,13 @@ netplay-match-by-code-help = フレンドとコードを交換してプライベ
 credits-help = クレジットと表記。
 
 credits-heading = Antistatic - クレジットと表記
-credits-copyright = Copyright (c) 2026 bluehexagons / Loren Crain. 無断転載を禁じます。
+credits-copyright = Copyright (c) 2018-2026 bluehexagons, LLC. 無断転載を禁じます。
 credits-developer = 開発: bluehexagons (Loren Crain).
 credits-original = オリジナルのサウンド、モデル、アニメーション、ゲームプレイ、UI、エンジンコードはすべて社内制作です。
-credits-runtime = オープンソースのランタイム/ツール: Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
-credits-libraries = ネイティブライブラリ: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb.
+credits-runtime = オープンソースのランタイム/ツール: V8, Node.js, TypeScript, CMake, Fluent, gl-matrix, jsonc-parser.
+credits-libraries = ネイティブライブラリ: SDL3, SDL3_image, SDL3_mixer, GLEW, FreeType, HarfBuzz, libvorbisfile, libusb, libuv, curl, OpenSSL, zlib, Zstandard.
 credits-build = ビルド/チェック用ツール: npm, oxlint, oxfmt, 各プラットフォームのコンパイラツールチェーン。
-credits-fonts = 同梱フォント: Noto Sans、Noto Sans CJK、Noto Sans Symbols、Noto Sans Symbols 2、Noto Sans Math、IBM Plex Mono。
+credits-fonts = 同梱フォント: Noto Sans、Noto Sans CJK、Noto Sans Symbols、Noto Sans Symbols 2、Noto Sans Math、Noto Emoji、IBM Plex Mono。
 credits-tools = 制作ツール: 3D モデルには Blender、音声と音楽には Audacity と LMMS。
 credits-packages = bluehexagons のパッケージ: capacitor, easing, trace, antistatic-translations.
 credits-thanks = これらのプロジェクトのメンテナーと貢献者のみなさんに感謝します。
