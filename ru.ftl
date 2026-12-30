@@ -132,6 +132,7 @@ Effects = Эффекты
 Apply-Changes = Применить изменения
 
 graphics-preset-minimum = Графика: Минимум
+graphics-preset-minimum-plus = Графика: Минимум (улучшено)
 graphics-preset-low = Графика: Низко
 graphics-preset-medium-lite = Графика: Среднее (экономно)
 graphics-preset-medium = Графика: Среднее

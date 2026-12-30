@@ -132,6 +132,7 @@ Effects = 特效
 Apply-Changes = 应用更改
 
 graphics-preset-minimum = 图形：最低
+graphics-preset-minimum-plus = 图形：最低（增强）
 graphics-preset-low = 图形：低
 graphics-preset-medium-lite = 图形：中（轻量）
 graphics-preset-medium = 图形：中

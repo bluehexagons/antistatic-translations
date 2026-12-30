@@ -132,6 +132,7 @@ Effects = 효과
 Apply-Changes = 변경 사항 적용
 
 graphics-preset-minimum = 그래픽: 최저
+graphics-preset-minimum-plus = 그래픽: 최저 (향상)
 graphics-preset-low = 그래픽: 낮음
 graphics-preset-medium-lite = 그래픽: 중간 (경량)
 graphics-preset-medium = 그래픽: 중간

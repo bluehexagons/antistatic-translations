@@ -132,6 +132,7 @@ Effects = Efeitos
 Apply-Changes = Aplicar alterações
 
 graphics-preset-minimum = Gráficos: Mínimos
+graphics-preset-minimum-plus = Gráficos: Mínimos reforçados
 graphics-preset-low = Gráficos: Baixos
 graphics-preset-medium-lite = Gráficos: Médios leves
 graphics-preset-medium = Gráficos: Médios
