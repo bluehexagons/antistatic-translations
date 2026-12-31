@@ -779,8 +779,8 @@ arcade-return-prompt = 按確認返回主菜單。
 arcade-return-to-arcade-prompt = 按確認返回街機菜單。
 
 # Replay
-replay-paused = 重播已暫停
-replay-controls = {$pause}：繼續 · {$join}：接管操作 · {$left}：重新開始 · {$right}：逐幀 · {$back}：選單 · {$marker}：標記
+replay-paused = 已暫停 · 第 {$frame} 幀
+replay-controls = {$pause}：繼續 · {$right}：逐幀 · {$speed}：速度 · {$join}：接管操作 · {$back}：離開
 
 # Languages
 en-english = English
@@ -1436,7 +1436,10 @@ objective-courses = 選擇練習區域
 objective-courses-detail = 走到任一練習區域即可開始課程。區域從左到右排列。
 objective-courses-done = 全部區域已完成
 objective-courses-done-detail = 所有練習區域均已完成。每個區域都有巨大的發光球體，可用於可選練習。
-replay-battle-controls = {$pause}：暫停 · {$marker}：加入標記 · {$navigate}：導覽 · {$speed}：播放速度 · 長按{$fast}：快轉 · {$back}：離開
+replay-battle-controls = {$pause}：暫停 · {$speed}：速度 · 長按{$fast}：快轉 · {$back}：離開
+replay-review-controls = {$seek}：±{$seconds} 秒 · {$left}：重新開始 · {$marker}：加入標記
+replay-marker-controls = {$select}：選擇標記 · {$go}：跳至標記
+replay-seeking = 正在跳至 {$time}
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 標記 {$number}
 replay-marker-added = 已於 {$time} 加入 {$label}

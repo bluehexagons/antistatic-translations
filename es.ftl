@@ -779,8 +779,8 @@ arcade-return-prompt = Presiona confirmar para volver al menú principal.
 arcade-return-to-arcade-prompt = Presiona confirmar para volver al menú Arcade.
 
 # Replay
-replay-paused = Reproducción pausada
-replay-controls = {$pause}: continuar · {$join}: unirse · {$left}: reiniciar · {$right}: avanzar un fotograma · {$back}: menú · {$marker}: marcador
+replay-paused = Pausa · Fotograma {$frame}
+replay-controls = {$pause}: continuar · {$right}: un fotograma · {$speed}: velocidad · {$join}: tomar el control · {$back}: salir
 
 # Languages
 en-english = English
@@ -1437,7 +1437,10 @@ objective-courses = Elige una zona de práctica
 objective-courses-detail = Ve a una zona de práctica para empezar su lección. Las zonas van de izquierda a derecha.
 objective-courses-done = Todas las zonas completadas
 objective-courses-done-detail = Has completado todas las zonas. Cada una tiene un gran orbe luminoso para la práctica opcional.
-replay-battle-controls = {$pause}: pausa · {$marker}: añadir marcador · {$navigate}: navegar · {$speed}: velocidad · Mantén {$fast}: avance rápido · {$back}: salir
+replay-battle-controls = {$pause}: pausa · {$speed}: velocidad · Mantén {$fast}: avance rápido · {$back}: salir
+replay-review-controls = {$seek}: ±{$seconds} s · {$left}: reiniciar · {$marker}: añadir marcador
+replay-marker-controls = {$select}: elegir marcador · {$go}: ir al marcador
+replay-seeking = Saltando a {$time}
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Marcador {$number}
 replay-marker-added = {$label} añadido en {$time}

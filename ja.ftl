@@ -779,8 +779,8 @@ arcade-return-prompt = 決定を押してメインメニューに戻ります。
 arcade-return-to-arcade-prompt = 決定を押してアーケードメニューに戻ります。
 
 # Replay
-replay-paused = リプレイ一時停止中
-replay-controls = {$pause}：再開 · {$join}：操作を引き継ぐ · {$left}：最初から · {$right}：コマ送り · {$back}：メニュー · {$marker}：マーカー
+replay-paused = 一時停止 · {$frame}フレーム目
+replay-controls = {$pause}：再開 · {$right}：コマ送り · {$speed}：再生速度 · {$join}：操作を引き継ぐ · {$back}：終了
 
 # Languages
 en-english = English
@@ -1436,7 +1436,10 @@ objective-courses = 練習エリアを選ぼう
 objective-courses-detail = 練習エリアまで移動するとレッスンが始まります。エリアは左から右へ並んでいます。
 objective-courses-done = 全エリアクリア
 objective-courses-done-detail = すべての練習エリアをクリアしました。各エリアの大きく光る球で任意の練習を始められます。
-replay-battle-controls = {$pause}：一時停止 · {$marker}：マーカー追加 · {$navigate}：移動 · {$speed}：再生速度 · {$fast}長押し：早送り · {$back}：終了
+replay-battle-controls = {$pause}：一時停止 · {$speed}：再生速度 · {$fast}長押し：早送り · {$back}：終了
+replay-review-controls = {$seek}：±{$seconds}秒 · {$left}：最初から · {$marker}：マーカー追加
+replay-marker-controls = {$select}：マーカー選択 · {$go}：マーカーへ移動
+replay-seeking = {$time} に移動中
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = マーカー {$number}
 replay-marker-added = {$label}を{$time}に追加

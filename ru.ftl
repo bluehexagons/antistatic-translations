@@ -784,8 +784,8 @@ arcade-return-prompt = Нажмите подтверждение для возв
 arcade-return-to-arcade-prompt = Нажмите подтверждение для возврата в меню аркады.
 
 # Replay
-replay-paused = Воспроизведение приостановлено
-replay-controls = {$pause}: продолжить · {$join}: взять управление · {$left}: сначала · {$right}: следующий кадр · {$back}: меню · {$marker}: метка
+replay-paused = Пауза · Кадр {$frame}
+replay-controls = {$pause}: продолжить · {$right}: один кадр · {$speed}: скорость · {$join}: взять управление · {$back}: выход
 
 # Languages
 en-english = English
@@ -1449,7 +1449,10 @@ objective-courses = Выберите зону
 objective-courses-detail = Подойдите к любой зоне, чтобы начать её урок. Зоны расположены слева направо.
 objective-courses-done = Все зоны пройдены
 objective-courses-done-detail = Вы прошли все зоны. В каждой есть большая светящаяся сфера для необязательной тренировки.
-replay-battle-controls = {$pause}: пауза · {$marker}: поставить метку · {$navigate}: навигация · {$speed}: скорость · Удерживать {$fast}: перемотка · {$back}: выход
+replay-battle-controls = {$pause}: пауза · {$speed}: скорость · Удерживать {$fast}: перемотка · {$back}: выход
+replay-review-controls = {$seek}: ±{$seconds} с · {$left}: сначала · {$marker}: поставить метку
+replay-marker-controls = {$select}: выбрать метку · {$go}: к метке
+replay-seeking = Переход к {$time}
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = Метка {$number}
 replay-marker-added = {$label} добавлена на {$time}

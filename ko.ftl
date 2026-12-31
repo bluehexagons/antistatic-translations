@@ -779,8 +779,8 @@ arcade-return-prompt = 확인을 눌러 메인 메뉴로 돌아갑니다.
 arcade-return-to-arcade-prompt = 확인을 눌러 아케이드 메뉴로 돌아갑니다.
 
 # Replay
-replay-paused = 재생 일시 중지됨
-replay-controls = {$pause}: 재개 · {$join}: 조작 이어받기 · {$left}: 처음부터 · {$right}: 한 프레임 · {$back}: 메뉴 · {$marker}: 마커
+replay-paused = 일시 정지 · {$frame}프레임
+replay-controls = {$pause}: 재개 · {$right}: 한 프레임 · {$speed}: 재생 속도 · {$join}: 조작 이어받기 · {$back}: 나가기
 
 # Languages
 en-english = English
@@ -1436,7 +1436,10 @@ objective-courses = 연습 구역을 고르세요
 objective-courses-detail = 연습 구역으로 가면 강습이 시작됩니다. 구역은 왼쪽에서 오른쪽으로 이어집니다.
 objective-courses-done = 모든 구역 완료
 objective-courses-done-detail = 모든 연습 구역을 완료했습니다. 각 구역의 크고 빛나는 구체에서 선택 연습을 시작할 수 있습니다.
-replay-battle-controls = {$pause}: 일시 정지 · {$marker}: 마커 추가 · {$navigate}: 이동 · {$speed}: 재생 속도 · {$fast} 길게 누르기: 빨리 감기 · {$back}: 나가기
+replay-battle-controls = {$pause}: 일시 정지 · {$speed}: 재생 속도 · {$fast} 길게 누르기: 빨리 감기 · {$back}: 나가기
+replay-review-controls = {$seek}: ±{$seconds}초 · {$left}: 처음부터 · {$marker}: 마커 추가
+replay-marker-controls = {$select}: 마커 선택 · {$go}: 마커로 이동
+replay-seeking = {$time}(으)로 이동 중
 replay-battle-status = {$current} / {$total} · {$speed}x
 replay-marker-default = 마커 {$number}
 replay-marker-added = {$label}을(를) {$time}에 추가
