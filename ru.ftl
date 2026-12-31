@@ -1286,7 +1286,7 @@ controls-remap-reset-all-help = Восстановите все сочетани
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = Обновить список сохранённых повторов из папки {$dir}.
 replay-unreadable-help = Не удалось прочитать повтор. {$error}
-replay-actions-watch-help = Смотрите повтор с начала. Поставьте его на паузу и нажмите «Подтвердить», чтобы взять управление.
+replay-actions-watch-help = Смотрите повтор с начала. В любой момент поставьте его на паузу, выберите бойцов и сыграйте на одном устройстве в одиночку или вместе.
 replay-actions-back-help = Вернуться к списку повторов.
 replay-load-help = Загрузить сохранённые повторы из папки с повторами.
 replay-prev-help = Показать более новые повторы.
@@ -1966,6 +1966,11 @@ versus-reset-rules-help = Восстановить жизни, время, вы�
 versus-previous-rule-help = Выбрать предыдущее значение. Кнопка значения выбирает следующее.
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = Взять управление
+replay-jump-in-select = {$move} · Выбрать бойца
+replay-jump-in-watch = Наблюдать
+replay-jump-in-needed = Чтобы взять управление, выберите хотя бы одного бойца.
+replay-jump-in-retry = Повторить эпизод
 replay-jump-in-connect = Подключите локальный контроллер, чтобы вступить в бой.
 replay-jump-in-unavailable = В повторе нет доступных для управления игроков.
 replay-jump-in-controller = {$controller} вступает в бой.

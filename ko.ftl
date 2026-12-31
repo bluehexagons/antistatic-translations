@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = 모든 키보드 단축키를 내장 기본값�
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = {$dir}에서 저장된 리플레이를 다시 찾습니다.
 replay-unreadable-help = 리플레이를 읽을 수 없습니다: {$error}
-replay-actions-watch-help = 리플레이를 처음부터 재생합니다. 일시 정지한 뒤 확인을 눌러 파이터를 조작할 수 있습니다.
+replay-actions-watch-help = 리플레이를 처음부터 재생합니다. 원하는 장면에서 일시 정지하고 파이터를 선택해 혼자 또는 여럿이 로컬 대전을 즐기세요.
 replay-actions-back-help = 리플레이 목록으로 돌아갑니다.
 replay-load-help = 리플레이 폴더에서 저장된 파일을 불러옵니다.
 replay-prev-help = 더 최근에 저장된 리플레이를 표시합니다.
@@ -1947,6 +1947,11 @@ versus-reset-rules-help = 목숨, 시간, 체력, 일시 정지, 빠른 종료�
 versus-previous-rule-help = 이전 값을 선택합니다. 값 버튼을 누르면 다음 값을 선택합니다.
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = 조작 이어받기
+replay-jump-in-select = {$move} · 파이터 선택
+replay-jump-in-watch = 관전하기
+replay-jump-in-needed = 조작을 이어받을 파이터를 한 명 이상 선택하세요.
+replay-jump-in-retry = 같은 장면에서 재도전
 replay-jump-in-connect = 대전에 참가하려면 로컬 컨트롤러를 연결하세요.
 replay-jump-in-unavailable = 조작할 수 있는 리플레이 플레이어가 없습니다.
 replay-jump-in-controller = {$controller}이(가) 대전에 참가했습니다.

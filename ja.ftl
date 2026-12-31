@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = すべてのキーボードショートカット
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = {$dir} 内のリプレイファイルを検索し直します。
 replay-unreadable-help = リプレイを読み込めませんでした：{$error}
-replay-actions-watch-help = リプレイを最初から再生します。一時停止中に決定を押すと、ファイターを操作できます。
+replay-actions-watch-help = リプレイを最初から再生します。好きな場面で一時停止してファイターを選ぶと、ひとりでも複数人でもローカルで対戦できます。
 replay-actions-back-help = リプレイ一覧に戻ります。
 replay-load-help = リプレイフォルダーから保存済みのファイルを読み込みます。
 replay-prev-help = より新しいリプレイを表示します。
@@ -1947,6 +1947,11 @@ versus-reset-rules-help = 残機、時間、体力、ポーズ、即終了を初
 versus-previous-rule-help = 前の値を選択します。値のボタンを押すと次の値を選択します。
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = 操作を引き継ぐ
+replay-jump-in-select = {$move} · ファイターを選択
+replay-jump-in-watch = 観戦する
+replay-jump-in-needed = 操作を引き継ぐファイターを1人以上選んでください。
+replay-jump-in-retry = 同じ場面から再挑戦
 replay-jump-in-connect = 対戦に参加するには、ローカルコントローラーを接続してください。
 replay-jump-in-unavailable = 操作できるリプレイのプレイヤーがいません。
 replay-jump-in-controller = {$controller} が対戦に参加しました。

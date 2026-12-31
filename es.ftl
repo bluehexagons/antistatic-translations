@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = Restaura todos los atajos de teclado a su valor 
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = Vuelve a buscar repeticiones guardadas en {$dir}.
 replay-unreadable-help = No se pudo leer la repetición: {$error}
-replay-actions-watch-help = Mira la repetición desde el principio. Pausa y pulsa Confirmar para tomar el control.
+replay-actions-watch-help = Mira la repetición desde el principio. Pausa cuando quieras para elegir luchadores y jugar en local, a solas o en compañía.
 replay-actions-back-help = Vuelve a la lista de repeticiones.
 replay-load-help = Carga los archivos guardados en la carpeta de repeticiones.
 replay-prev-help = Muestra las repeticiones más recientes.
@@ -1952,6 +1952,11 @@ versus-reset-rules-help = Restablece vidas, tiempo, resistencia, Pausa y Salida 
 versus-previous-rule-help = Elige el valor anterior. El botón del valor elige el siguiente.
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = Tomar el control
+replay-jump-in-select = {$move} · Elegir luchador
+replay-jump-in-watch = Observar
+replay-jump-in-needed = Elige al menos un luchador para tomar el control.
+replay-jump-in-retry = Volver a jugar
 replay-jump-in-connect = Conecta un mando local antes de entrar en la partida.
 replay-jump-in-unavailable = No hay jugadores de la repetición disponibles para controlar.
 replay-jump-in-controller = {$controller} se ha unido al combate.

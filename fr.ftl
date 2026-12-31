@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = Restaurez tous les raccourcis clavier à leur va
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = Recherchez à nouveau les replays enregistrés dans {$dir}.
 replay-unreadable-help = Impossible de lire le replay : {$error}
-replay-actions-watch-help = Regardez le replay depuis le début. Mettez-le en pause et appuyez sur Confirmer pour prendre le contrôle.
+replay-actions-watch-help = Regardez le replay depuis le début. Faites une pause à tout moment pour choisir vos combattants et jouer en local, en solo ou à plusieurs.
 replay-actions-back-help = Revenez à la liste des replays.
 replay-load-help = Chargez les replays enregistrés depuis leur dossier.
 replay-prev-help = Affichez les replays les plus récents.
@@ -1952,6 +1952,11 @@ versus-reset-rules-help = Rétablit les vies, le temps, l’endurance, la pause 
 versus-previous-rule-help = Choisir la valeur précédente. Le bouton de valeur choisit la suivante.
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = Prendre la main
+replay-jump-in-select = {$move} · Choisir un combattant
+replay-jump-in-watch = Regarder
+replay-jump-in-needed = Choisissez au moins un combattant pour prendre la main.
+replay-jump-in-retry = Rejouer ce passage
 replay-jump-in-connect = Connectez une manette locale avant de rejoindre le combat.
 replay-jump-in-unavailable = Aucun joueur du replay ne peut être contrôlé.
 replay-jump-in-controller = {$controller} a rejoint le combat.

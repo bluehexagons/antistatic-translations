@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = 將所有鍵盤快速鍵還原為內建預設值
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = 重新掃描 {$dir} 中已儲存的重播檔案。
 replay-unreadable-help = 無法讀取重播：{$error}
-replay-actions-watch-help = 從頭播放重播。暫停後按確認鍵，即可接管鬥士。
+replay-actions-watch-help = 從頭播放重播。隨時暫停並選擇鬥士，即可獨自或與朋友在同一部裝置上對戰。
 replay-actions-back-help = 返回重播清單。
 replay-load-help = 從重播目錄載入已儲存的重播檔案。
 replay-prev-help = 顯示較新的重播。
@@ -1947,6 +1947,11 @@ versus-reset-rules-help = 恢復生命數、時間、體力、暫停和快速退
 versus-previous-rule-help = 選擇上一個值。點擊數值按鈕可選擇下一個值。
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = 接管操作
+replay-jump-in-select = {$move} · 選擇鬥士
+replay-jump-in-watch = 觀戰
+replay-jump-in-needed = 請至少選擇一名鬥士來接管操作。
+replay-jump-in-retry = 從同一時刻重試
 replay-jump-in-connect = 請先連接本機控制器，再加入對戰。
 replay-jump-in-unavailable = 沒有可接管的重播玩家。
 replay-jump-in-controller = {$controller} 已加入對戰。

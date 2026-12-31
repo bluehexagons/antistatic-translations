@@ -1287,7 +1287,7 @@ controls-remap-reset-all-help = Restore every keyboard shortcut to its built-in 
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = Rescan saved replay files from {$dir}.
 replay-unreadable-help = Could not read replay: {$error}
-replay-actions-watch-help = Watch from the start. Pause playback and press Confirm to take control.
+replay-actions-watch-help = Watch from the start. Pause at any point to choose fighters and play locally, alone or together.
 replay-actions-back-help = Return to the replay list.
 replay-load-help = Load saved replay files from the replay directory.
 replay-prev-help = Show newer replays.
@@ -1974,6 +1974,11 @@ versus-reset-rules-help = Restore stocks, time, stamina, Pause and Fast Quit def
 versus-previous-rule-help = Choose the previous value. The value button chooses the next value.
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = Jump In
+replay-jump-in-select = {$move} · Choose fighter
+replay-jump-in-watch = Sit out
+replay-jump-in-needed = Choose at least one fighter to jump in.
+replay-jump-in-retry = Retry Jump In
 replay-jump-in-connect = Connect a local controller before jumping in.
 replay-jump-in-unavailable = No replay players are available to jump into.
 replay-jump-in-controller = {$controller} joined the battle.

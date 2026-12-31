@@ -1276,7 +1276,7 @@ controls-remap-reset-all-help = 将所有键盘快捷键恢复为内置默认值
 replay-offline-only-help = { main-replays-unavailable-help }
 replay-refresh-help = 重新扫描 {$dir} 中保存的回放文件。
 replay-unreadable-help = 无法读取回放：{$error}
-replay-actions-watch-help = 从头播放回放。暂停后按确认键，即可接管斗士。
+replay-actions-watch-help = 从头播放回放。在任意时刻暂停并选择斗士，即可独自或与朋友在本地对战。
 replay-actions-back-help = 返回回放列表。
 replay-load-help = 从回放目录加载已保存的回放文件。
 replay-prev-help = 显示较新的回放。
@@ -1947,6 +1947,11 @@ versus-reset-rules-help = 恢复生命数、时间、体力、暂停和快速退
 versus-previous-rule-help = 选择上一个值。点击数值按钮可选择下一个值。
 
 # Replay feedback and pause controller labels
+replay-jump-in-title = 接管操作
+replay-jump-in-select = {$move} · 选择斗士
+replay-jump-in-watch = 观战
+replay-jump-in-needed = 请至少选择一名斗士来接管操作。
+replay-jump-in-retry = 从同一时刻重试
 replay-jump-in-connect = 请先连接本地控制器，再加入对战。
 replay-jump-in-unavailable = 没有可接管的回放玩家。
 replay-jump-in-controller = {$controller} 已加入对战。
