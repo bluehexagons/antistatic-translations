@@ -936,7 +936,6 @@ cpu-skills-help = Pick a number or press left/right, then choose { cpu-skills-ap
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }. Changing the level resets all three.
 cpu-skills-preset-help = Restore the { cpu-level-short } preset.
-cpu-skill-limit = Skills above 5 are superhuman
 cpu-passive-help = Practice target. Tries to recover without fighting back.
 cpu-skill-strategy = Strategy
 cpu-skill-technique = Technique

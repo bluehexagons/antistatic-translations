@@ -934,7 +934,6 @@ cpu-skills-help = 숫자를 선택하거나 좌우로 조절한 뒤 ‘{ cpu-ski
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }. 레벨을 바꾸면 세 능력치가 초기화됩니다.
 cpu-skills-preset-help = { cpu-level-short }의 기본 설정으로 되돌립니다.
-cpu-skill-limit = 5를 넘으면 초인적인 능력을 발휘합니다
 cpu-passive-help = 연습용 상대로, 반격하지 않고 복귀만 시도합니다.
 cpu-skill-strategy = 전략
 cpu-skill-technique = 기술

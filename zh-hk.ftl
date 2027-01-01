@@ -934,7 +934,6 @@ cpu-skills-help = 選擇數字或按左右鍵調整，再選擇「{ cpu-skills-a
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }。變更等級會重設這三項能力。
 cpu-skills-preset-help = 還原{ cpu-level-short }的預設。
-cpu-skill-limit = 能力值超過 5 即超出人類極限
 cpu-passive-help = 練習用對手，只會嘗試回到場上，不會還擊。
 cpu-skill-strategy = 策略
 cpu-skill-technique = 技巧

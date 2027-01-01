@@ -939,7 +939,6 @@ cpu-skills-help = Выберите число или нажмите влево/�
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }. Смена уровня сбросит все три значения.
 cpu-skills-preset-help = Восстановить настройки для { cpu-level-short }.
-cpu-skill-limit = Значения выше 5 — сверхчеловеческие
 cpu-passive-help = Тренировочная цель. Пытается вернуться на арену, не атакуя.
 cpu-skill-strategy = Стратегия
 cpu-skill-technique = Техника

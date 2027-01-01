@@ -934,7 +934,6 @@ cpu-skills-help = Scegli un numero o premi sinistra/destra, poi seleziona «{ cp
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }. Cambiare livello ripristina tutte e tre le abilità.
 cpu-skills-preset-help = Ripristina i valori predefiniti di { cpu-level-short }.
-cpu-skill-limit = Oltre 5 le abilità sono sovrumane
 cpu-passive-help = Bersaglio per gli allenamenti. Cerca di tornare sul campo senza attaccare.
 cpu-skill-strategy = Strategia
 cpu-skill-technique = Tecnica

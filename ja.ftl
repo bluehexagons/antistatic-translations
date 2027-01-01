@@ -934,7 +934,6 @@ cpu-skills-help = 数字を選ぶか左右で調整し、「{ cpu-skills-apply }
 cpu-skill-summary = { cpu-skill-strategy } { $strategy } · { cpu-skill-technique } { $technique } · { cpu-skill-agility } { $agility }
 cpu-custom-level-help = { cpu-skill-summary }。レベルを変えると3つともリセットされます。
 cpu-skills-preset-help = { cpu-level-short }の初期設定に戻します。
-cpu-skill-limit = 5を超えると超人的な能力になります
 cpu-passive-help = 練習用の相手です。攻撃せずに復帰だけを試みます。
 cpu-skill-strategy = 戦略
 cpu-skill-technique = テクニック
