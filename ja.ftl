@@ -131,6 +131,7 @@ Quality = 品質
 Effects = エフェクト
 Apply-Changes = 変更を適用
 
+graphics-preset-minimum-minus = グラフィック：最低（軽量）
 graphics-preset-minimum = グラフィック：最低
 graphics-preset-minimum-plus = グラフィック：最低（高品質）
 graphics-preset-low = グラフィック：低
@@ -2007,6 +2008,9 @@ network-override = 環境変数による上書きが有効です。サービス:
 
 models-low = モデル：低
 models-high = モデル：高
+fighters-faceted = ファイター：平面ポリゴン
+fighters-3d = ファイター：3D
+video-fighter-detail-help = ファイターを当たり判定に沿った平面図形で描画するか、通常の3Dモデルで表示します。変わるのは見た目だけです。
 video-model-quality-help = 元のローポリモデルか、より詳細なモデルを選択します。見た目のみが変わります。
 mesh-deformation-off = メッシュ変形：オフ
 mesh-deformation-on = メッシュ変形：オン
@@ -2191,6 +2195,7 @@ video-lighting-preset-value = 照明: { TRANSLATE($value) }
 video-lighting-preset-help = ローカルライト、影、アンビエントオクルージョン、間接照明のみを変更します。
 video-effects-preset-value = 効果: { TRANSLATE($value) }
 video-effects-preset-help = 大気、反射、ブルームのみを変更します。
+video-quality-minimum-minus = 最低（軽量）
 video-quality-minimum = 最低
 video-quality-minimum-plus = 最低（高品質）
 video-quality-low = 低

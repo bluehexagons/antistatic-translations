@@ -141,6 +141,7 @@ Quality = Qualité
 Effects = Effets
 Apply-Changes = Appliquer les modifications
 
+graphics-preset-minimum-minus = Graphismes : Minimum moins
 graphics-preset-minimum = Graphismes : Minimum
 graphics-preset-minimum-plus = Graphismes : Minimum Plus
 graphics-preset-low = Graphismes : Faible
@@ -2012,6 +2013,9 @@ network-override = Variables d’environnement prioritaires : service { $server 
 
 models-low = Modèles : Basse
 models-high = Modèles : Haute
+fighters-faceted = Combattants : Facettes
+fighters-3d = Combattants : 3D
+video-fighter-detail-help = Affiche les combattants avec des formes planes qui suivent leurs zones de collision ou avec les modèles 3D habituels. Seul l’aspect du combat change.
 video-model-quality-help = Choisissez les modèles originaux à faible nombre de polygones ou des modèles plus détaillés. Seule l’apparence change.
 mesh-deformation-off = Déformation : Désactivée
 mesh-deformation-on = Déformation : Activée
@@ -2196,6 +2200,7 @@ video-lighting-preset-value = Éclairage : { TRANSLATE($value) }
 video-lighting-preset-help = Modifie uniquement les lumières locales, les ombres, l’occlusion ambiante et l’éclairage indirect.
 video-effects-preset-value = Effets : { TRANSLATE($value) }
 video-effects-preset-help = Modifie uniquement l’atmosphère, les reflets et le halo lumineux.
+video-quality-minimum-minus = Minimum moins
 video-quality-minimum = Minimum
 video-quality-minimum-plus = Minimum Plus
 video-quality-low = Faible

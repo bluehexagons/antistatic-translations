@@ -131,6 +131,7 @@ Quality = Qualità
 Effects = Effetti
 Apply-Changes = Applica modifiche
 
+graphics-preset-minimum-minus = Grafica: Minimo Minus
 graphics-preset-minimum = Grafica: Minimo
 graphics-preset-minimum-plus = Grafica: Minimo Plus
 graphics-preset-low = Grafica: Basso
@@ -2012,6 +2013,9 @@ network-override = Variabili d’ambiente prioritarie: servizio { $server }; STU
 
 models-low = Modelli: Bassa
 models-high = Modelli: Alta
+fighters-faceted = Lottatori: Sfaccettati
+fighters-3d = Lottatori: 3D
+video-fighter-detail-help = Mostra i lottatori con forme piatte che seguono le zone di collisione o con i normali modelli 3D. Cambia solo l’aspetto dello scontro.
 video-model-quality-help = Scegli i modelli originali con pochi poligoni o modelli più dettagliati. Cambia solo l'aspetto.
 mesh-deformation-off = Deformazione: No
 mesh-deformation-on = Deformazione: Sì
@@ -2196,6 +2200,7 @@ video-lighting-preset-value = Illuminazione: { TRANSLATE($value) }
 video-lighting-preset-help = Modifica solo luci locali, ombre, occlusione ambientale e illuminazione indiretta.
 video-effects-preset-value = Effetti: { TRANSLATE($value) }
 video-effects-preset-help = Modifica solo atmosfera, riflessi e bagliore.
+video-quality-minimum-minus = Minimo Minus
 video-quality-minimum = Minimo
 video-quality-minimum-plus = Minimo Plus
 video-quality-low = Bassa

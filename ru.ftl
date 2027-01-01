@@ -131,6 +131,7 @@ Quality = Качество
 Effects = Эффекты
 Apply-Changes = Применить изменения
 
+graphics-preset-minimum-minus = Графика: Минимум минус
 graphics-preset-minimum = Графика: Минимум
 graphics-preset-minimum-plus = Графика: Минимум (улучшено)
 graphics-preset-low = Графика: Низко
@@ -2026,6 +2027,9 @@ network-override = Действуют переменные окружения: �
 
 models-low = Модели: Низкое качество
 models-high = Модели: Высокое качество
+fighters-faceted = Бойцы: Грани
+fighters-3d = Бойцы: 3D
+video-fighter-detail-help = Показывать бойцов в виде плоских фигур, повторяющих их зоны столкновений, или обычных 3D-моделей. Меняется только внешний вид боя.
 video-model-quality-help = Выберите исходные низкополигональные модели или более детализированные модели. Меняется только внешний вид.
 mesh-deformation-off = Деформация: Выкл
 mesh-deformation-on = Деформация: Вкл
@@ -2210,6 +2214,7 @@ video-lighting-preset-value = Освещение: { TRANSLATE($value) }
 video-lighting-preset-help = Изменить только локальные источники света, тени, фоновое затенение и непрямое освещение.
 video-effects-preset-value = Эффекты: { TRANSLATE($value) }
 video-effects-preset-help = Изменить только атмосферу, отражения и свечение.
+video-quality-minimum-minus = Минимум минус
 video-quality-minimum = Минимум
 video-quality-minimum-plus = Минимум (улучшено)
 video-quality-low = Низкое

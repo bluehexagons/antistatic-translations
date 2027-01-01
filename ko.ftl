@@ -131,6 +131,7 @@ Quality = 품질
 Effects = 효과
 Apply-Changes = 변경 사항 적용
 
+graphics-preset-minimum-minus = 그래픽: 최저 (경량)
 graphics-preset-minimum = 그래픽: 최저
 graphics-preset-minimum-plus = 그래픽: 최저 (향상)
 graphics-preset-low = 그래픽: 낮음
@@ -2007,6 +2008,9 @@ network-override = 환경 변수 재정의가 활성화되었습니다: 서비�
 
 models-low = 모델: 낮음
 models-high = 모델: 높음
+fighters-faceted = 파이터: 평면 다각형
+fighters-3d = 파이터: 3D
+video-fighter-detail-help = 파이터를 충돌 영역에 맞춘 평면 도형이나 기본 3D 모델로 표시합니다. 전투의 외형만 달라집니다.
 video-model-quality-help = 원본 저폴리곤 모델 또는 더 세밀한 모델을 선택합니다. 외형만 변경됩니다.
 mesh-deformation-off = 메시 변형: 끄기
 mesh-deformation-on = 메시 변형: 켜기
@@ -2191,6 +2195,7 @@ video-lighting-preset-value = 조명: { TRANSLATE($value) }
 video-lighting-preset-help = 로컬 조명, 그림자, 앰비언트 오클루전, 간접 조명만 변경합니다.
 video-effects-preset-value = 효과: { TRANSLATE($value) }
 video-effects-preset-help = 대기 효과, 반사, 블룸만 변경합니다.
+video-quality-minimum-minus = 최저 (경량)
 video-quality-minimum = 최저
 video-quality-minimum-plus = 최저 (향상)
 video-quality-low = 낮음

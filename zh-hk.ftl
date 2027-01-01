@@ -131,6 +131,7 @@ Quality = 品質
 Effects = 特效
 Apply-Changes = 套用變更
 
+graphics-preset-minimum-minus = 圖形：最低（精簡）
 graphics-preset-minimum = 圖形：最低
 graphics-preset-minimum-plus = 圖形：最低（增強）
 graphics-preset-low = 圖形：低
@@ -2007,6 +2008,9 @@ network-override = 環境變數覆寫已啟用：服務{ $server }；STUN { $stu
 
 models-low = 模型：低
 models-high = 模型：高
+fighters-faceted = 鬥士：平面多邊形
+fighters-3d = 鬥士：3D
+video-fighter-detail-help = 使用隨碰撞區域移動的平面圖形或一般 3D 模型來顯示鬥士。只影響戰鬥畫面。
 video-model-quality-help = 選擇原始低多邊形模型或細節更豐富的模型。僅改變外觀。
 mesh-deformation-off = 網格變形：關閉
 mesh-deformation-on = 網格變形：開啟
@@ -2191,6 +2195,7 @@ video-lighting-preset-value = 光照: { TRANSLATE($value) }
 video-lighting-preset-help = 只調整局部光源、陰影、環境光遮蔽和間接光照。
 video-effects-preset-value = 效果: { TRANSLATE($value) }
 video-effects-preset-help = 只調整大氣、反射和泛光。
+video-quality-minimum-minus = 最低（精簡）
 video-quality-minimum = 最低
 video-quality-minimum-plus = 最低（增強）
 video-quality-low = 低

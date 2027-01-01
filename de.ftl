@@ -131,6 +131,7 @@ Quality = Qualität
 Effects = Effekte
 Apply-Changes = Änderungen anwenden
 
+graphics-preset-minimum-minus = Grafik: Minimum Minus
 graphics-preset-minimum = Grafik: Minimum
 graphics-preset-minimum-plus = Grafik: Minimum Plus
 graphics-preset-low = Grafik: Niedrig
@@ -2013,6 +2014,9 @@ network-override = Umgebungsvariablen haben Vorrang: Dienst { $server }; STUN { 
 
 models-low = Modelle: Niedrig
 models-high = Modelle: Hoch
+fighters-faceted = Kämpfer: Facetten
+fighters-3d = Kämpfer: 3D
+video-fighter-detail-help = Zeigt die Kämpfer als flache Formen entlang ihrer Kollisionsbereiche oder als gewohnte 3D-Modelle. Nur die Darstellung ändert sich.
 video-model-quality-help = Wähle die ursprünglichen Low-Poly-Modelle oder detailreichere Modelle. Ändert nur das Aussehen.
 mesh-deformation-off = Netzverformung: Aus
 mesh-deformation-on = Netzverformung: An
@@ -2197,6 +2201,7 @@ video-lighting-preset-value = Beleuchtung: { TRANSLATE($value) }
 video-lighting-preset-help = Nur lokale Lichter, Schatten, Umgebungsverdeckung und indirekte Beleuchtung ändern.
 video-effects-preset-value = Effekte: { TRANSLATE($value) }
 video-effects-preset-help = Nur Atmosphäre, Reflexionen und Bloom ändern.
+video-quality-minimum-minus = Minimum Minus
 video-quality-minimum = Minimum
 video-quality-minimum-plus = Minimum Plus
 video-quality-low = Niedrig

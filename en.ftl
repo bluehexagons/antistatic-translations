@@ -131,6 +131,7 @@ Quality = Quality
 Effects = Effects
 Apply-Changes = Apply Changes
 
+graphics-preset-minimum-minus = Graphics: Minimum Minus
 graphics-preset-minimum = Graphics: Minimum
 graphics-preset-minimum-plus = Graphics: Minimum Plus
 graphics-preset-low = Graphics: Low
@@ -2034,6 +2035,9 @@ network-override = Environment overrides active: service { $server }; STUN { $st
 
 models-low = Models: Low
 models-high = Models: High
+fighters-faceted = Fighters: Faceted
+fighters-3d = Fighters: 3D
+video-fighter-detail-help = Use flat polygons that follow each fighter’s collision shapes or the usual 3D models. Gameplay stays the same.
 video-model-quality-help = Choose original low-poly models or more detailed models. Changes appearance only.
 mesh-deformation-off = Mesh Deformation: Off
 mesh-deformation-on = Mesh Deformation: On
@@ -2218,6 +2222,7 @@ video-lighting-preset-value = Lighting: { TRANSLATE($value) }
 video-lighting-preset-help = Set local lights, shadows, ambient occlusion, and indirect lighting only.
 video-effects-preset-value = Effects: { TRANSLATE($value) }
 video-effects-preset-help = Set atmosphere, reflections, and bloom only.
+video-quality-minimum-minus = Minimum Minus
 video-quality-minimum = Minimum
 video-quality-minimum-plus = Minimum Plus
 video-quality-low = Low
